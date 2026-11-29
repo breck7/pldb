@@ -1,0 +1,44 @@
+authors Breck Yunits
+ https://github.com/breck7 Breck Yunits
+date 11/28/2026
+tags All frontpage
+title Which Countries Rule the Word?
+
+postHeader.scroll
+printTitle
+wideColumns 1
+printAuthors
+
+# Computer Language Power Rankings
+
+Whatever they do in Scandanavia, it's working, as every Scandanavian country appears in the new PLDB Computer Language Per Capita Power Rankings:
+ dateline
+
+datatable
+ delimiter |
+ limit 10
+ transpose
+  heatrix
+ printTable
+ data
+  Country|Languages|Population(M)|PerCapita
+  Swiss|76|9|8.4
+  USA|2083|340|6.1
+  Slovenia|13|2|6.1
+  Sweden|53|11|5.0
+  Nthrlnds|85|18|4.7
+  NZ|24|5|4.5
+  Norway|25|6|4.5
+  Dnmrk|26|6|4.4
+  UK|289|70|4.1
+  Canada|160|41|3.8
+  Finland|17|6|3.0
+  Australia|77|27|2.8
+  Germny|212|84|2.5
+  Israel|20|10|2.0
+
+endSnippet
+
+tableSearch
+
+footer.scroll
