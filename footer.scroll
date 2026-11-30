@@ -42,6 +42,23 @@ div
  span ·
  a Acknowledgements
   href BASE_URL/pages/acknowledgements.html
+ span ·
+ a Theme: System
+  id pldbThemeToggle
+  title Switch between system, light, and dark themes
+  href javascript:pldbCycleTheme()
+
+script
+ const pldbThemes = ["System", "Light", "Dark"]
+ function pldbCycleTheme() {
+  const next = pldbThemes[(pldbThemes.indexOf(pldbThemeToggle.textContent.slice(7)) + 1) % 3]
+  if (next === "System") localStorage.removeItem("pldbTheme")
+  else localStorage.setItem("pldbTheme", next.toLowerCase())
+  pldbThemeToggle.textContent = "Theme: " + next
+  pldbApplyTheme()
+ }
+ const pldbSavedTheme = localStorage.getItem("pldbTheme")
+ if (pldbSavedTheme) pldbThemeToggle.textContent = "Theme: " + pldbSavedTheme[0].toUpperCase() + pldbSavedTheme.slice(1)
 
 BASE_URL/lists/autocompleteCombined.js
 script document.addEventListener("DOMContentLoaded", evt => initAutocomplete("trueBaseThemeHeaderSearch"))

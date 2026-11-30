@@ -1,7 +1,7 @@
 /* PLDB theme. Loaded after Scroll's .gazette.css and .scroll.css (see allStyles.scroll). */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   /* Scroll theme overrides */
   --scrollFontPrimary: Helvetica, Arial, sans-serif;
@@ -22,38 +22,39 @@
   --pldbUiFont: 16px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --scrollColorBackground: #161616;
-    --scrollTextBase: 228, 228, 228;
-    --scrollLinkBase: 122, 167, 255;
-    --scrollSurfaceRgb: 80, 80, 80;
-    --scrollColorSubdued: #8c8c8c;
+/* Dark mode: <html data-theme> is set before first paint by the script at the top of header.scroll
+   (saved choice from the footer toggle, else the system preference). */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --scrollColorBackground: #161616;
+  --scrollTextBase: 228, 228, 228;
+  --scrollLinkBase: 122, 167, 255;
+  --scrollSurfaceRgb: 80, 80, 80;
+  --scrollColorSubdued: #8c8c8c;
 
-    --pldbMuted: #b4b4b4;
-    --pldbSubdued: #9a9a9a;
-    --pldbFaint: rgba(160, 160, 160, 0.5);
-    --pldbPanel: #1f1f1f;
-    --pldbSurface: #2a2a2a;
-    --pldbSurfaceHover: #353535;
-    --pldbSurfaceActive: #484848;
-    --pldbBorder: #444;
-    --pldbYes: #5cc96b;
-    --pldbNo: #ff6b6b;
-    --pldbShadow: drop-shadow(0 1px 1px rgb(0 0 0 / 0.6));
-    --dt-html-background: #161616; /* DataTables */
-  }
-  /* Scroll built-ins that hardcode light colors */
-  .scrollTable th { border-bottom-color: var(--pldbBorder); }
-  .scrollTable.expandedTable { background: var(--scrollColorBackground); }
-  .scrollDashboard td { border-color: var(--pldbBorder); }
-  .heatrixAtom[style=""] a { color: var(--pldbText); } /* uncolored heatrix label cells */
-  .abstractTextLinkParser a:hover,
-  html .abstractIconButtonParser:hover svg { color: var(--pldbText); fill: var(--pldbText); }
-  /* Give transparent images and black-on-transparent sparklines a readable backdrop */
-  img { background-color: rgba(255, 255, 255, 0.9); }
-  [id^="spark"] canvas { filter: invert(1) hue-rotate(180deg); }
+  --pldbMuted: #b4b4b4;
+  --pldbSubdued: #9a9a9a;
+  --pldbFaint: rgba(160, 160, 160, 0.5);
+  --pldbPanel: #1f1f1f;
+  --pldbSurface: #2a2a2a;
+  --pldbSurfaceHover: #353535;
+  --pldbSurfaceActive: #484848;
+  --pldbBorder: #444;
+  --pldbYes: #5cc96b;
+  --pldbNo: #ff6b6b;
+  --pldbShadow: drop-shadow(0 1px 1px rgb(0 0 0 / 0.6));
+  --dt-html-background: #161616; /* DataTables */
 }
+/* Scroll built-ins that hardcode light colors */
+[data-theme="dark"] .scrollTable th { border-bottom-color: var(--pldbBorder); }
+[data-theme="dark"] .scrollTable.expandedTable { background: var(--scrollColorBackground); }
+[data-theme="dark"] .scrollDashboard td { border-color: var(--pldbBorder); }
+[data-theme="dark"] .heatrixAtom[style=""] a { color: var(--pldbText); } /* uncolored heatrix label cells */
+[data-theme="dark"] .abstractTextLinkParser a:hover,
+[data-theme="dark"] .abstractIconButtonParser:hover svg { color: var(--pldbText); fill: var(--pldbText); }
+/* Give transparent images and black-on-transparent sparklines a readable backdrop */
+[data-theme="dark"] img { background-color: rgba(255, 255, 255, 0.9); }
+[data-theme="dark"] [id^="spark"] canvas { filter: invert(1) hue-rotate(180deg); }
 
 /* Header & footer */
 .trueBaseThemeHeader {

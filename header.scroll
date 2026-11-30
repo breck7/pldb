@@ -2,6 +2,15 @@ importOnly
 rssFeedUrl BASE_URL/blog/feed.xml
 
 // Styles and color-scheme go first (render-blocking, inside <head>) to avoid a light flash in dark mode
+// Set <html data-theme> before first paint: saved footer choice, else system preference
+script
+ function pldbApplyTheme() {
+  const dark = (localStorage.getItem("pldbTheme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark"
+  document.documentElement.dataset.theme = dark ? "dark" : "light"
+  if (window.monaco) monaco.editor.setTheme(dark ? "vs-dark" : "vs")
+ }
+ pldbApplyTheme()
+ matchMedia("(prefers-color-scheme: dark)").addEventListener("change", pldbApplyTheme)
 meta
  name color-scheme
  content light dark
