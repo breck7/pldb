@@ -8,4 +8,4 @@ pldb.csv
  limit 0 10
   compose topLink <a href="concepts/{id}.html">{name}</a>
    printColumn topLink
-    join &nbsp;·&nbsp;
+    join &nbsp;·&#32;

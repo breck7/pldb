@@ -365,7 +365,7 @@ function writeLatestNewsScroll(articles, fetchDate) {
   // ── Homepage widget ──────────────────────────────────────────────────────
   const widgetContent = `importOnly
 
-<p class="pldbHomepageLink"><a href="news.html">Research and News on Programming Languages</a> <span style="color:#828282;font-size:0.85em;">(Updated ${fetchDate})</span></p>
+<p class="pldbHomepageLink"><a href="news.html">Research and News on Programming Languages</a> <span class="pldbFetched">(Updated ${fetchDate})</span></p>
 `
   fs.writeFileSync(path.join(ROOT, 'latestNews.scroll'), widgetContent)
 

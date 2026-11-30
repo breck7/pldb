@@ -1,9 +1,12 @@
 importOnly
 rssFeedUrl BASE_URL/blog/feed.xml
 
-metaTags
-
+// Styles and color-scheme go first (render-blocking, inside <head>) to avoid a light flash in dark mode
+meta
+ name color-scheme
+ content light dark
 BASE_URL/allStyles.css
+metaTags
 
 div
  noSnippet
@@ -12,7 +15,6 @@ div
   href BASE_URL/index.html
   class trueBaseThemeLogo
  form
-  style display:inline-block;
   method get
   action BASE_URL/search.html
   input

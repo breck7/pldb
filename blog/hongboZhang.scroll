@@ -5,7 +5,7 @@ title A brief interview with Moonbit creator Hongbo Zhang
 
 interviewHeader.scroll
 
-css li a,.scrollParagraph a {color: black;} .links a {text-decoration: underline; color:black;}
+css li a,.scrollParagraph a {color: inherit;} .links a {text-decoration: underline; color: inherit;}
 
 Moonbit builds fast Wasm. It is one of the fastest growing languages in PLDB, cracking the top 300 in less than 2 years. We got the chance to talk to Moonbit's creator, Hongbo Zhang, who explained to us why Moonbit exists and the effort that has gone into creating the language, compiler, and tooling behind it. Thank you for your time Hongbo!
  dateline

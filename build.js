@@ -114,13 +114,13 @@ function escapeHtml(value) {
 }
 
 function writeTiobeLangsScroll(languages, fetchDate) {
-  const heading = `<p class="pldbHomepageLink"><a href="https://www.tiobe.com/tiobe-index/">Top TIOBE Languages</a> <span style="color:#828282;font-size:0.85em;">(Fetched ${fetchDate})</span></p>`
+  const heading = `<p class="pldbHomepageLink"><a href="https://www.tiobe.com/tiobe-index/">Top TIOBE Languages</a> <span class="pldbFetched">(Fetched ${fetchDate})</span></p>`
   const items = languages.map(l => {
     const id = TIOBE_TO_PLDB[l.name]
     const safeName = escapeHtml(l.name)
     return id ? `<a href="concepts/${id}.html">${safeName}</a>` : safeName
   })
-  const list = items.join('&nbsp;·&nbsp;')
+  const list = items.join('&nbsp;· ')
   const content = `importOnly
 
 ${heading}

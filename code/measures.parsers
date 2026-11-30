@@ -18,6 +18,7 @@ monacoEditorParser
       monaco.editor.create(document.getElementById('monacoContainer'), {
           value: \`${this.subparticlesToString().replace(/\n/g, "\\n")}\`,
           language: '${this.getAtom(1)}',
+          theme: matchMedia('(prefers-color-scheme: dark)').matches ? 'vs-dark' : 'vs',
           minimap: {
             enabled: false
         },
