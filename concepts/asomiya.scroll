@@ -1,0 +1,66 @@
+../code/conceptPage.scroll
+
+id asomiya
+name Asomiya
+appeared 2026
+creators Debashish Bordoloi
+tags pl
+website https://asomiya.codes/
+latestVersion 0.7.0
+webRepl https://asomiya.codes/playground/
+description Asomiya is a programming language in Assamese for teaching programming to Assamese speakers. Keywords, built-in functions, numerals and error messages are in Assamese, and every keyword can also be typed in romanised Assamese as people write in chats (for example dhora for ধৰা). A tree-walking interpreter in TypeScript runs it in the terminal and in the browser, and every program can be translated to equivalent Python.
+fileExtensions asom
+writtenIn typescript
+compilesTo python
+influencedBy python javascript
+docs https://asomiya.codes/docs/
+githubRepo https://github.com/d43ash1sh/asomiya
+isOpenSource true
+fileType text
+country India
+
+example
+ // নামতা (multiplication table)
+ ফাংচন নামতা(সংখ্যা) {
+     ধৰা i = ১
+     যেতিয়ালৈকে (i <= ৫) {
+         কোৱা(সংখ্যা + " × " + i + " = " + সংখ্যা * i)
+         i = i + ১
+     }
+ }
+ 
+ নামতা(৭)
+
+hasComments true
+ // এটা মন্তব্য
+hasLineComments true
+ // এটা মন্তব্য
+lineCommentToken //
+hasMultiLineComments true
+ /* দুটা শাৰীৰ
+    মন্তব্য */
+multiLineCommentTokens /* */
+hasPrintDebugging true
+ কোৱা("নমস্কাৰ, পৃথিৱী!")
+printToken কোৱা
+hasStrings true
+ "নমস্কাৰ"
+stringToken "
+hasBooleans true
+ ধৰা ঠিক = সঁচা
+booleanTokens সঁচা মিছা
+hasFloats true
+ ধৰা হাৰ = ০.৭৫
+hasIntegers true
+ ধৰা সংখ্যা = ৪২
+hasFunctions true
+ ফাংচন যোগ(ক, খ) {
+     ঘূৰাইদিয়া ক + খ
+ }
+hasWhileLoops true
+ যেতিয়ালৈকে (i <= ৫) { i = i + ১ }
+hasConditionals true
+ যদি (বয়স >= ১৮) { কোৱা("প্ৰাপ্তবয়স্ক") } নহ'লে { কোৱা("অপ্ৰাপ্তবয়স্ক") }
+hasUnicodeIdentifiers true
+ ধৰা নাম = "অসম"
+hasDynamicTyping true
