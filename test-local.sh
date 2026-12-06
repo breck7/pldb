@@ -40,7 +40,7 @@ while [[ $# -gt 0 ]]; do
             echo "Usage: $0 [--pr <number>] [--repo owner/repo] [--port number]"
             echo "Example: $0"
             echo "Example: $0 --pr 9"
-            echo "Example: $0 --repo Programming-Language-DataBase/pldb --pr 9"
+            echo "Example: $0 --repo breck7/pldb --pr 9"
             exit 1
             ;;
     esac

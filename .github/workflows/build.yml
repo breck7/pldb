@@ -54,19 +54,19 @@ jobs:
           retention-days: 7
 
       - name: Delete existing latest release
-        if: github.repository == 'Programming-Language-DataBase/pldb' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: github.repository == 'breck7/pldb' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: gh release delete latest --yes --cleanup-tag || true
         env:
           GH_TOKEN: ${{ github.token }}
 
       - name: Create latest release
-        if: github.repository == 'Programming-Language-DataBase/pldb' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: github.repository == 'breck7/pldb' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: gh release create latest /tmp/site.tar.gz --title "Latest Build" --notes "Auto-built from ${{ github.sha }}"
         env:
           GH_TOKEN: ${{ github.token }}
 
       - name: Deploy published build to production
-        if: github.repository == 'Programming-Language-DataBase/pldb' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PLDB_DEPLOY_ENABLED == 'true'
+        if: github.repository == 'breck7/pldb' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PLDB_DEPLOY_ENABLED == 'true'
         timeout-minutes: 20
         env:
           DEPLOY_HOST: ${{ secrets.PLDB_DEPLOY_HOST }}

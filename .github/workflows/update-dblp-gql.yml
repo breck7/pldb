@@ -7,7 +7,7 @@ on:
 
 jobs:
   update-dblp-gql:
-    if: github.repository == 'Programming-Language-DataBase/pldb' && github.ref == 'refs/heads/main'
+    if: github.repository == 'breck7/pldb' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write

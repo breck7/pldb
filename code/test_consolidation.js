@@ -22,7 +22,7 @@ for (const id of ['abyss', 'chombit', 'faber', 'gooo', 'hybrix', 'kaikai', 'nlp-
 }
 const python = read('concepts/python.html')
 assert(python.includes('https://pldb.info/concepts/python.html'), 'Incorrect canonical URL')
-assert(python.includes('https://github.com/Programming-Language-DataBase/pldb/blob/main/concepts/python.scroll'), 'Incorrect edit link')
+assert(python.includes('https://github.com/breck7/pldb/blob/main/concepts/python.scroll'), 'Incorrect edit link')
 assert(!python.includes('/edit.html?'), 'Unavailable ScrollHub editor linked')
 for (const file of ['index.html', 'search.html', 'news.html', 'pldb.csv', 'pldb.tsv', 'creators/creators.json', 'lists/top1000.html', 'features/hasBooleans.html']) {
   assert(read(file).length > 20, `Missing or empty output: ${file}`)

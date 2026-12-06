@@ -773,7 +773,7 @@ printTitle ${title}
 <a class="trueBaseThemePreviousItem" href="${this.prevPage}">&lt;</a>
 <a class="trueBaseThemeNextItem" href="${this.nextPage}">&gt;</a>
 
-editBaseUrl https://github.com/Programming-Language-DataBase/pldb/blob/main/concepts/
+editBaseUrl https://github.com/breck7/pldb/blob/main/concepts/
 
 container 800px
 
@@ -898,7 +898,7 @@ image ${image}
       tiktok: this.getPrimary("tiktoks"),
       festival: this.getPrimary("conferences"),
       twitter: this.get("twitter"),
-      edit: `https://github.com/Programming-Language-DataBase/pldb/blob/main/concepts/${this.id}.scroll`
+      edit: `https://github.com/breck7/pldb/blob/main/concepts/${this.id}.scroll`
     }
     return Object.keys(links)
       .filter(key => links[key])
@@ -1477,7 +1477,7 @@ printTitle ${title}
 <a class="trueBaseThemePreviousItem" href="${previous.permalink}">&lt;</a>
 <a class="trueBaseThemeNextItem" href="${next.permalink}">&gt;</a>
 
-editUrl https://github.com/Programming-Language-DataBase/pldb/blob/main/Computer.js
+editUrl https://github.com/breck7/pldb/blob/main/Computer.js
 
 container 600px
 

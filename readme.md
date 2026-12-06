@@ -1,6 +1,6 @@
 # PLDB - A Programming Language Database
 
-[![Build and Release](https://github.com/Programming-Language-DataBase/pldb/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/Programming-Language-DataBase/pldb/actions/workflows/build.yml)
+[![Build and Release](https://github.com/breck7/pldb/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/breck7/pldb/actions/workflows/build.yml)
 
 PLDB is a comprehensive public domain database containing over 135,000 facts about more than 5,000 programming languages. The project includes both the complete dataset and the website code for [pldb.info](https://pldb.info).
 
@@ -28,7 +28,7 @@ Full documentation for the data formats is available at [pldb.info/csv.html](htt
 
 ```bash
 # Clone the repository
-git clone https://github.com/Programming-Language-DataBase/pldb
+git clone https://github.com/breck7/pldb
 cd pldb
 
 # Install dependencies
@@ -173,7 +173,7 @@ The `setup-pldb.sh` script deploys the pre-built site to a fresh Ubuntu server (
 ```bash
 ./setup-pldb.sh <ip-address> <repo-url>
 # Example:
-./setup-pldb.sh 159.65.99.188 https://github.com/Programming-Language-DataBase/pldb.git
+./setup-pldb.sh 159.65.99.188 https://github.com/breck7/pldb.git
 ```
 
 The script will:
@@ -194,7 +194,7 @@ journalctl -u pldb -f    # View logs
 
 ### Redeploying after changes
 
-In `Programming-Language-DataBase/pldb`, pushes and merges to `main` and the Monday
+In `breck7/pldb`, pushes and merges to `main` and the Monday
 06:00 UTC scheduled build publish the `latest` release, then deploy that run's
 exact `site.tar.gz` to production over SSH. Pull request builds and forks do not
 deploy. Deployment failures fail the workflow; the release remains available.
@@ -229,7 +229,7 @@ exec bash /root/pldb/code/deploy-release.sh
 New installations create this wrapper automatically. The weekly cron job runs
 Monday at 09:00 in the server's timezone and downloads `latest` from the repository
 in `/root/pldb-repo.conf`; set that URL to
-`https://github.com/Programming-Language-DataBase/pldb` on the production server.
+`https://github.com/breck7/pldb` on the production server.
 Both update paths stage dependencies before replacing the site, serialize with
 `flock`, and restore the previous site if restart or HTTP health checks fail.
 
@@ -259,7 +259,7 @@ the HTTPS override exists. Use the release deployment workflow instead.
 The primary site is hosted at [pldb.info](https://pldb.info) via ScrollHub. For offline access or redundancy, you can clone the repository and build locally:
 
 ```bash
-git clone https://github.com/Programming-Language-DataBase/pldb.git
+git clone https://github.com/breck7/pldb.git
 cd pldb
 git pull  # To keep updated
 ```
