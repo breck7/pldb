@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id blyx
+name Blyx
+appeared 2026
+creators Rahul Chaube
+tags pl
+website https://www.blyx-lang.space/
+description An open-source programming language with a numerical bytecode interpreter, a WebAssembly playground, and an x86-64 native compiler.
+isOpenSource true
+fileExtensions blyx
+docs https://doc.blyx-lang.space/guide/language-reference
+webRepl https://www.blyx-lang.space/play
+githubRepo https://github.com/Rahulchaube1/blyxxxx
+
+example
+ fn main() {
+     println!(6 * 7);
+ }
