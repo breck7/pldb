@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id quanta-quantova
+name Quanta
+appeared 2026
+creators Quantova Inc
+tags contractLanguage
+website https://quantova.org
+description A statically typed smart contract language for the Quantova blockchain with built in ML-DSA and SLH-DSA post-quantum signature verification. Sources compile to QVM containers, and reentrancy, overflow, forged authorization, infinite mint, dropped value, and front running are rejected at compile time.
+lab Quantova
+fileExtensions qs
+
+githubRepo https://github.com/Quantova/Quanta-Smart-Contract-language
+
+example
+ contract Counter {
+   state {
+     owner: Q_Address;
+     count: u64;
+   }
+   genesis {
+     owner = deployer;
+     count = 0;
+   }
+   entry bump(order: BumpOrder signed by owner)
+     writes(count)
+   {
+     count = checked(count + order.step);
+     emit Bumped(count);
+   }
+   event Bumped(value: u64);
+ }
