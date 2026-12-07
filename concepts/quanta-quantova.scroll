@@ -3,7 +3,7 @@
 id quanta-quantova
 name Quanta
 appeared 2026
-creators Quantova Inc
+creators Paul O'Neil
 tags contractLanguage
 website https://quantova.org
 description A statically typed smart contract language for the Quantova blockchain with built in ML-DSA and SLH-DSA post-quantum signature verification. Sources compile to QVM containers, and reentrancy, overflow, forged authorization, infinite mint, dropped value, and front running are rejected at compile time.
