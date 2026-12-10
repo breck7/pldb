@@ -6,15 +6,126 @@ appeared 2026
 creators Rahul Chaube
 tags pl
 website https://www.blyx-lang.space/
+latestVersion 0.6.0
 description An open-source programming language with a numerical bytecode interpreter, a WebAssembly playground, and an x86-64 native compiler.
+writtenIn blyx
+
 isOpenSource true
 fileExtensions blyx
+clocExtensions blyx
+fileType text
 docs https://doc.blyx-lang.space/guide/language-reference
 spec https://github.com/Rahulchaube1/blyxxxx/blob/6f7426208f70fce2e040c177818363a29487847e/docs/spec/0.6.md
+download https://www.blyx-lang.space/download
+releaseNotes https://github.com/Rahulchaube1/blyxxxx/blob/blyx-main/CHANGELOG.md
+roadmap https://www.blyx-lang.space/roadmap
+proposals https://github.com/Rahulchaube1/blyxxxx/tree/blyx-main/RFC
 packageRepository https://nest.blyx-lang.space/
 rosettaCode https://rosettacode.org/wiki/Category:Blyx
 webRepl https://www.blyx-lang.space/play
+languageServerProtocolProject https://github.com/Rahulchaube1/blyxxxx/blob/blyx-main/docs/project-tools.md
+
 githubRepo https://github.com/Rahulchaube1/blyxxxx
+ firstCommit 2026
+ stars 3
+ forks 3
+ subscribers 1
+ created 2026
+ updated 2026
+ issues 9
+ description The Blyx programming language. Build native Windows and Linux x64 executables with the self-hosted Blyx Direct compiler, or try Blyx in the WebAssembly playground.
+
+keywords actor as async await break const continue dyn else enum extern false fn for generate gpu if impl in let loop match mod move mut null orchestrate parallel pub reason ref return self spawn struct super task tensor trait true type unsafe use where while
+
+lineCommentToken //
+multiLineCommentTokens /* */
+printToken println!
+stringToken "
+booleanTokens true false
+assignmentToken =
+
+hasComments true
+ // line comment
+hasLineComments true
+ // a line comment
+hasMultiLineComments true
+ /* a multi-line
+ comment */
+hasDocComments true
+ /// Documentation comment
+hasPrintDebugging true
+ println!("hello");
+hasStrings true
+ "hello world"
+hasEscapeCharacters true
+ "line1\nline2"
+hasCharacters true
+ 'A'
+hasIntegers true
+ 42
+hasFloats true
+ 3.14
+hasScientificNotation true
+ 1.5e2
+hasHexadecimals true
+ 0xFF
+hasOctals true
+ 0o77
+hasBinaryNumbers true
+ 0b1010
+hasBooleans true
+ true
+hasFunctions true
+ fn add(a: i64, b: i64) -> i64 { a + b }
+hasFnArguments true
+hasValueReturnedFunctions true
+hasVoidFunctions true
+hasRequiredMainFunction true
+hasConditionals true
+hasIfs true
+hasIfElses true
+hasWhileLoops true
+ while i < 10 { i += 1; }
+hasForLoops true
+ for i in 0..10 { println!(i); }
+hasRangeOperators true
+hasBreak true
+hasContinue true
+hasPatternMatching true
+ match status { 200 => "ok", _ => "other" }
+hasAssignment true
+hasConstants true
+ const MAX_ITEMS: i64 = 1024;
+hasAssertStatements true
+ assert_eq!(6 * 7, 42);
+hasOperators true
+hasUnaryOperators true
+hasBinaryOperators true
+hasBitWiseOperators true
+hasInfixNotation true
+hasZeroBasedNumbering true
+hasTypeAnnotations true
+hasTypeInference true
+hasStaticTyping true
+hasImports true
+ use std::json;
+hasStandardLibrary true
+hasStatementTerminatorCharacter true
+hasExpressions true
+hasUnicodeIdentifiers true
+hasReservedWords true
+isCaseSensitive true
+canDoShebang true
+ #!/usr/bin/env blyx
+canReadCommandLineArgs true
+ use std::cli;
+ fn main() { let args = cli_args(); }
+canWriteToDisk true
+ use std::fs;
+ write_text("out.txt", "hello");
+hasSemanticIndentation false
+hasBuiltInRegex false
+hasHereDocs false
 
 example
  fn main() {
