@@ -12,6 +12,7 @@ writtenIn blyx
 
 isOpenSource true
 fileExtensions blyx
+clocExtensions blyx
 fileType text
 docs https://doc.blyx-lang.space/guide/language-reference
 spec https://github.com/Rahulchaube1/blyxxxx/blob/6f7426208f70fce2e040c177818363a29487847e/docs/spec/0.6.md
@@ -34,7 +35,7 @@ githubRepo https://github.com/Rahulchaube1/blyxxxx
  issues 9
  description The Blyx programming language. Build native Windows and Linux x64 executables with the self-hosted Blyx Direct compiler, or try Blyx in the WebAssembly playground.
 
-keywords actor as async await break const continue dyn else enum extern false fn for generate gpu if impl in let loop match mod move mut null orchestrate parallel pub reason ref return self struct super task tensor trait true type unsafe use where while
+keywords actor as async await break const continue dyn else enum extern false fn for generate gpu if impl in let loop match mod move mut null orchestrate parallel pub reason ref return self spawn struct super task tensor trait true type unsafe use where while
 
 lineCommentToken //
 multiLineCommentTokens /* */
