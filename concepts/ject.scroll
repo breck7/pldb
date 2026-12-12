@@ -1,0 +1,15 @@
+../code/conceptPage.scroll
+
+id ject
+name Ject
+appeared 2025
+tags pl
+description Ject is a dynamically typed scripting language implemented in Rust. Its CLI runs scripts, checks source, runs tests, and manages dependencies.
+website https://github.com/riffifi/ject
+githubRepo https://github.com/riffifi/ject
+fileExtensions ject jt
+writtenIn rust
+latestVersion 1.0.0
+
+example
+ print("Hello from Ject!")
