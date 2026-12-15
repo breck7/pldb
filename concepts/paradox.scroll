@@ -23,9 +23,86 @@ example
  show q
 
 lineCommentToken #
+printToken show
+assignmentToken =
+booleanTokens True False
 
 hasLineComments true
  # A comment
 hasComments true
+ # A comment
+hasAssignment true
+ p = future(p)
+hasIntegers true
+ # Exact integers of any size, like Python's: they never wrap around
+ n = 1071514531
+hasHexadecimals true
+ mask = 0xFF
+hasBinaryNumbers true
+ flags = 0b1010
+hasOctals true
+ perms = 0o17
+hasBooleans true
+ found = True
+hasLists true
+ count = [0] * 10
+hasZeroBasedNumbering true
+ first = d[0]
+hasBoundedCheckedArrays true
+ # Indexing past the end of a list crashes that timeline, so it can never be a consistent one
+hasFunctions true
+ def double(n):
+     return n * 2
+hasValueReturnedFunctions true
+ def double(n):
+     return n * 2
+hasConditionals true
+ if p * q != n:
+     p = p + 1
+hasIfs true
+ if p < 2:
+     p = p + 1
+hasIfElses true
+ if x > 0:
+     y = x
+ else:
+     y = -x
+hasTernaryOperators true
+ y = x if x > 0 else -x
+hasForLoops true
+ # Loops run over range(...) with bounds that are the same in every timeline
+ for i in range(10):
+     count[i] = 0
+hasOperators true
+ p * q != n
+hasInfixNotation true
+ seven = 3 + 4
+hasBinaryOperators true
+ x = x + 1
+hasUnaryOperators true
+ y = -x
+ ok = not found
+hasBitWiseOperators true
+ z = (x & 0xF) | (x ^ 1) << 1
+hasExpressions true
+ p * q
+hasStatements true
+ x = x + 1
+hasSemanticIndentation true
+ if x < 0:
+     x = 0 - x
+hasPrintDebugging true
+ # Prints p in every consistent timeline
+ show p
+hasDirectives true
+ # Whole-program lines read before the program runs
+ bits 16
+ prefer smallest x
+isCaseSensitive true
+hasWhileLoops false
+hasStrings false
+hasClasses false
+hasImports false
+hasBreak false
 
 githubRepo https://github.com/connabyss/past-forever
