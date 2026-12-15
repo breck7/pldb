@@ -6,8 +6,38 @@ appeared 2019
 creators Yanis Zafirópulos
 tags pl
 website https://arturo-lang.io
+latestVersion 0.11.0
+description Simple, expressive and portable programming language for efficient scripting. Code is a list of words, symbols and literal values, and there are no reserved words.
+fileExtensions art
+writtenIn nim
+isOpenSource true
+docs https://arturo-lang.io/documentation/
+discord https://discord.gg/YdVK2CB
+related rebol forth logo ruby haskell d smalltalk tcl lisp
+
+example
+ factorial: function [n][
+     switch n > 0 -> n * factorial n-1
+                  -> 1
+ ]
+ 
+ loop 1..19 [x]->
+     print ["Factorial of" x "=" factorial x]
+
+lineCommentToken ;
+printToken print
+stringToken "
+
+hasComments true
+hasLineComments true
+ ; A comment
+hasPrintDebugging true
+hasStrings true
+ "Hello world"
 
 clocExtensions art
+
+githubRepo https://github.com/arturo-lang/arturo
 
 domainName arturo-lang.io
  registered 2019
