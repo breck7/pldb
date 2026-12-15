@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id paradox
+name PARADOX
+appeared 2026
+creators connabyss
+tags pl
+website https://github.com/connabyss/past-forever/tree/main/paradox
+description A small language with time travel. Writing x = future(x) makes x start as the value it will have when the program ends. PARADOX runs the program for every value the future could send at once, using the Z3 solver, and keeps only the consistent timelines, so you write a check for an answer instead of a way to find it. It reports exactly how many answers exist, or a paradox when none do.
+fileExtensions px
+writtenIn python
+docs https://github.com/connabyss/past-forever/blob/main/paradox/README.md
+
+example
+ # Factoring by time travel. p and q are sent back from the future.
+ bits 32
+ n = 1071514531
+ p = future(p)
+ q = future(q)
+ if p < 2 or q < 2 or p > 65535 or q > 65535 or p * q != n or p > q:
+     p = p + 1
+ show p
+ show q
+
+lineCommentToken #
+
+hasLineComments true
+ # A comment
+hasComments true
+
+githubRepo https://github.com/connabyss/past-forever
