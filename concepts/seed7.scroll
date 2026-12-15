@@ -5,9 +5,11 @@ name Seed7
 appeared 2005
 creators Thomas Mertes
 tags pl
-website http://seed7.sourceforge.net
+website https://seed7.net
 lab https://sourceforge.net/p/seed7/mailman/seed7-users
 fileExtensions sd7 s7i
+writtenIn c seed7
+isOpenSource true
 
 fileType text
 rosettaCode http://www.rosettacode.org/wiki/Category:Seed7
@@ -37,6 +39,7 @@ leachim6 Seed7
   
 
 lineCommentToken #
+multiLineCommentTokens (* *)
 printToken writeln
 assignmentToken :=
 stringToken "
@@ -45,6 +48,9 @@ hasComments true
 hasOperatorOverloading true
 hasLineComments true
  # A comment
+hasMultiLineComments true
+ (* A comment
+ *)
 hasPrintDebugging true
 hasSemanticIndentation false
 hasAssignment true
@@ -64,6 +70,8 @@ wikipedia https://en.wikipedia.org/wiki/Seed7
 
 tiobe Seed7
 
-domainName seed7.sourceforge.net
+domainName seed7.net
+
+githubRepo https://github.com/ThomasMertes/seed7
 
 semanticScholar 0
