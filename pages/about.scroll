@@ -28,7 +28,7 @@ All data and source code used to generate this site are on GitHub.
  https://github.com/breck7/pldb GitHub
 
 ## Web server
-PLDB is an entirely static site. PLDB.info is served through Nginx with HTTPS. You can clone the source to PLDB and build it locally and use PLDB entirely offline on your own machine.
+PLDB is an entirely static site. pldb.io is served through Nginx with HTTPS. You can clone the source to PLDB and build it locally and use PLDB entirely offline on your own machine.
 
 ## Acknowledgements
 This site is powered by information and software from so many people and organizations, a few of which are listed on the acknowledgements page.
@@ -43,7 +43,7 @@ Below are the cloc stats for the pldb repo as of BUILT_ON_DAY.
 bash cd ..; cloc --quiet --vcs git . --read-lang-def=code/clocLangs.txt
 
 # Mirrors
-The URL for the official PLDB site is https://pldb.info. DNS will take that domain name and send your browser an IPv4 address. Your browser will send a request to that address which will reach a DigitalOcean server running Nginx. That server will send you the HTML, CSS, Javascript, PNGs, SVGs and JSON that make up the built website.
+The URL for the official PLDB site is https://pldb.io. DNS will take that domain name and send your browser an IPv4 address. Your browser will send a request to that address which will reach a DigitalOcean server running Nginx. That server will send you the HTML, CSS, Javascript, PNGs, SVGs and JSON that make up the built website.
  ../concepts/url.html URL
  ../concepts/dns.html DNS
  ../concepts/ipv4.html IPv4

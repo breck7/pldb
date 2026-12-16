@@ -89,7 +89,7 @@ function fetchUrl(url, timeoutMs = 20000, redirects = 0) {
   return new Promise((resolve, reject) => {
     if (redirects > 5) return reject(new Error('Too many redirects'))
     const mod = url.startsWith('https') ? https : http
-    const req = mod.get(url, { headers: { 'User-Agent': 'PLDB-LatestNews/1.0 (+https://pldb.info)' } }, res => {
+    const req = mod.get(url, { headers: { 'User-Agent': 'PLDB-LatestNews/1.0 (+https://pldb.io)' } }, res => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
         res.resume()
         const next = res.headers.location.startsWith('http')

@@ -765,7 +765,7 @@ datatable
       : ""
 
     return `../header.scroll
-baseUrl https://pldb.info/concepts/
+baseUrl https://pldb.io/concepts/
 title ${title} - ${lodash.upperFirst(primaryTagName)}
 
 printTitle ${title}
@@ -835,7 +835,7 @@ endColumns
       caption = `A photo of ${title}.`
     } else image = "screenshots/" + image
 
-    return `openGraphImage https://pldb.info/concepts/${image}
+    return `openGraphImage https://pldb.io/concepts/${image}
 image ${image}
  caption ${caption}`
   }

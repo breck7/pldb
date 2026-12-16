@@ -21,7 +21,7 @@ for (const id of ['abyss', 'chombit', 'faber', 'gooo', 'hybrix', 'kaikai', 'nlp-
   assert(ids.has(id), `Consolidated record missing: ${id}`)
 }
 const python = read('concepts/python.html')
-assert(python.includes('https://pldb.info/concepts/python.html'), 'Incorrect canonical URL')
+assert(python.includes('https://pldb.io/concepts/python.html'), 'Incorrect canonical URL')
 assert(python.includes('https://github.com/breck7/pldb/blob/main/concepts/python.scroll'), 'Incorrect edit link')
 assert(!python.includes('/edit.html?'), 'Unavailable ScrollHub editor linked')
 for (const file of ['index.html', 'search.html', 'news.html', 'pldb.csv', 'pldb.tsv', 'creators/creators.json', 'lists/top1000.html', 'features/hasBooleans.html']) {
