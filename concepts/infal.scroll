@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id infal
+name Infal
+appeared 2026
+creators unfalltable
+tags pl
+website https://github.com/unfalltable/infal
+download https://github.com/unfalltable/infal/releases/latest
+description Infal is a statically verified, capability-sandboxed programming language built for AI-authored and autonomous software. Its first-class syntax is multilingual Controlled Natural Language (English, Chinese, Japanese, Spanish) compiled to Proof-Carrying Bytecode and executed on a pure-Rust VM with Cranelift JIT, compile-time taint/effect/requirement verification, WebAssembly plugin sandboxing, and a built-in 25-tool MCP server.
+fileExtensions infal
+writtenIn rust
+isOpenSource false
+docs https://github.com/unfalltable/infal/blob/main/docs/tutorial/README.md
+reference https://github.com/unfalltable/infal/blob/main/benchmarks/v057_comparative/README.md
+reference https://github.com/unfalltable/infal/blob/main/docs/REQUIREMENT_INFERENCE.md
+
+example
+ #import "./meter_en.infal" as meter
+ #policy: allow_table readings
+ #policy: allow_domain example.invalid
+
+ #req meter.convert: returns (reading - offset) * scale
+ #req call db.exec exactly 1 times
+ #req in insert call db.exec before net.post
+ #req in duplicate forbid net.post
+
+ #fn report, public, params(id: str, raw: i64), returns i64
+   #return meter.save(id, meter.convert(raw, 2, 3))
+
+ #test insert
+   #mock_cap "db.exec", [{"changes": 1}]
+   #mock_cap "net.post", [{"status": 200}]
+   #assert report("A", 9) == 21
