@@ -2359,7 +2359,8 @@ tryItOnlineParser
  string sourceDomain tio.run
  float sortIndex 2.4
 
-twitterParser
+twitterNameParser
+ cue twitter
  extends abstractUniqueUrlMeasureParser
  description What is a URL to the official Twitter account of this thing, if any?
  string sourceDomain twitter.com

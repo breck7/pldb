@@ -72,7 +72,8 @@ nameLinkParser
  extends abstractUrlMeasureParser
  float sortIndex 1.9
 
-twitterParser
+twitterNameParser
+ cue twitter
  extends abstractStringMeasureParser
  float sortIndex 1.91
 

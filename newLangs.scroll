@@ -1,0 +1,12 @@
+importOnly
+
+Newly Added Languages
+ class pldbHomepageLink
+
+gitNew concepts
+ where file endsWith .scroll
+  orderBy -added
+   limit 0 10
+    compose newLink <a href="concepts/{id}.html">{name}</a>
+     printColumn newLink
+      join &nbsp;·&#32;

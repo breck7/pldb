@@ -11,7 +11,7 @@
     "test": "scroll list | scroll test",
     "format": "scroll list | scroll format",
     "open": "open index.html",
-    "up": "npm install --save-dev scroll@github:breck7/scroll#v180.0.1 scrollsdk@github:breck7/scrollsdk#v108.0.0",
+    "up": "npm install --save-dev scroll@github:breck7/scroll scrollsdk@github:breck7/scrollsdk#v108.0.0",
     "cloc": "cloc --vcs git . --read-lang-def=code/clocLangs.txt",
     "checkLinks": "npx linkinator http://localhost -r --silent --format CSV --skip '^(?!http://localhost)' > brokenLinks.txt"
   },
@@ -49,7 +49,7 @@
     "lodash": "^4.17.21",
     "monaco-editor": "^0.34.1",
     "numeral": "^2.0.6",
-    "scroll": "github:breck7/scroll#v180.0.1",
+    "scroll": "github:breck7/scroll",
     "scrollsdk": "github:breck7/scrollsdk#v108.0.0",
     "semver": "^7.6.2"
   },
