@@ -1,0 +1,15 @@
+
+../code/conceptPage.scroll
+
+id bytec
+name ByteC
+appeared 2026
+tags pl
+description A lightweight low-level programming language built around a 64-bit virtual machine, written in pure C11.
+writtenIn c
+isOpenSource true
+latestVersion 1.1.0
+fileType text
+fileExtensions bytec
+githubRepo https://github.com/ByteCompilier/ByteC
+summary ByteC is a low-level programming language written in C11. It uses a 64-bit register-based virtual machine with five general-purpose registers, a condition register, a built-in stack, and its own package manager called BPM.
