@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id una
+name Una
+appeared 2026
+tags pl
+website https://una-lang.org
+githubRepo https://github.com/una-lang/una
+isOpenSource true
+
+fileType text
+fileExtensions una
+lineCommentToken --
+hasLineComments true
+ -- A comment
+hasComments true
+ -- A comment
+hasSemanticIndentation true
+
+description A programming language for formal verification of AI-generated code. Each function's header states its contract, the authority it may use and how sensitive its data is, and the compiler proves the body against it with the Z3 SMT solver.
+
+example
+ --- The first letter of a word.
+ pub initial(word: Text) -> Text
+   requires word.len >= 1
+   ensures result.len == 1
+ =
+   word.slice(start: 0, end: 1)
