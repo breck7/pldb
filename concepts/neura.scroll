@@ -1,0 +1,52 @@
+../code/conceptPage.scroll
+
+id neura
+name Neura
+appeared 2026
+tags pl
+website https://libneura.github.io/neura/
+githubRepo https://github.com/libneura/neura
+isOpenSource true
+writtenIn cpp
+fileType text
+fileExtensions nra
+lineCommentToken //
+hasLineComments true
+hasComments true
+
+description A statically typed programming language with a C++20 compiler that lowers programs into deterministic neuron circuits (.nvr images run on the Neura Virtual Machine) and supports decompiling circuits back into readable representations.
+
+example
+ import Std.Io.Console as console;
+ import Std.Program as program;
+
+ let HelloWorld = module:program.Entry (
+     export override let main = func(args: string[]) -> program.ExitCode {
+         console.print_line("Hello, World!");
+         return program.ExitCode.Ok;
+     };
+ );
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
