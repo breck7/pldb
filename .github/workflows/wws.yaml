@@ -55,6 +55,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          # Scroll names its shared library files with a leading dot (.jquery..., .datatables...,
+          # .tableSearch.js). Without this, the artifact step drops them and pages 404 on them.
+          include-hidden-files: true
   deploy:
     needs: build
     runs-on: ubuntu-latest

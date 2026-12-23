@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id midi
+name MIDI
+appeared 1983
+creators Dave Smith and Ikutaro Kakehashi
+tags protocol binaryDataFormat
+website https://midi.org/
+spec https://midi.org/midi-1-0-core-specifications
+standsFor Musical Instrument Digital Interface
+lab Sequential Circuits && Roland Corporation
+description A technical standard describing a communication protocol, digital interface, and electrical connectors for connecting electronic musical instruments, computers, and related audio devices. It also defines the Standard MIDI File (SMF) format for storing and exchanging MIDI data.
+fileExtensions mid midi smf
+
+related velato cane
+fileType binary
+country United States and Japan
+reference https://midi.org/standard-midi-files-specification
+
+wikipedia https://en.wikipedia.org/wiki/MIDI

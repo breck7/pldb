@@ -1,16 +1,17 @@
-openGraphImage screenshot.jpg
+openGraphImage og.jpg
 title PLDB: a Programming Language DataBase
 
 rootHeader.scroll
 
 <center>
 # ~P~rogramming ~L~anguage ~D~ata~B~ase
- inlineMarkup ~ span style="color:black;"
- style color:#828282;
+ inlineMarkup ~ span
+ class pldbHomeTitle
 
 searchForm.scroll
 topLangs.scroll
 topTiobeLangs.scroll
+newLangs.scroll
 
 br 1
 

@@ -5,7 +5,7 @@ This branch merges the organization repository into the original repository; it 
 ## Compared histories
 
 - Original: `breck7/pldb`, `9108e8f682454c815c1a57159dfd59034e5e55bd`.
-- Organization: `Programming-Language-DataBase/pldb`, `22cf13b127a581c6d0a25c59f93301a39c99cf7e`.
+- Organization: `breck7/pldb`, `22cf13b127a581c6d0a25c59f93301a39c99cf7e`.
 - Before merging: 33 commits unique to the original and 131 unique to the organization. Equivalent cherry-picked changes exist in both histories, so these are not counts of distinct features.
 
 ## Resolution decisions

@@ -76,7 +76,7 @@ As my database improves I will refine my definitions and estimates accordingly.
 
 ohayoCode
  html.h1 How Many Programming Languages are there in the World?
- web.get http://pldb.info/pldb.csv
+ web.get http://pldb.io/pldb.csv
   filter.where type = pl
    show.rowCount
 

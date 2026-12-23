@@ -14,13 +14,13 @@ div
  span - Build the next great programming language
  span ·
  a Add
-  href https://github.com/Programming-Language-DataBase/pldb/new/main?filename=concepts/untitled.scroll&value=..%2Fcode%2FconceptPage.scroll%0A%0Aid%20%0Aname%20%0Aappeared%20%0Acreators%20%0Atags%20pl%0Awebsite%20%0Adescription%20%0A%0AgitRepo%20%0A%0Aexample%0A%20
+  href https://github.com/breck7/pldb/new/main?filename=concepts/untitled.scroll&value=..%2Fcode%2FconceptPage.scroll%0A%0Aid%20%0Aname%20%0Aappeared%20%0Acreators%20%0Atags%20pl%0Awebsite%20%0Adescription%20%0A%0AgitRepo%20%0A%0Aexample%0A%20
  span ·
  a Add Prompt
   href addPrompt.txt
  span ·
  a Issues
-  href https://issues.pldb.info/
+  href https://issues.pldb.io/
  span ·
  a About
   href BASE_URL/pages/about.html
@@ -42,6 +42,23 @@ div
  span ·
  a Acknowledgements
   href BASE_URL/pages/acknowledgements.html
+ span ·
+ a Theme: System
+  id pldbThemeToggle
+  title Switch between system, light, and dark themes
+  href javascript:pldbCycleTheme()
+
+script
+ const pldbThemes = ["System", "Light", "Dark"]
+ function pldbCycleTheme() {
+  const next = pldbThemes[(pldbThemes.indexOf(pldbThemeToggle.textContent.slice(7)) + 1) % 3]
+  if (next === "System") localStorage.removeItem("pldbTheme")
+  else localStorage.setItem("pldbTheme", next.toLowerCase())
+  pldbThemeToggle.textContent = "Theme: " + next
+  pldbApplyTheme()
+ }
+ const pldbSavedTheme = localStorage.getItem("pldbTheme")
+ if (pldbSavedTheme) pldbThemeToggle.textContent = "Theme: " + pldbSavedTheme[0].toUpperCase() + pldbSavedTheme.slice(1)
 
 BASE_URL/lists/autocompleteCombined.js
 script document.addEventListener("DOMContentLoaded", evt => initAutocomplete("trueBaseThemeHeaderSearch"))

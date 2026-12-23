@@ -29,7 +29,7 @@ const QUERIES = [
 
 function fetchUrl(url, timeoutMs = 15000) {
   return new Promise((resolve, reject) => {
-    const req = https.get(url, { headers: { 'User-Agent': 'PLDB-DblpGql/1.0 (+https://pldb.info)' } }, res => {
+    const req = https.get(url, { headers: { 'User-Agent': 'PLDB-DblpGql/1.0 (+https://pldb.io)' } }, res => {
       if (res.statusCode < 200 || res.statusCode >= 300) {
         res.resume()
         return reject(new Error(`HTTP ${res.statusCode}`))

@@ -1,0 +1,95 @@
+../code/conceptPage.scroll
+
+id almide
+name Almide
+appeared 2026
+tags pl
+website https://almide.github.io/
+latestVersion 0.70.2
+webRepl https://almide.github.io/playground/
+description Almide is a statically typed programming language for code that AI agents write and edit. The compiler checks safety: it infers ownership, so neither people nor agents write it, and its diagnostics name the fix. One source compiles to native binaries through Rust and directly to WebAssembly, and every WebAssembly build writes out evidence of what the compiler did, which a separate program checks before the output file is written.
+fileExtensions almd
+writtenIn rust
+compilesTo rust wasm
+influencedBy rust
+docs https://almide.github.io/docs/
+githubRepo https://github.com/almide/almide
+isOpenSource true
+fileType text
+
+example
+ type Order = { id: Int, items: List[String], total: Int }
+ 
+ fn large(orders: List[Order]) -> List[Order] =
+   orders |> list.filter((o) => o.total > 500)
+ 
+ fn main() -> Unit = {
+   let orders: List[Order] = [
+     { id: 1, items: ["pen", "ink"], total: 260 },
+     { id: 2, items: ["desk"], total: 900 },
+   ]
+   let big = large(orders)
+   println("${list.len(orders)} orders, ${list.len(big)} large")
+   for o in orders {
+     println("${o.id}: ${list.join(o.items, ", ")}")
+   }
+ }
+
+hasComments true
+ // A comment runs to the end of the line.
+hasLineComments true
+ // A comment runs to the end of the line.
+lineCommentToken //
+hasMultiLineComments true
+ /* A comment
+    over two lines. */
+multiLineCommentTokens /* */
+hasPrintDebugging true
+ println("Hello, world!")
+printToken println
+hasStrings true
+ "Hello, world!"
+stringToken "
+hasImports true
+ import fs
+hasIntegers true
+ let count = 3
+hasFloats true
+ let ratio = 0.75
+hasBooleans true
+ let ready = true
+booleanTokens true false
+hasStaticTyping true
+hasTypeInference true
+ let words = ["a", "b"]
+hasFunctions true
+ fn square(x: Int) -> Int = x * x
+hasAnonymousFunctions true
+ [1, 2, 3] |> list.map((n) => n * 2)
+hasGenerics true
+ fn first[T](xs: List[T], fallback: T) -> T =
+   match list.get(xs, 0) {
+     some(x) => x,
+     none => fallback,
+   }
+hasAlgebraicTypes true
+ type Shape =
+   | Circle(Float)
+   | Rectangle(Float, Float)
+hasPatternMatching true
+ fn area(s: Shape) -> Float =
+   match s {
+     Circle(r) => 3.14159 * r * r,
+     Rectangle(w, h) => w * h,
+   }
+hasPipes true
+ orders |> list.filter((o) => o.total > 500)
+hasLists true
+ let words = ["a", "b"]
+hasConditionals true
+ fn sign(n: Int) -> String =
+   if n < 0 then "negative" else "non-negative"
+hasForEachLoops true
+ for o in orders {
+   println("${o.id}")
+ }

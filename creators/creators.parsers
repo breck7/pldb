@@ -11,7 +11,8 @@ pldbInterviewParser
  description A link to their PLDB interview.
  extends abstractUrlMeasureParser
  float sortIndex 1.21
-twitterParser
+twitterNameParser
+ cue twitter
  extends abstractUrlMeasureParser
  float sortIndex 1.3
 bornParser

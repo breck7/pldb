@@ -1,0 +1,274 @@
+../code/conceptPage.scroll
+
+id neura
+name Neura
+appeared 2026
+creators Koyak
+tags pl
+website https://libneura.github.io/neura/
+description A statically typed programming language with a C++20 compiler that lowers programs into deterministic neuron circuits (.nvr images run on the Neura Virtual Machine) and supports decompiling circuits back into readable representations.
+fileExtensions nra
+writtenIn cpp
+
+isOpenSource true
+fileType text
+rosettaCode https://rosettacode.org/wiki/Category:Neura
+
+example
+ import Std.Io.Console as console;
+ import Std.Program as program;
+ 
+ let HelloWorld = module:program.Entry (
+     export override let main = func(args: string[]) -> program.ExitCode {
+         console.println("Hello, World!");
+         return program.ExitCode.Ok;
+     };
+ );
+
+githubRepo https://github.com/libneura/neura
+
+lineCommentToken //
+printToken console.println
+stringToken "
+assignmentToken =
+booleanTokens true false
+includeToken import
+
+hasComments true
+ // A comment
+hasLineComments true
+ // A comment
+hasDocComments true
+ /// @brief Sums the positive integers through the inclusive limit.
+hasStrings true
+ "Hello, World!"
+hasEscapeCharacters true
+ "a\tb\n\"c\""
+hasVariableSubstitutionSyntax true
+ let n = 3;
+ console.println($"n={n}");
+hasIntegers true
+ 42
+hasDecimals true
+ 12345
+hasFloats true
+ 3.14
+hasScientificNotation true
+ let x = 1.5e3;
+hasBooleans true
+ true false
+hasNull true
+ nil
+hasStaticTyping true
+hasTypeAnnotations true
+ let total: int32 = 0;
+hasTypeInference true
+ let n = 3;
+hasTypeAliases true
+ // A type definition gives an existing type another name.
+ export let UserId = int32;
+hasGenerics true
+ export let identity = func<T>(value: T) -> T {
+     return value;
+ };
+hasTypeParameters true
+ export let Box = class<T> (export let value: T) (
+     export let get = func() -> T {
+         return value;
+     };
+ );
+hasClasses true
+ export let Animal = class (
+     export let name: string = "Animal";
+ );
+hasConstructors true
+ export let init = func(name: string, opening: int) {
+     owner = name;
+     balance = opening;
+ };
+hasInheritance true
+ export let Dog = class:Animal (
+     export override let speak = func() -> string {
+         return name + " barks";
+     };
+ );
+hasInterfaces true
+ export let Named = interface (
+     export let name = func -> string;
+ );
+hasStructs true
+ // Records
+ export const Point = record (x: int, y: int);
+hasEnums true
+ export const Endpoint = enum (Origin, At { point: Point });
+hasMethods true
+ export let speak = func() -> string {
+     return name + " makes a sound";
+ };
+hasStaticMethods true
+ static const load_default_name = func -> string => DefaultName;
+hasMemberVariables true
+ export let name: string = "Animal";
+hasSelfOrThisWord true
+ instance.value = initial;
+hasReferences true
+ let x = 3;
+ let p = &x;
+hasFunctions true
+ export let sum_to = func(limit: int32) -> int32 {
+     // ...
+ };
+hasAnonymousFunctions true
+ let lengths = transform(words, func(word) => word.byte_length);
+hasFirstClassFunctions true
+ export const make_adder = func(offset: int) -> func(int) -> int {
+     return new func(value: int) -> int {
+         return value + offset;
+     };
+ };
+hasFnArguments true
+hasNamedArguments true
+ schedule("restore", urgent: true);
+hasDefaultParameters true
+ export const schedule = func(job: string, retries: int = 3, urgent: bool = false) -> string {
+     return job;
+ };
+hasVariadicFunctions true
+ // args: ...string
+hasFunctionOverloading true
+ const write = func(text: string) {
+     write(text, text.byte_length);
+ } or func(text: string, byte_count: int) {
+     console.println(text.substring(0, byte_count));
+ };
+hasValueReturnedFunctions true
+hasVoidFunctions true
+hasImports true
+ import Std.Io.Console as console;
+hasExports true
+ export let message = func(name: string) -> string {
+     return "Hello, " + name;
+ };
+hasModules true
+ let Greetings = module (
+     export let message = func(name: string) -> string {
+         return "Hello, " + name;
+     };
+ );
+hasAccessModifiers true
+ export
+hasConstants true
+ export const make_adder = func(offset: int) -> func(int) -> int {
+     // ...
+ };
+hasAssignment true
+ let x = 0;
+ x = 20;
+hasStatements true
+hasExpressions true
+hasStatementTerminatorCharacter true
+ ;
+hasConditionals true
+hasIfs true
+hasIfElses true
+ if (value < 0) {
+     name = "negative";
+ } else {
+     name = "positive";
+ }
+hasWhileLoops true
+ while (done < steps) {
+     done = done + 1;
+ }
+hasForLoops true
+ for (let i: int = 0; i < marks; i++) {
+     result += "!";
+ }
+hasForEachLoops true
+ for (let item: T in items) {
+     result.append(convert(item));
+ }
+hasBreak true
+hasContinue true
+hasPatternMatching true
+ return match (outcome) {
+     result.Result.Ok(count) => "count " + count.to_string(),
+     result.Result.Err(failure) => error.message(failure),
+ };
+hasGenerators true
+ const squares = iterator(count: int) -> int {
+     for (let index = 0; index < count; index++) {
+         yield index * index;
+     }
+ };
+hasOperators true
+hasBinaryOperators true
+hasUnaryOperators true
+hasBitWiseOperators true
+hasIncrementAndDecrementOperators true
+ total += current++;
+hasRangeOperators true
+ for (let value in 0 ..= upper) {
+     result.append(value * value);
+ }
+hasStringConcatOperator true
+ "Hello, " + name
+hasInfixNotation true
+hasLists true
+ last queue: List<string> = new(["first"]);
+ queue.append("second");
+hasMaps true
+ import Std.Collections.Map as maps;
+ last prices = maps.create<string, int>();
+hasSets true
+ import Std.Collections.Set as sets;
+ last seen = sets.create<string>();
+hasMapFunctions true
+hasSingleTypeArrays true
+ last names: string[] = ["Ada", "Lin"];
+hasZeroBasedNumbering true
+ names[0] = "Grace";
+hasBoundedCheckedArrays true
+ // names[2] and names[-1] raise a bounds error
+hasStandardLibrary true
+hasPrintDebugging true
+ console.println("Hello, World!");
+hasGarbageCollection true
+hasDisposeBlocks true
+ using (const source = files.open(path, files.OpenMode.Read)?) {
+     let data = source.read(16)?;
+     return Result<int>.Ok(data.length);
+ }
+hasSourceMaps true
+supportsBreakpoints true
+hasReservedWords true
+isCaseSensitive true
+canReadCommandLineArgs true
+ export override let main = func(args: string[]) -> program.ExitCode {
+     // ...
+ }
+canWriteToDisk true
+
+hasMultiLineComments false
+hasMultilineStrings false
+hasHexadecimals false
+hasBinaryNumbers false
+hasOctals false
+hasDynamicTyping false
+hasImplicitTypeConversions false
+hasExceptions false
+hasTryCatch false
+hasGotos false
+hasTernaryOperators false
+hasAsyncAwait false
+hasOperatorOverloading false
+hasArraySlicingSyntax false
+hasSemanticIndentation false
+hasUnicodeIdentifiers false
+letterFirstIdentifiers false
+canDoShebang false
+canUseQuestionMarksAsPartOfIdentifier false
+hasLabels false
+hasRegularExpressionsSyntaxSugar false
+hasDynamicProperties false
+hasAssertStatements false

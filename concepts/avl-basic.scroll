@@ -1,0 +1,112 @@
+../code/conceptPage.scroll
+
+id avl-basic
+name AVL BASIC
+appeared 2026
+creators José Antonio Ávila
+tags pl
+website https://github.com/dobleproblema/AVL-BASIC
+download https://github.com/dobleproblema/AVL-BASIC/releases/latest
+screenshot avl-basic.png
+aka AVL-BASIC
+description AVL BASIC is a BASIC interpreter for Windows, Linux and macOS. It combines classic line-numbered programming and immediate mode with a full-screen editor and debugger, matrix operations, sound synthesis, and built-in 2D and 3D graphics with dynamic lighting and shadows.
+fileExtensions bas
+dialectOf basic
+writtenIn rust
+isOpenSource true
+docs https://github.com/dobleproblema/AVL-BASIC/blob/main/MANUAL.txt
+reference https://github.com/dobleproblema/AVL-BASIC/blob/main/MANUAL.es.txt
+reference https://gotbasic.com/alphabetical.html#a
+reference https://github.com/dobleproblema/AVL-BASIC/blob/main/samples/3d-shadow.bas
+reference https://github.com/dobleproblema/AVL-BASIC/tree/main/samples
+
+example
+ 100 REM Move the light with the mouse. S toggles shadows, C the 60 FPS cap, ESC exits.
+ 105 REM Q cycles the shadow map scale through 100%, 75%, 50% and 25%.
+ 110 MODE 640 : SCREEN : RAD : MAT BASE 0 : PAPER RGB(9,13,21) : CLG : MOUSE ON
+ 120 DIM D(WIDTH-1,HEIGHT-1) : SMALLFONT TRANSPARENT
+ 130 GOSUB MakeArch : GOSUB MakeFloor
+ 140 MESHPOSE 0,0,0,0,0,0
+ 150 MX=170 : MY=450 : LightY=4 : Shadows=1 : Cap=1
+ 155 ShadowScale=1
+ 160 ON MOUSE MOVE GOSUB MoveLight : ON MOUSE LEFTDRAG GOSUB MoveLight : ON MOUSE RIGHTDRAG GOSUB MoveLight
+ 170 Last=TIME
+ 200 MainLoop:
+ 210 LightX=4*(MX/WIDTH-.5) : LightZ=4*(MY/HEIGHT-.5)
+ 220 MESHLIGHT LightX,LightY,LightZ,.16,2.8,.08,.8
+ 230 REM Rebuild the map only when the light moves or its resolution changes.
+ 240 IF Shadows AND (MapReady=0 OR LightX<>MapX OR LightZ<>MapZ) THEN
+ 245   MESHSHADOW SCALE ShadowScale
+ 250   MESHCAMERA LightX,LightY,LightZ,LightX,0,LightZ,160
+ 260   CLG OFFSCREEN : MAT D=0
+ 270   GMESH D,ArchV,ArchF SCENE
+ 280   MESHSHADOW MAP D,1
+ 290   MapX=LightX : MapZ=LightZ : MapReady=1
+ 300 ENDIF
+ 310 REM One USE applies the shadow to both the arch and the floor.
+ 320 MESHCAMERA 5,5.2,7.5,0,.7,0,520
+ 330 CLG OFFSCREEN : MAT D=0
+ 335 IF Shadows THEN MESHSHADOW USE 1
+ 340 GMESH D,ArchV,ArchF SCENE
+ 360 GMESH D,FloorV,FloorF SCENE
+ 370 MESHPROJECT LightX,LightY,LightZ,PX,PY,Q
+ 380 INK RGB(255,231,152) : CIRCLE PX,PY,7 : FCIRCLE PX,PY,3
+ 390 INK RGB(235,240,255) : LOCATE 3,2 : GPRINT "GMESH + MESHSHADOW   ";USING "####.0";FPS;" FPS"
+ 395 LOCATE 55,2 : GPRINT "Q: MAP ";TRIM$(STR$(100*ShadowScale));"%"
+ 400 LOCATE 3,28 : GPRINT "MOUSE: LIGHT  S: SHADOWS ";IIF(Shadows,"ON","OFF");"  C: CAP ";IIF(Cap,"ON","OFF");"  ESC: EXIT"
+ 410 IF Cap THEN FRAME 60 ELSE FRAME
+ 420 Count=Count+1 : Now=TIME
+ 430 IF Now-Last>=.5 THEN FPS=Count/(Now-Last) : Count=0 : Last=Now
+ 440 K$=UPPER$(INKEY$)
+ 450 IF K$=CHR$(27) THEN SCREEN CLOSE : END
+ 460 IF K$="S" THEN Shadows=1-Shadows
+ 465 IF K$="Q" THEN ShadowScale=IIF(ShadowScale=.25,1,ShadowScale-.25) : MapReady=0
+ 470 IF K$="C" THEN Cap=1-Cap
+ 475 IF K$="C" OR K$="Q" THEN Count=0 : Last=TIME : FPS=0
+ 480 GOTO MainLoop
+ 500 MoveLight:
+ 510 MX=MAX(0,MIN(WIDTH-1,MOUSEX)) : MY=MAX(0,MIN(HEIGHT-1,MOUSEY)) : RETURN
+ 600 MakeArch:
+ 610 REM Each pair of vertices forms one side of the arch. Store radius, Z and normal components.
+ 620 DIM Profile(7,3) : MAT READ Profile
+ 630 DATA 1.35,.35,0,1, 1,.35,0,1
+ 640 DATA 1.35,-.35,0,-1, 1,-.35,0,-1
+ 650 DATA 1.35,-.35,1,0, 1.35,.35,1,0
+ 660 DATA 1,-.35,-1,0, 1,.35,-1,0
+ 670 Segments=32 : DIM ArchV(8*(Segments+3)-1,8),ArchF(4*(Segments+2)-1,3)
+ 680 REM Sweep the profile around a semicircle. The first and last sections extend to the floor.
+ 690 FOR I=0 TO Segments+2
+ 700   Angle=PI*MAX(0,MIN(Segments,I-1))/Segments
+ 710   Y=IIF(I=0 OR I=Segments+2,0,1)
+ 720   FOR J=0 TO 7
+ 730     K=8*I+J : Radius=Profile(J,0) : Normal=Profile(J,2)
+ 740     ArchV(K,0)=Radius*COS(Angle) : ArchV(K,1)=Y+Radius*SIN(Angle) : ArchV(K,2)=Profile(J,1)
+ 750     ArchV(K,3)=Normal*COS(Angle) : ArchV(K,4)=Normal*SIN(Angle) : ArchV(K,5)=Profile(J,3)
+ 760     ArchV(K,6)=230 : ArchV(K,7)=167 : ArchV(K,8)=95
+ 770   NEXT J
+ 780 NEXT I
+ 790 FOR I=0 TO 4*(Segments+2)-1
+ 800   K=2*I : ArchF(I,0)=K : ArchF(I,1)=K+1 : ArchF(I,2)=K+9 : ArchF(I,3)=K+8
+ 810 NEXT I : RETURN
+ 900 MakeFloor:
+ 910 REM The grid carries smooth lighting. MESHSHADOW resolves the shadow at each pixel.
+ 920 Cells=16 : Stride=Cells+1 : DIM FloorV(Stride*Stride-1,8),FloorF(Cells*Cells-1,3)
+ 930 FOR I=0 TO Cells : FOR J=0 TO Cells
+ 940   K=I*Stride+J : FloorV(K,0)=6.4*I/Cells-3.2 : FloorV(K,2)=6.4*J/Cells-3.2
+ 950   FloorV(K,4)=1 : FloorV(K,6)=122 : FloorV(K,7)=157 : FloorV(K,8)=165
+ 960 NEXT J : NEXT I
+ 970 FOR I=0 TO Cells-1 : FOR J=0 TO Cells-1
+ 980   K=I*Stride+J : Face=I*Cells+J
+ 990   FloorF(Face,0)=K : FloorF(Face,1)=K+1 : FloorF(Face,2)=K+Stride+1 : FloorF(Face,3)=K+Stride
+ 1000 NEXT J : NEXT I : RETURN
+
+lineCommentToken '
+printToken PRINT
+
+hasLineComments true
+ 10 ' This is a comment
+hasPrintDebugging true
+ 10 PRINT "Hello, world!"
+hasSemanticIndentation false
+
+githubRepo https://github.com/dobleproblema/AVL-BASIC

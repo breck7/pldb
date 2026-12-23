@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id trawl
+name Trawl
+appeared 2026
+creators connabyss
+tags pl
+website https://github.com/connabyss/trawl
+webRepl https://connabyss.github.io/trawl/
+latestVersion 0.2.0
+description A small stack language for searching for patterns in the integers: iterate a rule, find the loops, search for the first number with a property. Exact whole numbers of any size, loops that prove when they are stuck, and a native compiler through C for long searches. Its searches found new terms of OEIS A343507 (Erdős problem 727).
+fileExtensions trawl tide
+writtenIn python c
+related forth
+docs https://github.com/connabyss/trawl/blob/main/docs/SPEC.md
+
+example
+ # The first terms of OEIS A343507, each searched from scratch: prints n and a(n).
+ use a343507
+ 1 dup . 0 3000000000 search . 10 emit
+ 2 dup . 0 3000000000 search . 10 emit
+ 3 dup . 0 3000000000 search . 10 emit
+
+githubRepo https://github.com/connabyss/trawl

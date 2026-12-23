@@ -1,0 +1,128 @@
+../code/conceptPage.scroll
+
+id h
+name H
+appeared 2026
+creators buntatoes
+tags pl
+website https://github.com/buntatoes/h-lang
+spec https://github.com/buntatoes/h-lang/blob/main/SPEC.md
+latestVersion 0.3.4
+releaseNotes https://github.com/buntatoes/h-lang/releases
+description H is a statically typed, ahead-of-time compiled programming language with Ruby-inspired syntax for application and systems programming. It features compile-time nil safety, an optional tracing garbage collector alongside compile-time @[nogc] verification and freestanding builds, an LLVM-C native backend and a bootstrap C backend, and C, C++, and V interop.
+fileExtensions hln
+writtenIn h c
+compilesTo llvmir c
+
+isOpenSource true
+influencedBy ruby
+docs https://github.com/buntatoes/h-lang/tree/main/wiki
+fileType text
+
+example
+ struct Vec2
+   x: F64
+   y: F64
+ 
+   @[nogc]
+   def +(other: Vec2) -> Vec2
+     Vec2.new(@x + other.x, @y + other.y)
+   end
+ 
+   @[nogc]
+   def length_sq() -> F64
+     @x * @x + @y * @y
+   end
+ end
+ 
+ def main() -> I32
+   pos = Vec2.new(3.0, 4.0) + Vec2.new(1.0, -1.0)
+   total = 0
+   for i in 1..=5
+     total += i
+   end
+   puts("pos=(#{pos.x}, #{pos.y}) len2=#{pos.length_sq} sum=#{total}")
+   0
+ end
+
+githubRepo https://github.com/buntatoes/h-lang
+keywords def mut end struct union class enum interface const if elsif else unless while for in match when break next return extern import and or not true false nil do with_arena defer fn yield
+
+lineCommentToken #
+printToken puts
+stringToken "
+includeToken import
+booleanTokens true false
+assignmentToken =
+
+hasComments true
+ # Single-line comment
+hasLineComments true
+ # Single-line comment
+hasMultiLineComments false
+hasPrintDebugging true
+ puts("Hello from H!")
+hasStrings true
+ "Hello from H!"
+hasVariableSubstitutionSyntax true
+ "pos=(#{pos.x}, #{pos.y})"
+hasImports true
+ import "std/fs"
+hasConstants true
+ const max_items: U32 = 64
+hasIntegers true
+ count = 42
+hasFloats true
+ ratio = 0.75
+hasBooleans true
+ ready = true
+hasNull true
+ mentor: Player? = nil
+hasStaticTyping true
+hasTypeInference true
+ total = 0
+hasTypeAnnotations true
+ x: F64
+hasAssignment true
+ total = 0
+hasFunctions true
+ def add(a: I64, b: I64) -> I64
+   a + b
+ end
+hasFirstClassFunctions true
+ cb = &triple
+hasAnonymousFunctions true
+ fn(n: I64) -> I64 do n * 2 end
+hasVariadicFunctions true
+ extern "C" def printf(fmt: Ptr[U8], ...) -> I32
+hasStructs true
+hasClasses true
+hasEnums true
+hasInterfaces true
+hasGenerics true
+ Ptr[U8]
+hasPatternMatching true
+ match word
+   when "def"
+     true
+   else
+     false
+ end
+hasPointers true
+ Ptr[U8]
+hasGarbageCollection true
+hasManualMemoryManagement true
+hasOperatorOverloading true
+ def +(other: Vec2) -> Vec2
+   Vec2.new(@x + other.x, @y + other.y)
+ end
+hasMethodChaining true
+hasConditionals true
+hasWhileLoops true
+hasForEachLoops true
+hasRangeOperators true
+ 1..=5
+hasBitWiseOperators true
+hasSemanticIndentation false
+hasStatementTerminatorCharacter false
+hasTernaryOperators false
