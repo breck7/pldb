@@ -49,8 +49,8 @@ for (const f of [
 for (const f of [
   "404.html", "add.html", "add.txt", "addPrompt.txt", "conceptsSitemap.txt",
   "csv.html", "csv.txt", "download.html", "download.txt",
-  "index.html", "index.txt", "readme.html", "readme.txt",
-  "readmePrompt.txt", "releaseNotes.html", "releaseNotes.txt",
+  "index.html", "index.txt", "LLMSkills.html", "LLMSkills.txt",
+  "readme.html", "readme.txt", "readmePrompt.txt", "releaseNotes.html", "releaseNotes.txt",
   "search.html", "search.txt", "sitemap.txt"
 ]) rm(f)
 

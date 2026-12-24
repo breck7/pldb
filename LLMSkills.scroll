@@ -1,0 +1,150 @@
+title LLM Skills for PLDB
+
+rootHeader.scroll
+
+printTitle
+
+mediumColumns 1
+
+PLDB is a public-domain ScrollSet and static site about programming languages. Everything is plain text, so LLMs can help with research, data entry, cleanup, writing, and code.
+
+This page lists repeatable skills an LLM can perform in this repository. When writing skills for tools that support the open Agent Skills format (`SKILL.md`), follow the current specification at https://agentskills.io/specification.
+
+## Ground rules
+
+- Read the relevant source files before editing, and keep changes small and focused.
+- Edit the source `.scroll`/`.parsers`/`.js`/`.css` files, not generated files like `pldb.json`, `measures.csv`, or `.html`.
+- Cite sources for facts. Do not invent dates, creators, versions, URLs, or feature support.
+- Never delete people from `pages/contributors.scroll` or `creators/creators.scroll`. Improve or add instead.
+- After changing source files, run the build and checks so the site and exports stay in sync.
+- Leave staging, commits, and pushes for the human reviewer.
+
+## Skill: Add a programming language
+
+Use when a language is missing from PLDB.
+
+- Create `concepts/<id>.scroll`. Use a lowercase slug for `<id>`.
+- Start with `../code/conceptPage.scroll`, then add required measures: `id`, `name`, `appeared`, and `tags` (usually `tags pl`).
+- Add useful verified measures such as `creators`, `website`, `description`, `gitRepo`, `repoStats`, `writtenIn`, `example`, `wikipedia`, `latestVersion`, and `keywords`.
+- See `add.html` or `code/conceptPage.scroll` for the current template.
+- Rebuild and verify the new page exists at `concepts/<id>.html`.
+
+code
+ cd pldb
+ npm run build
+ node code/test_consolidation.js
+
+## Skill: Improve an existing concept
+
+Use when a language or computing concept has missing or outdated facts.
+
+- Open the matching `concepts/<id>.scroll`.
+- Check `code/measures.parsers` for available measure names and definitions before adding new ones.
+- Fill gaps with sourced facts: website, docs, creator, appeared year, latest version, `writtenIn`, examples, community links, and feature booleans with examples.
+- Prefer existing specialized measures such as `wikipedia`, `gitRepo`, `reddit`, `twitter`, `helloWorldCollection`, and `example`.
+- Add a `reference` link when a fact needs a citation.
+- Rebuild and check that the concept page and exports still generate.
+
+## Skill: Add a language creator
+
+Use when a language creator is missing from the creator list.
+
+- Add a concept to `creators/creators.scroll` using `name` as the concept delimiter.
+- Common measures: `homepage`, `gits`, `twitter`, `born`, `died`, `wikipedia`, and `country`.
+- Match the creator name used in the language's `creators` measure.
+- Rebuild `creators/` and the site.
+
+code
+ node node_modules/scroll/scroll.js build creators
+
+## Skill: Add a conference or event
+
+Use for programming language conferences and related events.
+
+- Add a concept to `lists/events.scroll`.
+- Common measures: `name`, `status`, `series`, `starts`, `year`, `days`, `location`, `country`, `nameLink`, `twitter`, and `twitterLink`.
+- Keep events in chronological order and verify dates/links.
+- Rebuild `lists/`.
+
+## Skill: Add a podcast, livestream, or book
+
+Use when a programming-language media item is missing.
+
+- Podcasts live in `lists/podcasts.scroll`. Include `website`, `description`, `creators`, `started`, `episodes`, and relevant Apple/YouTube links.
+- Livestreams live in `lists/livestreamers.scroll`. Include `name`, `started`, `twitchUrl`, `youtubeUrl`, and `subscribers` where known.
+- Books live in `books/books.scroll`. Include `bookTitle`, `authors`, `year`, `publisher`, `languagesUsed`, `pages`, `homepage`, and optional `pdf`/`source`.
+- Rebuild the matching folder after editing.
+
+## Skill: Write a blog post or analysis
+
+Use when publishing an article, interview, or data-backed post.
+
+- Create `blog/<slug>.scroll` using the metadata and structure of existing posts such as `blog/hello-world-year-7.scroll`.
+- Include `title`, `authors`, `date`, `tags`, and `postHeader.scroll`, then end with `footer.scroll`.
+- Link concepts using relative `../concepts/<id>.html` links and link sources.
+- Add charts or data from PLDB exports when useful.
+- Rebuild `blog/` and check the generated post, feed, and homepage links.
+
+## Skill: Refresh contributors and acknowledgements
+
+Use when GitHub contributors or acknowledgement data need updating.
+
+- Run the merge script. It preserves existing people and refreshes live contributors and profile fields.
+
+code
+ node code/fetchContributors.mjs
+ cd pages && node ../node_modules/scroll/scroll.js build
+
+- `pages/contributors.scroll` is the source ScrollSet; `contributors.json`, `.tsv`, and `.csv` are generated.
+- Do not remove historical contributors from `pages/contributors.scroll`.
+
+## Skill: Fix links and clean up data
+
+Use when links, exports, or page rendering have issues.
+
+- Search for missing or stale URLs in `concepts/`, `lists/`, `creators/`, and `books/`.
+- Prefer fixing the source value over deleting a concept or person.
+- For a local broken-link crawl, start the site locally and run the link checker.
+
+code
+ npm run build:serve
+ # In another terminal:
+ npm run checkLinks
+
+- Re-run the build and `node code/test_consolidation.js` after edits.
+
+## Skill: Improve measures, rankings, or site code
+
+Use when changing how PLDB measures or presents data.
+
+- Measure definitions live in `code/measures.parsers`; derived data/tables live in `Computer.js`.
+- Ranking docs live in `pages/the-rankings-algorithm.scroll`.
+- Site theme and header/footer styling live in `TrueBaseTheme.css`, `header.scroll`, and `footer.scroll`.
+- Scripts and importers live in `code/` and `cli.js`.
+- Keep generated `pldb.*`, `measures.*`, and HTML files in sync by rebuilding.
+
+## Skill: Improve or add a data importer
+
+Use when a data source such as Wikipedia, GitHub, DBLP, or a package registry should be refreshed or added.
+
+- Existing importers and commands live in `cli.js` and `code/`.
+- Respect source rate limits and terms, and keep imports deterministic and reviewable.
+- Write updates back to the source Scroll files, not directly to generated exports.
+- Verify the written changes with a diff and run the build plus consolidation checks.
+
+## Skill: Run a full verification pass
+
+Use before proposing any change.
+
+code
+ npm run build
+ node code/test_consolidation.js
+ npm test
+
+- `npm run build` builds the entire site (about two minutes on CI).
+- `node code/test_consolidation.js` checks exports, concept pages, links, and key outputs.
+- `npm test` runs Scroll tests across the repository.
+- `npm run format` formats Scroll files if needed.
+- `node clean.js` removes generated build artifacts without touching source files.
+
+footer.scroll
