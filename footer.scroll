@@ -43,22 +43,36 @@ div
  a Acknowledgements
   href BASE_URL/pages/acknowledgements.html
  span ·
- a Theme: System
+ a
   id pldbThemeToggle
+  class pldbThemeToggle
   title Switch between system, light, and dark themes
+  aria-label Switch between system, light, and dark themes
   href javascript:pldbCycleTheme()
+  span brightness_auto
+   id pldbThemeIcon
+   class material-symbols-outlined
 
 script
  const pldbThemes = ["System", "Light", "Dark"]
+ const pldbThemeIcons = {System: "brightness_auto", Light: "light_mode", Dark: "dark_mode"}
+ function pldbSetThemeLabel(theme) {
+  const label = "Theme: " + theme + " (click to change)"
+  pldbThemeToggle.title = label
+  pldbThemeToggle.setAttribute("aria-label", label)
+  pldbThemeIcon.textContent = pldbThemeIcons[theme]
+ }
  function pldbCycleTheme() {
-  const next = pldbThemes[(pldbThemes.indexOf(pldbThemeToggle.textContent.slice(7)) + 1) % 3]
+  const saved = localStorage.getItem("pldbTheme")
+  const current = saved ? saved[0].toUpperCase() + saved.slice(1) : "System"
+  const next = pldbThemes[(pldbThemes.indexOf(current) + 1) % pldbThemes.length]
   if (next === "System") localStorage.removeItem("pldbTheme")
   else localStorage.setItem("pldbTheme", next.toLowerCase())
-  pldbThemeToggle.textContent = "Theme: " + next
+  pldbSetThemeLabel(next)
   pldbApplyTheme()
  }
  const pldbSavedTheme = localStorage.getItem("pldbTheme")
- if (pldbSavedTheme) pldbThemeToggle.textContent = "Theme: " + pldbSavedTheme[0].toUpperCase() + pldbSavedTheme.slice(1)
+ pldbSetThemeLabel(pldbSavedTheme ? pldbSavedTheme[0].toUpperCase() + pldbSavedTheme.slice(1) : "System")
 
 BASE_URL/lists/autocompleteCombined.js
 script document.addEventListener("DOMContentLoaded", evt => initAutocomplete("trueBaseThemeHeaderSearch"))

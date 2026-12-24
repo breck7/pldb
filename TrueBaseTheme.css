@@ -77,6 +77,15 @@
   font-size: var(--pldbUiFont);
   line-height: 1.5;
 }
+.pldbThemeToggle {
+  text-decoration: none;
+  vertical-align: middle;
+}
+.pldbThemeToggle .material-symbols-outlined {
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+}
 .trueBaseThemeFooter { margin-top: 18px; }
 .trueBaseThemeFooter,
 .trueBaseThemeFooter a { color: var(--pldbSubdued); }
