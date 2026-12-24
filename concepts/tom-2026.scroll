@@ -6,13 +6,15 @@ appeared 2026
 creators Thomas
 tags pl
 website https://github.com/Toto0610062141/TOM
-description TOM is a small compiled, statically typed programming language with indentation-based syntax, designed for reliability. Its self-hosted compiler tomc produces machine code via C11, LLVM and native x86-64 backends. Not related to the 2001 Tom pattern matching language.
 latestVersion 1.6
+description TOM is a small compiled, statically typed programming language with indentation-based syntax, designed for reliability. Its self-hosted compiler tomc produces machine code via C11, LLVM and native x86-64 backends. Not related to the 2001 Tom pattern matching language.
+fileExtensions tom
 
 docs https://toto0610062141.github.io/TOM/
+
+example
+ def main() -> Int:
+    stdout_write("Bonjour, TOM !\n")
+    return 0
+
 githubRepo https://github.com/Toto0610062141/TOM
-fileExtensions tom
- example
-  def main() -> Int:
-      stdout_write("Bonjour, TOM !\n")
-      return 0
