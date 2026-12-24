@@ -1,47 +1,103 @@
 tags All
 title Acknowledgements
 
-// Currently fetched manually because of pagination.
+// Contributor data is refreshed by running: node code/fetchContributors.mjs
 // https://api.github.com/repos/breck7/pldb/contributors
 
 header.scroll
 printTitle
 
-thinColumns
+wideColumns 1
 
 ## Contributors
 Thank you to everyone who has contributed directly to the PLDB repo:
  https://github.com/breck7/pldb PLDB repo
  https://api.github.com/repos/breck7/pldb/contributors everyone
 
+Download contributor data as JSON | TSV | CSV
+ link contributors.json JSON
+ link contributors.tsv TSV
+ link contributors.csv CSV
+
 datatable contributors.json
  where login != breck7
   where login != pldbbot
    where login != codelani
-    compose link <li><a href="{html_url}">{login}</a></li>
-     printColumn link
+    select displayName github contributions firstContribution lastContribution website twitter
+     rename displayName Contributor github ContributorLink contributions Commits firstContribution First lastContribution Latest website Home twitter Twitter
+      orderBy -Latest -Commits
+       printTable
+tableSearch
+script
+ const pldbContributorsTable = document.querySelector("table.scrollTable")
+ if (pldbContributorsTable) {
+  pldbContributorsTable.classList.add("pldbContributorsTable")
+  const headers = Array.from(pldbContributorsTable.querySelectorAll("thead th")).map(th => th.textContent.trim())
+  const commitsIndex = headers.indexOf("Commits")
+  const homeIndex = headers.indexOf("Home")
+  const twitterIndex = headers.indexOf("Twitter")
+  const twitterIcon = `<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>`
+  const setIcon = (cell, html, label) => {
+   if (!cell) return
+   const link = cell.querySelector("a")
+   if (!link) {
+    cell.setAttribute("data-order", "0")
+    return
+   }
+   const href = link.getAttribute("href")
+   cell.setAttribute("data-order", "1")
+   cell.textContent = ""
+   const iconLink = document.createElement("a")
+   iconLink.href = href
+   iconLink.title = label
+   iconLink.setAttribute("aria-label", label)
+   iconLink.innerHTML = html
+   cell.appendChild(iconLink)
+  }
+  pldbContributorsTable.querySelectorAll("tbody tr").forEach(row => {
+   const cells = row.querySelectorAll("td")
+   const commitsCell = cells[commitsIndex]
+   const contributorLink = cells[0] ? cells[0].querySelector("a") : null
+   if (commitsCell && contributorLink) {
+    const login = contributorLink.getAttribute("href").split("/").pop()
+    const count = commitsCell.textContent.trim()
+    commitsCell.setAttribute("data-order", count)
+    commitsCell.textContent = ""
+    const commitLink = document.createElement("a")
+    commitLink.href = `https://github.com/breck7/pldb/commits/main/?author=${encodeURIComponent(login)}`
+    commitLink.textContent = count
+    commitLink.title = `View commits by ${login}`
+    commitsCell.appendChild(commitLink)
+   }
+   setIcon(cells[homeIndex], '<span class="material-symbols-outlined">home</span>', "Homepage")
+   setIcon(cells[twitterIndex], twitterIcon, "Twitter / X")
+  })
+ }
 
 ## Sources
 The vast majority of the information on this site comes from other websites and projects and should always include a link back to the #source#. Thank you to all of those sites, including:
  inlineMarkup # u title="And if there's a link missing somewhere, please report a bug!"
 ../measures.csv
  where Source notEmpty
-  compose links <li><a href="https://{Source}">{Source}</a></li>
+  compose links <a href="https://{Source}">{Source}</a>
    printColumn links
+    join &nbsp;·&#32;
 
 ## NPM Packages
 Thank you to the developers building these packages used by PLDB:
 ../package.json
  path devDependencies
- compose links <li><a href="https://www.npmjs.com/package/{key}">{key}</a></li>
+ compose links <a href="https://www.npmjs.com/package/{key}">{key}</a>
   printColumn links
+   join &nbsp;·&#32;
 
 ## Written In
 PLDB itself is written in a number of languages including:
 ../pldb.json
  where id oneOf javascript nodejs html css particles scroll parsers git python bash markdown json typescript png svg explorer gitignore
-  compose links <li><a href="../concepts/{id}.html">{id}</a></li>
+  compose links <a href="../concepts/{id}.html">{id}</a>
    printColumn links
+    join &nbsp;·&#32;
 
 ## Language Creators
 And of course, thank you to all of the language creators who created the languages that are the subject of this site.
