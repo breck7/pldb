@@ -28,3 +28,5 @@ livestreamers.scroll
 
 ../footer.scroll
 tableSearch
+script
+ document.querySelectorAll("table.scrollTable a[href='']").forEach(link => link.remove())
