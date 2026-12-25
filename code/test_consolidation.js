@@ -7,6 +7,11 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8')
 const data = JSON.parse(read('pldb.json'))
 const ids = new Set(data.map(record => record.id))
 assert.equal(ids.size, data.length, 'Duplicate IDs in export')
+for (const { id, inboundLinks, inboundLinksCount } of data) {
+  const links = inboundLinks ? inboundLinks.split(' ') : []
+  assert.equal(new Set(links).size, links.length, `Duplicate inbound links in export: ${id}`)
+  assert.equal(inboundLinksCount ?? 0, links.length, `Wrong inbound link count in export: ${id}`)
+}
 let sourceCount = 0
 for (const file of fs.readdirSync(path.join(root, 'concepts')).filter(file => file.endsWith('.scroll'))) {
   const source = read(`concepts/${file}`)

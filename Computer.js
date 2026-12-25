@@ -1262,7 +1262,7 @@ ${maintainersLinks}
       facts.push(`Read more about ${title} on the web: ${linkManyAftertext(nonSemanticScholarReferences)}`)
 
     if (this.parsed.inboundLinks) {
-      const inboundLinks = lodash.uniq(this.parsed.inboundLinks.split(" "))
+      const inboundLinks = this.parsed.inboundLinks.split(" ")
       facts.push(
         `${inboundLinks.length} PLDB concepts link to ${title}: ` +
           inboundLinks.map(link => this.makeATag(link)).join(", ")
@@ -2085,16 +2085,9 @@ class MeasureComputer {
 
     this.concepts.forEach(concept => {
       const id = concept.get("id")
-      concept
-        .filter(particle => particle.isLinks)
-        .forEach(particle => {
-          const links = particle.content.split(" ")
-          links.forEach(link => {
-            if (!inboundLinks[link]) return
-
-            inboundLinks[link].push(id)
-          })
-        })
+      const links = concept.filter(particle => particle.isLinks).flatMap(particle => particle.content.split(" "))
+      // A concept can link to another one in several fields, such as writtenIn and compilesTo. Count it once.
+      lodash.uniq(links).forEach(link => inboundLinks[link]?.push(id))
     })
 
     return inboundLinks
