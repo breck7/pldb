@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id ela
+name Ela
+appeared 2014
+creators vorov2
+tags pl
+website https://github.com/vorov2/ela
+description A modern functional programming language for .NET and Mono that combines strict and lazy evaluation, dynamic typing, algebraic data types, and Haskell-style type classes.
+isOpenSource true
+githubRepo https://github.com/vorov2/ela
+
+example
+ concat [] = []
+ concat (x::xs) = x ++ concat xs
+ 
+ concat = foldr (++) []
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 8582886|The Ela Programming Language|http://elalang.net/|2014-11-10 10:55:24 UTC|1415616924|Immortalin|7|14
+ 2037198|The Ela Programming Language|http://code.google.com/p/elalang/|2010-12-24 13:19:01 UTC|1293196741|kung-fu-master|10|11

@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id snow
+name Snow
+appeared 2009
+creators Simon Ask Ulsnes
+tags pl
+website https://github.com/simonask/snow
+description A dynamic, object-oriented, function-centered, continuation-based programming language compiled directly to machine code and written in C.
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/simonask/snow
+
+example
+ puts("Hello, World!")
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 749635|The Snow Programming Language|http://snow.meta.io/|2009-08-08 18:37:02 UTC|1249756622|bkudria|13|18

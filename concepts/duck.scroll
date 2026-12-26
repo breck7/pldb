@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id duck
+name Duck
+appeared 2014
+creators Greg Tourville
+tags pl
+website http://ducklang.org/
+description A simple scripting language based on duck typing, with first-class functions, arrays, dictionaries, basic OOP, and a C interpreter.
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/teamduck/duck-lang
+
+example
+ duck.println("Hello, World!")
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 8610970|The Duck Programming Language|http://ducklang.org/|2014-11-15 05:50:28 UTC|1416030628|xigency|22|93

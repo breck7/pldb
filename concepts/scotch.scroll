@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id scotch
+name Scotch
+appeared 2010
+creators Ben Morris
+tags pl
+website https://github.com/bendmorris/scotch
+description A functional programming language designed to be easy to use for quick projects, with highly readable Python-like syntax and lazy or eager assignment.
+isOpenSource true
+githubRepo https://github.com/bendmorris/scotch
+
+example
+ fact(0) = 1
+ fact(n) = n * fact(n - 1)
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 2037560|The Scotch programming language|http://www.bendmorris.com/2010/12/intro-to-scotch.html|2010-12-24 17:09:16 UTC|1293210556|bendmorris|9|36
