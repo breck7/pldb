@@ -1,0 +1,41 @@
+../code/conceptPage.scroll
+
+id kav
+name kav
+appeared 2026
+creators SHRUB900
+tags pl
+website https://srcdump.net/shrub/kav
+description A purely functional systems programming language with linear and indexed dependent types, no garbage collection, and a compact C11 compiler using QBE as its backend.
+fileExtensions kav
+writtenIn c
+isOpenSource true
+gitRepo https://srcdump.net/shrub/kav
+redditDiscussion https://www.reddit.com/r/ProgrammingLanguages/comments/1ycxwc6/kav_a_purely_functional_systems_language_making/
+
+example
+ fn solve[n: nat](l: list::List[int, n]) -> int {
+   val leastcommon =
+     list::map(l, fn(n) { (n, 1) })
+     |> map::oflistwith(int::sub, fn(k, n, m) { n + m })
+     |> map::tolist()
+     |> list::sort(fn(n, m) { pair::snd(m) - pair::snd(n) })
+     |> list::map(fn(p) { val (n, _) = p n })
+     |> list::take(3)
+   val res = list::product(leastcommon)
+   val _ = list::free(leastcommon)
+   res
+ }
+ 
+ fn main(w: World) -> World {
+   val res =
+     readlines(w, "input.txt")
+     |> res::map(fn(l) { list::map(l, parseint) })
+     |> res::map(solve)
+     |> res::okor(-1)
+   val _ =
+     buffer::stdout(w)
+     |> buffer::putnum(res)
+     |> buffer::close()
+   w
+ }

@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id pcs
+name PCS
+appeared 2026
+creators PJT
+tags pl
+website https://codeberg.org/TadPath/PARDUS
+aka Peace
+standsFor PARDUS Command Script
+description PARDUS Command Script (PCS) is a compiled, Turing-complete language with flat single-operation syntax, stack-aware non-local jumps, late-bound operators, two-tier metaprogramming, and built-in DSP primitives.
+fileExtensions pcs
+writtenIn c
+isOpenSource true
+gitRepo https://codeberg.org/TadPath/PARDUS
+docs https://codeberg.org/TadPath/PARDUS/src/branch/main/docs/PCS/pcs_ref_ai.md
+redditDiscussion https://www.reddit.com/r/ProgrammingLanguages/comments/1ytjrc2/pcs_peace_an_opensource_compiled_turingcomplete/
+
+example
+ def_var int counter 0
+ add_var counter 1
+ print_value counter
+ exit

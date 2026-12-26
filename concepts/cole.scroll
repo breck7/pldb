@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id cole
+name Cole
+appeared 2026
+creators Yusuf Ender Osmanoğlu
+tags pl
+website https://cole.yusufenderosmanoglu.tech
+description A statically typed, ahead-of-time compiled language with powerful metaprogramming that transpiles to a lowered form of C, with TCC and QBE backends.
+fileExtensions cole
+writtenIn zig
+isOpenSource true
+gitRepo https://codeberg.org/ysufender/Cole
+redditDiscussion https://www.reddit.com/r/ProgrammingLanguages/comments/1yej8wk/cole_v030_announcement/
+
+example
+ import std::io::console as Console;
+ 
+ let main = fn (args: [][]u8) -> i32 {
+     Console::log("Hello World!");
+ 
+     return 0;
+ };
