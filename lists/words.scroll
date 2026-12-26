@@ -1,0 +1,88 @@
+tags All
+title Programming Language Name Search
+
+header.scroll
+printTitle
+
+container
+
+center
+20,000 most common words compared to PLDB.
+
+br 2
+
+css
+  .word-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: repeat(4000, auto);
+    gap: 0 12px;
+    width: 100%;
+    overflow-x: auto;
+    font: 12px/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .word {
+    white-space: nowrap;
+    color: #16803c;
+  }
+  .word.is-language { color: #d12626; }
+  @media (max-width: 900px) {
+    .word-grid { min-width: 900px; }
+  }
+
+<div id="word-grid" class="word-grid">Loading words…</div>
+
+20kEnglishWords.scroll
+5kPLNames.scroll
+
+<script>
+ ;(async () => {
+  const perColumn = 4000
+  const grid = document.getElementById("word-grid")
+  const wordListUrl = "20k.txt"
+  const pldbUrl = "https://pldb.io/pldb.csv"
+  const parseCsv = text => {
+    const rows = []
+    let row = [], cell = "", quoted = false
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i]
+      if (quoted && ch === '"' && text[i + 1] === '"') {
+        cell += '"'
+        i++
+      } else if (ch === '"') {
+        quoted = !quoted
+      } else if (ch === "," && !quoted) {
+        row.push(cell)
+        cell = ""
+      } else if ((ch === "\n" || ch === "\r") && !quoted) {
+        if (ch === "\r" && text[i + 1] === "\n") i++
+        row.push(cell)
+        if (row.some(value => value.length)) rows.push(row)
+        row = []
+        cell = ""
+      } else {
+        cell += ch
+      }
+    }
+    row.push(cell)
+    if (row.some(value => value.length)) rows.push(row)
+    return rows
+  }
+    const languageNames = new Set(langs)
+    grid.replaceChildren()
+    wordList.forEach((word, index) => {
+      const isLang = languageNames.has(word.toLowerCase())
+      const cell = document.createElement("a")
+      cell.className = "word" + (isLang ? " is-language" : "")
+      cell.textContent = word
+      if (isLang)
+        cell.href = `../concepts/${word}.html`
+      cell.style.gridColumn = String(Math.floor(index / perColumn) + 1)
+      cell.style.gridRow = String((index % perColumn) + 1)
+      grid.appendChild(cell)
+    })
+ })()
+</script>
+
+
+footer.scroll
