@@ -1,0 +1,44 @@
+../code/conceptPage.scroll
+
+id zero
+name zerolang
+appeared 2026
+creators Chris Tate
+tags application commandLineApp
+website https://zerolang.ai
+githubRepo https://github.com/vercel-labs/zerolang
+ stars 6066
+ forks 381
+ subscribers 32
+ created 2026
+ updated 2026
+ description The toolchain for agent-written machine code
+ issues 51
+docs https://zerolang.ai/docs
+latestVersion v0.18.1
+releaseNotes https://github.com/vercel-labs/zerolang/releases
+lab Vercel Labs
+isOpenSource true
+writtenIn typescript c zig python javascript
+fileType text
+fileExtensions hex
+description The toolchain for agent-written machine code. An agent writes x86-64, AArch64, or WebAssembly machine code directly from a plain-English intent.md, and the zero CLI statically verifies the bytes, runs tests in an isolated guest, and provides fuzzing, tracing, profiling, an LSP, and an MCP server. It is a set of tools and conventions, not a programming language.
+
+repoStats
+ firstCommit 2026
+ newestCommit 2026
+ commits 3363
+ mb 98
+ committers 3
+ files 3151
+ linesOfCode 650859
+
+example
+ ; dirname — strip last component from file name
+ ; Static PIE ELF64 (Linux x86-64), W^X, non-executable stack
+ ; Header: 176 bytes | Code: 410 bytes | Total: 586 bytes
+ 
+ 0000: 7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00  ; e_ident: ELF64 LSB v1
+ 0010: 03 00 3e 00 01 00 00 00                          ; e_type=ET_DYN, e_machine=EM_X86_64, e_version=1
+ 0018: b0 00 00 00 00 00 00 00                          ; e_entry = 0x00b0
+ 0020: 40 00 00 00 00 00 00 00                          ; e_phoff = 64

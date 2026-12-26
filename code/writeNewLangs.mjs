@@ -46,8 +46,10 @@ const rows = fs
   .sort()
   .map(file => {
     const id = file.slice(0, -".scroll".length)
-    const match = fs.readFileSync(path.join(conceptsDir, file), "utf8").match(/^name (.+)$/m)
-    return { id, name: match ? match[1].trim() : id, added: origin[`concepts/${file}`] || 0 }
+    const fullPath = path.join(conceptsDir, file)
+    const match = fs.readFileSync(fullPath, "utf8").match(/^name (.+)$/m)
+    const added = origin[`concepts/${file}`] || Math.floor(fs.statSync(fullPath).mtimeMs / 1000)
+    return { id, name: match ? match[1].trim() : id, added }
   })
   .sort((a, b) => b.added - a.added)
   .slice(0, COUNT)
