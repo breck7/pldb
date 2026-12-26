@@ -11,6 +11,15 @@ writtenIn rust
 
 isOpenSource true
 
+repoStats
+ firstCommit 2025
+ newestCommit 2026
+ commits 594
+ mb 3
+ committers 15
+ files 903
+ linesOfCode 38787
+
 example
  func main() {
      val x = Int.parse("abc123");

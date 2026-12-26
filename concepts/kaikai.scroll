@@ -20,6 +20,15 @@ fileType text
 country Chile
 reference https://kaikai-lang.org/en/blog/kaikai-in-six-minutes
 
+repoStats
+ firstCommit 2026
+ newestCommit 2026
+ commits 1768
+ mb 114
+ committers 1
+ files 13507
+ linesOfCode 575919
+
 example
  effect Log {
    log(msg: String) : Unit
