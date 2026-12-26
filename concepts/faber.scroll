@@ -20,6 +20,16 @@ country United States
 reference https://agentlanguages.dev/languages/faber/
 
 twitter https://twitter.com/faberlang
+
+repoStats
+ firstCommit 2026
+ newestCommit 2026
+ commits 1061
+ mb 62
+ committers 4
+ files 19069
+ linesOfCode 4719947
+
 example
  fn greet(string name) → string {
      return "Salve, §!"(name)

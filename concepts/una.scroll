@@ -12,6 +12,15 @@ fileExtensions una
 isOpenSource true
 fileType text
 
+repoStats
+ firstCommit 2026
+ newestCommit 2026
+ commits 5548
+ mb 49
+ committers 6
+ files 15862
+ linesOfCode 851895
+
 example
  --- The first letter of a word.
  pub initial(word: Text) -> Text

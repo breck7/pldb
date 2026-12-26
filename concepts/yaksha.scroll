@@ -11,6 +11,15 @@ writtenIn c
 
 isOpenSource true
 
+repoStats
+ firstCommit 2021
+ newestCommit 2026
+ commits 677
+ mb 10
+ committers 9
+ files 845
+ linesOfCode 201782
+
 example
  def main() -> int:
      println("Hello World")
