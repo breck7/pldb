@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id tokay
+name Tokay
+appeared 2022
+creators Jan Max Meyer
+tags pl
+website https://tokay.dev/
+description A programming language designed for ad-hoc parsing and syntax-driven development, written in Rust.
+fileExtensions tok
+writtenIn rust
+isOpenSource true
+githubRepo https://github.com/tokay-lang/tokay
+
+example
+ Word words += 1
+ Number numbers += 1
+ end print(words || 0, "words,", numbers || 0, "numbers")
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 31362049|The Tokay Programming Language|https://tokay.dev/|2022-05-13 01:09:26 UTC|1652404166|wazbug|27|96

@@ -1,0 +1,18 @@
+../code/conceptPage.scroll
+
+id nofail
+name NoFail
+appeared 2017
+creators Laurent Le Brun
+tags pl
+website https://github.com/laurentlb/NoFail
+description A language designed around robustness, least surprise, and forgiving syntax that accepts multiple ways of writing the same construct and keeps running after errors.
+isOpenSource true
+githubRepo https://github.com/laurentlb/NoFail
+
+example
+ print "Hello world!"
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 14751653|The NoFail programming language|https://github.com/laurentlb/NoFail|2017-07-12 11:39:14 UTC|1499859554|laurentlb|2|4

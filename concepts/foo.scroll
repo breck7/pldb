@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id foo
+name Foo
+appeared 2021
+creators Nikodemus Siivola
+tags pl
+website https://foolang.org/
+description A toy Smalltalk-inspired programming language with deep object orientation, late binding, and aspirations toward C++ performance and Erlang-style fault tolerance.
+writtenIn rust
+isOpenSource true
+githubRepo https://github.com/nikodemus/foolang
+
+example
+ class Main {}
+     direct method run: command in: system
+         system output println: "Hello world"!
+ end
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 27488038|The Foo Programming Language|https://foolang.org|2021-06-12 22:46:14 UTC|1623537974|mepian|1|4

@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id sacalon
+name Sacalon
+appeared 2021
+creators Sacalon contributors
+tags pl
+website https://sacalon.github.io/
+oldName Hascal
+description A general-purpose, open-source programming language inspired by Swift and Pascal, with null safety and manual memory management that compiles to C++.
+isOpenSource true
+githubRepo https://github.com/sacalon/sacalon
+
+example
+ function main() : int {
+     print("Hello World!")
+     return 0
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 29720371|The Hascal Programming Language|https://github.com/hascal/hascal|2021-12-29 00:56:33 UTC|1640739393|mahmoudimus|2|3

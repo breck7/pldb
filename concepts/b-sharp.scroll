@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id b-sharp
+name B#
+appeared 2021
+creators Michel de Champlain
+tags pl
+website https://www.bsharplanguage.org/
+description A minimalist, component-based, multitasking systems programming language designed for small-footprint embedded systems.
+
+example
+ component A() {
+     const u8 RLength = 4;
+     array R u8[RLength];
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 25872863|The B# Programming Language|https://www.bsharplanguage.org|2021-01-22 16:09:49 UTC|1611331789|iou|15|18

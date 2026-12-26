@@ -1,0 +1,17 @@
+../code/conceptPage.scroll
+
+id phix
+name Phix
+appeared 2020
+creators Pete Lomax
+tags pl
+website http://phix.x10.mx/
+description A simple self-hosted hybrid interpreter and compiler with just five built-in data types, able to both interpret and compile programs.
+isOpenSource true
+
+example
+ puts(1, "Hello, World!")
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 22654250|The Phix Programming Language|http://phix.x10.mx/|2020-03-22 11:39:18 UTC|1584877158|pitr|42|51

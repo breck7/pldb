@@ -17,6 +17,15 @@ country United States
 reference https://book.visualtext.org
 reference https://linguistlist.org/issues/37/2227/
 
+repoStats
+ firstCommit 2019
+ newestCommit 2026
+ commits 1649
+ mb 50
+ committers 27
+ files 2191
+ linesOfCode 4370774
+
 example
  @POST
  S("value") = num(N("value",1)) * num(N("numeric",2));

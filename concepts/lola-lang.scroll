@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id lola-lang
+name LoLa
+appeared 2021
+creators Felix Queißner
+tags pl
+website https://lola.random-projects.net/
+description A small, embeddable programming language for game scripting with controlled execution and native asynchronous functions, implemented in Zig and C++.
+fileExtensions lola
+writtenIn zig cpp
+isOpenSource true
+githubRepo https://github.com/ikskuh/LoLa
+
+example
+ var list = [ "Hello", "World" ];
+ for(text in list) {
+ 	Print(text);
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 27630128|The Lola Programming Language|https://lola.random-projects.net/|2021-06-25 12:53:27 UTC|1624625607|komuW|20|25

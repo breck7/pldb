@@ -1,0 +1,18 @@
+../code/conceptPage.scroll
+
+id senegal
+name Senegal
+appeared 2021
+creators Aayan
+tags pl
+website https://github.com/SenegalLang/Senegal
+description A small, fast, concurrent, class-based, dynamically typed programming language with a modern syntax and single-pass compiler.
+isOpenSource true
+githubRepo https://github.com/SenegalLang/Senegal
+
+example
+ println("Hello world!");
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 28821750|The Senegal Programming Language|https://github.com/SenegalLang/Senegal|2021-10-10 20:37:25 UTC|1633898245|pionerkotik|73|77

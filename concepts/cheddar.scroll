@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id cheddar
+name Cheddar
+appeared 2017
+creators Vihan
+tags pl
+website http://cheddar.vihan.org/
+description A fast, powerful, extensible programming language with flexible syntax that supports multiple paradigms.
+isOpenSource true
+githubRepo https://github.com/cheddar-lang/Cheddar
+
+example
+ class Greeter(name: tuple<string, string>, age: number) {
+     getName () -> self.name.join(" ")
+     addAge (text) -> "%s! You are %d years old." % self.age
+     greet (text) -> greeting -> "%s, %s" % (greeting, text)
+ }
+ 
+ let SayHi: Greeter = Greeter {
+     Tuple::IO.prompt(["First", "Last"].map(@.append(" Name? "))),
+     Number::IO.prompt("Age? ")
+ }
+ 
+ print (SayHi.greet + SayHi.addAge + SayHi.getName)("Hello")
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 15038931|The Cheddar Programming Language|http://cheddar.vihan.org/|2017-08-17 17:36:28 UTC|1502991388|EvergreenTree|1|3

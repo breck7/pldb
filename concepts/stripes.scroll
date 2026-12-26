@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id stripes
+name Stripes
+appeared 2015
+creators Danilo Lekovic
+tags pl
+website http://danilo.lekoits.com/Stripes/
+description A small, modern programming language that mixes dynamic and static type checking and includes constant variables, percentages, and mass variable declaration.
+
+example
+ class Car()
+   type -> "Jaguar",
+   drive -> fn
+     alert("Driving!");
+   end
+ end;
+ 
+ let myCar = new Car();
+ myCar.drive();
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 10107527|The Stripes Programming Language|http://danilo.lekoits.com/Stripes/|2015-08-24 02:10:31 UTC|1440382231|obilgic|2|5

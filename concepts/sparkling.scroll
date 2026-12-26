@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id sparkling
+name Sparkling
+appeared 2013
+creators Árpád Goretity
+tags pl
+website https://github.com/H2CO3/Sparkling
+description An embeddable, extensible, dynamically and strictly typed C-like scripting language with a small grammar and pure ANSI C89 implementation.
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/H2CO3/Sparkling
+
+example
+ print("Hello world!");
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 10569552|The Sparkling Programming Language|http://h2co3.github.io/|2015-11-15 13:31:55 UTC|1447594315|ingve|29|55

@@ -1,0 +1,21 @@
+../code/conceptPage.scroll
+
+id telescript
+name Telescript
+appeared 1994
+creators General Magic
+tags pl
+website https://en.wikipedia.org/wiki/Telescript_(programming_language)
+lab General Magic
+description An agent-oriented programming language developed by General Magic as part of Magic Cap, with a C-like High Telescript syntax compiled to Low Telescript for virtual machine execution.
+
+example
+ Pie: interface(Object) = (
+     public
+         name: String;
+         initialize: op(name: String);
+ );
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 17483436|The Telescript programming language|https://en.wikipedia.org/wiki/Telescript_(programming_language)|2018-07-08 12:25:47 UTC|1531052747|bluerobotcat|13|66
