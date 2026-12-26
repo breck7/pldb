@@ -184,14 +184,10 @@ class PLDBCli extends ScrollSetCLI {
       while (index < files.length) await runOne(files[index++])
     })
     await Promise.all(workers)
-    if (failures.length) {
-      const outPath = path.join(this.baseFolder, "ignore", "gitFailures.json")
-      Disk.mkdir(path.dirname(outPath))
-      Disk.write(outPath, JSON.stringify(failures, null, 2))
-      console.log(`Done with ${failures.length} failures written to ${outPath}`)
-    } else {
-      console.log(`Done with no failures`)
-    }
+    const outPath = path.join(this.baseFolder, "ignore", "gitFailures.json")
+    Disk.mkdir(path.dirname(outPath))
+    Disk.write(outPath, JSON.stringify(failures, null, 2))
+    console.log(`Done with ${failures.length} failures written to ${outPath}`)
   }
 
   async addWrittenInCommand(lang) {

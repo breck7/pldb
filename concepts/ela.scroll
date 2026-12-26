@@ -9,6 +9,22 @@ website https://github.com/vorov2/ela
 description A modern functional programming language for .NET and Mono that combines strict and lazy evaluation, dynamic typing, algebraic data types, and Haskell-style type classes.
 isOpenSource true
 githubRepo https://github.com/vorov2/ela
+ stars 24
+ forks 3
+ subscribers 5
+ created 2017
+ updated 2022
+ description Ela is a simple, yet powerful modern functional language with a state-of-art syntax. Ela combines strict and lazy evaluation, dynamic typing and features, which are normally adopted by statically typed languages, such as algebraic data types and Haskell style type classes.
+ issues 1
+
+repoStats
+ firstCommit 2011
+ newestCommit 2022
+ commits 193
+ mb 13
+ committers 5
+ files 2027
+ linesOfCode 190111
 
 example
  concat [] = []

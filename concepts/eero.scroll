@@ -10,7 +10,23 @@ description A binary- and header-compatible dialect of Objective-C with a stream
 writtenIn cpp
 isOpenSource true
 githubRepo https://github.com/eerolanguage/eero
+ stars 289
+ forks 7
+ subscribers 17
+ created 2011
+ updated 2015
+ description Eero was a fully binary- and header-compatible dialect of Objective-C, implemented with a modified version of the Apple-sponsored LLVM/clang open-source compiler. It featured a streamlined syntax, Python-like indentation, and other features that improve readability and code safety. It was inspired by languages such as Smalltalk, Python, and Ruby.
+ issues 21
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score
  4211479|The eero programming language|http://eerolanguage.org/|2012-07-07 12:39:33 UTC|1341664773|basil|107|131
+
+repoStats
+ firstCommit 2011
+ newestCommit 2015
+ commits 187
+ mb 7
+ committers 2
+ files 934
+ linesOfCode 176593
