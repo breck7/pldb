@@ -13,6 +13,15 @@ writtenIn cpp
 isOpenSource true
 githubRepo https://github.com/kalandra-lang/kalandra
 
+repoStats
+ firstCommit 2019
+ newestCommit 2026
+ commits 1977
+ mb 82
+ committers 22
+ files 2557
+ linesOfCode 332930
+
 example
  from "std/io" import println, IoError
  from "std/fmt" import format

@@ -14,6 +14,15 @@ writtenIn swift
 isOpenSource true
 githubRepo https://github.com/hylo-lang/hylo-new
 
+repoStats
+ firstCommit 2024
+ newestCommit 2026
+ commits 1750
+ mb 7
+ committers 28
+ files 752
+ linesOfCode 64619
+
 example
  subscript min(a: inout Int, b: inout Int) inout -> Int {
    if a < b { yield &a } else { yield &b }
