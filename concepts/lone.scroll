@@ -18,6 +18,15 @@ reference https://www.matheusmoreira.com/articles/delimited-continuations-in-lon
 reference https://www.matheusmoreira.com/articles/self-contained-lone-lisp-applications
 reference https://alexalejandre.com/interviews/interview-with-matheus-moreira/
 
+repoStats
+ firstCommit 2023
+ newestCommit 2026
+ commits 2233
+ mb 4
+ committers 5
+ files 2186
+ linesOfCode 0
+
 example
  (import (lone) (linux system-call))
  (system-call 'write 1 "Hello, world!" 13)

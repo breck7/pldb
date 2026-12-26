@@ -10,6 +10,15 @@ description A high-level statically typed language combining Oberon+ syntax with
 githubRepo https://github.com/rochus-keller/Luon
 isOpenSource true
 
+repoStats
+ firstCommit 2024
+ newestCommit 2026
+ commits 57
+ mb 2
+ committers 1
+ files 245
+ linesOfCode 48251
+
 example
  module Fibonacci
    proc calc*(n : integer): integer

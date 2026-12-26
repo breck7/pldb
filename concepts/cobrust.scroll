@@ -15,6 +15,15 @@ isOpenSource true
 influencedBy python rust
 country International
 
+repoStats
+ firstCommit 2026
+ newestCommit 2026
+ commits 1245
+ mb 14
+ committers 1
+ files 1755
+ linesOfCode 451368
+
 example
  fn greet(name: str) -> str:
      f"Hello, {name}!"

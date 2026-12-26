@@ -10,6 +10,15 @@ description A fast, powerful, extensible programming language with flexible synt
 isOpenSource true
 githubRepo https://github.com/cheddar-lang/Cheddar
 
+repoStats
+ firstCommit 2016
+ newestCommit 2017
+ commits 836
+ mb 3
+ committers 13
+ files 246
+ linesOfCode 12549
+
 example
  class Greeter(name: tuple<string, string>, age: number) {
      getName () -> self.name.join(" ")

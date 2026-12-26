@@ -11,6 +11,15 @@ writtenIn java
 
 isOpenSource true
 
+repoStats
+ firstCommit 2020
+ newestCommit 2026
+ commits 131
+ mb 1
+ committers 2
+ files 435
+ linesOfCode 6006
+
 example
  (defn fib [a b] (cons a (lazy-seq (fib b (+ a b)))))
  (take 20 (fib 0 1))

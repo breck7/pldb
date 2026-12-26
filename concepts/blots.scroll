@@ -12,6 +12,15 @@ writtenIn rust
 
 isOpenSource true
 
+repoStats
+ firstCommit 2022
+ newestCommit 2026
+ commits 760
+ mb 3
+ committers 4
+ files 154
+ linesOfCode 68422
+
 example
  [1,2,3] via x => x * 2 where y => y > 2 // [4, 6]
  output greeting = "Hey " + #name // "Hey Paul"

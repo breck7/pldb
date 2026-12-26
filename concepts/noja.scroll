@@ -12,6 +12,15 @@ writtenIn c
 
 isOpenSource true
 
+repoStats
+ firstCommit 2021
+ newestCommit 2024
+ commits 289
+ mb 7
+ committers 7
+ files 408
+ linesOfCode 22412
+
 example
  fun areValid(params) {
      expect = {username: String, password: String};

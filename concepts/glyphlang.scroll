@@ -12,6 +12,15 @@ writtenIn go
 
 isOpenSource true
 
+repoStats
+ firstCommit 2025
+ newestCommit 2026
+ commits 557
+ mb 4
+ committers 3
+ files 537
+ linesOfCode 45152
+
 example
  @ GET /api/users/:id -> User | Error {
    + auth(jwt)

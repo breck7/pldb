@@ -3,9 +3,17 @@ const { execSync } = require("child_process")
 const timeout = Number(process.env.GIT_TIMEOUT_MS) || 60 * 1000 * 10
 const gitEnv = { ...process.env, GIT_TERMINAL_PROMPT: "0" }
 
+function normalizeRepoUrl(url) {
+  const trimmed = String(url).trim()
+  const gh = trimmed.match(/^https?:\/\/github\.com\/([^/]+)\/([^/]+)(?:\/.*)?$/i)
+  if (gh) return `https://github.com/${gh[1]}/${gh[2].replace(/\.git$/i, "")}`
+  return trimmed.replace(/\/+$/g, "")
+}
+
 class GitStats {
   constructor(repoUrl, targetDir) {
-    this.repoUrl = repoUrl
+    this.originalRepoUrl = repoUrl
+    this.repoUrl = normalizeRepoUrl(repoUrl)
     this.targetDir = targetDir
   }
 

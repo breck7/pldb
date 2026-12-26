@@ -11,6 +11,15 @@ fileExtensions act
 isOpenSource true
 githubRepo https://github.com/actonlang/acton
 
+repoStats
+ firstCommit 2019
+ newestCommit 2026
+ commits 9319
+ mb 34
+ committers 22
+ files 2615
+ linesOfCode 489994
+
 example
  def greeting(name):
      return "Hello {name}"

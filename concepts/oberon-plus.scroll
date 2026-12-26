@@ -10,6 +10,15 @@ description A lean, statically typed, compiled, procedural, object-oriented, and
 isOpenSource true
 githubRepo https://github.com/oberon-lang/specification
 
+repoStats
+ firstCommit 2021
+ newestCommit 2026
+ commits 27
+ mb 1
+ committers 3
+ files 5
+ linesOfCode 5196
+
 example
  module Fibonacci
    proc calc*(n : integer): integer
