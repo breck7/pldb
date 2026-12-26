@@ -1,0 +1,160 @@
+../code/conceptPage.scroll
+
+id blood
+name Blood
+appeared 2026
+creators Kit Langton
+maintainerOrganization Anomaly
+tags pl
+website https://blood-lang.org
+githubRepo https://github.com/anomalyco/blood
+ stars 11749
+ forks 428
+ subscribers 83
+ created 2026
+ updated 2026
+ description A stupidly fast language for building anything.
+ issues 2296
+docs https://github.com/anomalyco/blood/tree/dev/docs/guide
+discord https://discord.gg/blood-lang
+domainName blood-lang.org
+latestVersion v0.0.23
+isOpenSource true
+writtenIn blood c
+compilesTo wasm x86-64-isa arm
+description Blood is a self-hosted systems programming language from Anomaly that compiles to native code and WebAssembly. It combines compile-time ownership checking without lifetime annotations, typed effects, refinement types, structured concurrency, incremental compilation and compile-time code generation, with bundled libraries for native UI, SQL and HTTP. It is in early pre-alpha.
+fileType text
+fileExtensions blood
+
+example
+ namespace hello
+ 
+ pub fn greet(name: str) -> str {
+     "hello, $name"
+ }
+ 
+ pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+     std.sys.Stdio.write_out("${greet("world")}\n")?
+ }
+ 
+ test "greets" {
+     assert greet("blood") == "hello, blood"
+ }
+
+lineCommentToken //
+hasComments true
+ // A comment
+hasLineComments true
+ // A comment
+hasDocComments true
+ /// A documentation comment
+hasMultiLineComments false
+hasPrintDebugging true
+ dbg(expr)
+hasStrings true
+ "hello, world"
+hasVariableSubstitutionSyntax true
+ "hello, $name"
+hasEscapeCharacters true
+ "line1\nline2"
+hasIntegers true
+ 42
+hasFloats true
+ 3.14
+hasBooleans true
+ true
+booleanTokens true false
+hasStaticTyping true
+hasTypeAnnotations true
+ let n: u64 = 1
+hasTypeInference true
+ let n = 1
+hasGenerics true
+ fn twice<T>(x: T, f: T -> T from { f }) -> T { f(f(x)) }
+hasTypeParameters true
+ struct Duo<T> { a: T, b: T }
+hasAlgebraicTypes true
+ enum Shape { Circle { r: u64 }, Rect { w: u64, h: u64 }, Empty }
+hasStructs true
+ struct Line { sku: str, qty: u64 = 1 }
+hasEnums true
+ enum Status { Open, Paid { at: u64 } }
+hasMethods true
+ fn Line.total(l: Line) -> u64 { l.qty * 3 }
+hasPatternMatching true
+ match s { .Circle(r) => 3 * r * r, .Empty => 0 }
+hasRefinementTypes true
+ type Month = u8 where self >= 1 && self <= 12
+hasTypeAliases true
+ type Percent = u64 where self <= 100
+hasFunctions true
+ fn add(a: u64, b: u64) -> u64 { a + b }
+hasAnonymousFunctions true
+ xs.filter { x => x.ok }
+hasFnArguments true
+hasValueReturnedFunctions true
+hasVoidFunctions true
+hasAssignment true
+ let n = 0
+ n = 1
+hasOperators true
+ a + b
+hasUnaryOperators true
+ !v.locked
+hasBinaryOperators true
+ a + b
+hasInfixNotation true
+ a + b
+hasConditionals true
+ if x > 0 { y } else { z }
+hasIfs true
+ if x > 0 { y }
+hasIfElses true
+ if x > 0 { y } else { z }
+hasWhileLoops true
+ while pos + 32 <= data.len() { pos += 32 }
+hasForLoops true
+ for i in 0..n { }
+hasForEachLoops true
+ for x in xs { }
+hasRangeOperators true
+ for i in 0..n { }
+hasBreak true
+ loop (i: u64 = 0) { if i > 10 { break i } else { continue(i + 1) } }
+hasContinue true
+ loop (i: u64 = 0) { if i > 10 { break i } else { continue(i + 1) } }
+hasAssertStatements true
+ assert greet("blood") == "hello, blood"
+hasTryCatch true
+ try { checked(x)? } catch { TooBig { .. } => 100 }
+hasAccessModifiers true
+ pub fn main() {}
+hasExports true
+ pub fn main() {}
+hasMacros true
+ @derive(Copy, Eq, Show)
+hasDecorators true
+ @derive(Copy, Eq, Show)
+hasImports false
+hasModules true
+ namespace shop.cart
+hasNamespaces true
+ namespace shop.cart
+hasStandardLibrary true
+hasSemanticIndentation false
+hasStatementTerminatorCharacter false
+hasZeroBasedNumbering true
+ let first = xs[0]
+hasLists true
+ let xs: [u64] = [1, 2, 3]
+hasSingleTypeArrays true
+ let xs: [u64] = [1, 2, 3]
+hasMaps true
+ let m = Map.new()
+hasGarbageCollection false
+hasDestructuring true
+ let .Some(v) = x else { return }
+canReadCommandLineArgs true
+ std.os.args()
+canWriteToDisk true
+ std.sys.Fs.write(path, bytes)
