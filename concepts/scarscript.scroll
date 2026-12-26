@@ -22,6 +22,11 @@ example
      print("Hello, {name}!")
  }
 
+ greet("Zawiyar")
+
 gitRepo https://github.com/ScarfazeCompany/scar-script
 
- greet("Zawiyar")
+hasFunctions true
+hasStrings true
+hasStringInterpolation true
+hasPrintDebugging true
