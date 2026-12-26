@@ -1,0 +1,270 @@
+abstractPldbChartParser
+ extends abstractPlotParser
+ javascript
+  get chartClass() {
+   return ""
+  }
+  get commonStyle() {
+   return `style: {
+       background: "transparent",
+       color: "var(--pldbText, currentColor)",
+       fontFamily: "var(--scrollFontUi, system-ui, sans-serif)",
+       "--plot-background": "transparent"
+     }`
+  }
+  get commonLabels() {
+   return `title: ${JSON.stringify(this.get("title") || "")},
+     subtitle: ${JSON.stringify(this.get("subtitle") || "")},
+     caption: ${JSON.stringify(this.get("caption") || "")}`
+  }
+  buildInstance() {
+   const id = "chart" + this._getUid()
+   return `<div id="${id}" class="pldbChart ${this.chartClass}">
+  <div class="pldbChartSurface"></div>
+  <div class="pldbChartTooltip" role="status" hidden></div>
+  </div><script>
+  {
+   const renderChart = () => {
+    const data = ${this.dataCode}
+    const formatValue = value => value >= 1000000 ? (value / 1000000).toFixed(2).replace(/\.?0+$/, "") + "M" : value >= 10000 ? Math.round(value / 1000) + "k" : value.toLocaleString("en-US")
+    const formatFull = value => value.toLocaleString("en-US")
+    const root = document.getElementById("${id}")
+    const surface = root.querySelector(".pldbChartSurface")
+    const tip = root.querySelector(".pldbChartTooltip")
+    const figure = Plot.plot(${this.plotOptions})
+    surface.append(figure)
+    const svg = figure.querySelector("svg")
+    const marks = svg ? svg.querySelectorAll("circle, rect") : []
+    const moveTip = event => {
+     const rect = root.getBoundingClientRect()
+     const tipWidth = tip.offsetWidth
+     const tipHeight = tip.offsetHeight
+     let x = event.clientX - rect.left + 14
+     let y = event.clientY - rect.top - tipHeight - 10
+     if (x + tipWidth > rect.width - 8) x = event.clientX - rect.left - tipWidth - 14
+     if (y < 8) y = event.clientY - rect.top + 18
+     tip.style.transform = "translate(" + Math.max(8, x) + "px," + Math.max(8, y) + "px)"
+    }
+    marks.forEach(el => {
+     const title = Array.from(el.children).find(child => child.tagName && child.tagName.toLowerCase() === "title")
+     if (!title) return
+     const tipText = title.textContent
+     title.remove()
+     el.classList.add("pldbChartMark")
+     el.addEventListener("pointerenter", event => {
+      tip.textContent = tipText
+      tip.hidden = false
+      moveTip(event)
+     })
+     el.addEventListener("pointermove", moveTip)
+     el.addEventListener("pointerleave", () => {
+      tip.hidden = true
+     })
+    })
+   }
+   renderChart()
+  }
+  </script>`
+  }
+
+rankScatterplotParser
+ cue rankscatterplot
+ description A PLDB-styled scatterplot for ranked languages (year vs. rank).
+ extends abstractPldbChartParser
+ javascript
+  get chartClass() {
+   return "pldbRankScatterplot"
+  }
+  get plotOptions() {
+   const width = this.get("width") || 1000
+   const height = this.get("height") || 560
+   const x = this.get("x") || "year"
+   const y = this.get("y") || "rank"
+   return `{
+     width: ${width},
+     height: ${height},
+     marginTop: 28,
+     marginRight: 30,
+     marginBottom: 46,
+     marginLeft: 58,
+     grid: true,
+     ${this.commonStyle},
+     ${this.commonLabels},
+     x: {
+       label: "Year of appearance",
+       domain: [1949, 2031],
+       nice: false,
+       ticks: [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020],
+       tickFormat: "d"
+     },
+     y: {
+       label: "Rank (square-root scale · #1 at top)",
+       type: "sqrt",
+       domain: [1, 1000],
+       reverse: true,
+       nice: false,
+       ticks: [1, 10, 25, 50, 100, 250, 500, 1000],
+       tickFormat: d => d.toLocaleString("en-US")
+     },
+     marks: [
+       Plot.ruleY([100], {stroke: "currentColor", strokeOpacity: 0.16, strokeDasharray: "3,4"}),
+       Plot.text(["Top 100"], {x: [1951], y: [100], text: d => d, dx: 2, dy: -5, fontSize: 10, fontWeight: 500, fill: "currentColor", fillOpacity: 0.48, textAnchor: "start"}),
+       Plot.dot(data.filter(d => d.${x} >= 1950), {
+         x: "${x}",
+         y: "${y}",
+         r: d => d.${y} <= 10 ? 4.2 : d.${y} <= 100 ? 3 : 2.1,
+         fill: d => d.${y} <= 10 ? "#f59e0b" : d.${y} <= 100 ? "#3b82f6" : "currentColor",
+         fillOpacity: d => d.${y} <= 10 ? 0.95 : d.${y} <= 100 ? 0.78 : 0.32,
+         stroke: d => d.${y} <= 10 ? "#ffffff" : "none",
+         strokeWidth: d => d.${y} <= 10 ? 1.2 : 0,
+         title: d => d.name + " · " + d.year + " · Rank #" + d.rank
+       }),
+       ...[
+         {name: "JavaScript", dx: 8, dy: -3, anchor: "start"},
+         {name: "Java", dx: 8, dy: 10, anchor: "start"},
+         {name: "Python", dx: -8, dy: -4, anchor: "end"},
+         {name: "C", dx: -8, dy: -3, anchor: "end"},
+         {name: "C++", dx: -8, dy: 3, anchor: "end"}
+       ].map(l => Plot.text(data.filter(d => d.name === l.name), {
+         x: "${x}",
+         y: "${y}",
+         text: "name",
+         dx: l.dx,
+         dy: l.dy,
+         textAnchor: l.anchor,
+         fontSize: 11,
+         fontWeight: 650,
+         fill: "currentColor",
+         fillOpacity: 0.85
+       }))
+     ]
+   }`
+  }
+
+yearBarChartParser
+ cue yearbarchart
+ description A PLDB-styled vertical bar chart of counts by year.
+ extends abstractPldbChartParser
+ javascript
+  get chartClass() {
+   return "pldbYearBarChart"
+  }
+  get plotOptions() {
+   const width = this.get("width") || 1000
+   const height = this.get("height") || 400
+   const x = this.get("x") || "year"
+   const y = this.get("y") || "languages"
+   return `{
+     width: ${width},
+     height: ${height},
+     marginTop: 28,
+     marginRight: 30,
+     marginBottom: 46,
+     marginLeft: 58,
+     grid: true,
+     ${this.commonStyle},
+     ${this.commonLabels},
+     x: {
+       label: "Year",
+       domain: [1949, 2027],
+       nice: false,
+       ticks: [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020],
+       tickFormat: "d"
+     },
+     y: {
+       label: "Programming languages",
+       domain: [0, 110],
+       nice: false,
+       ticks: [0, 25, 50, 75, 100]
+     },
+     marks: [
+       Plot.rectY(data, {
+         x1: d => d.${x} - 0.42,
+         x2: d => d.${x} + 0.42,
+         y: "${y}",
+         fill: d => d.${x} >= 2023 ? "#94a3b8" : d.${y} >= 80 ? "#2563eb" : "#60a5fa",
+         fillOpacity: d => d.${x} >= 2023 ? 0.48 : d.${y} >= 80 ? 0.9 : 0.72,
+         rx: 1.5,
+         title: d => d.${x} + " · " + d.${y} + " languages"
+       }),
+       Plot.text(data.filter(d => d.${y} === Math.max(...data.map(row => row.${y}))), {
+         x: "${x}",
+         y: "${y}",
+         text: d => d.${x} + " · " + d.${y} + " languages",
+         dy: -8,
+         fontSize: 11,
+         fontWeight: 650,
+         fill: "currentColor",
+         fillOpacity: 0.85
+       })
+     ]
+   }`
+  }
+
+horizontalBarChartParser
+ cue horizontalbarchart
+ description A PLDB-styled horizontal bar chart with ranked categories.
+ extends abstractPldbChartParser
+ javascript
+  get chartClass() {
+   return "pldbHorizontalBarChart"
+  }
+  get xAxisLabel() {
+   const labels = {repos: "GitHub repositories", languages: "PLDB entries", books: "Books"}
+   return labels[this.get("x")] || this.get("x")
+  }
+  get xUnit() {
+   const units = {repos: "GitHub repositories", languages: "PLDB entries", books: "books"}
+   return units[this.get("x")] || ""
+  }
+  get plotOptions() {
+   const width = this.get("width") || 1000
+   const height = this.get("height") || 520
+   const x = this.get("x") || "repos"
+   const y = this.get("y") || "name"
+   const xLabel = this.xAxisLabel
+   const xUnit = this.xUnit
+   return `{
+     width: ${width},
+     height: ${height},
+     marginTop: 24,
+     marginRight: 54,
+     marginBottom: 44,
+     marginLeft: 140,
+     grid: true,
+     ${this.commonStyle},
+     ${this.commonLabels},
+     x: {
+       label: ${JSON.stringify(xLabel)},
+       domain: [0, Math.max(...data.map(d => d.${x})) * 1.22],
+       nice: false,
+       ticks: 5,
+       tickFormat: d => formatValue(d)
+     },
+     y: {
+       label: null,
+       domain: data.map(d => d.${y}),
+       nice: false
+     },
+     marks: [
+       Plot.barX(data, {
+         x: "${x}",
+         y: "${y}",
+         fill: d => d.${x} === Math.max(...data.map(row => row.${x})) ? "#2563eb" : "#3b82f6",
+         fillOpacity: d => d.${x} === Math.max(...data.map(row => row.${x})) ? 0.92 : 0.78,
+         rx: 2,
+         title: d => d.${y} + " · " + formatFull(d.${x}) + " " + ${JSON.stringify(xUnit)}
+       }),
+       Plot.text(data, {
+         x: "${x}",
+         y: "${y}",
+         text: d => formatValue(d.${x}),
+         dx: 6,
+         textAnchor: "start",
+         fontSize: 10,
+         fill: "currentColor",
+         fillOpacity: 0.62
+       })
+     ]
+   }`
+  }

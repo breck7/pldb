@@ -1533,6 +1533,164 @@ class Tables {
     return this.toTable(this.top.slice(0, 1000))
   }
 
+  get top1000Scatter() {
+    const rows = this.top.slice(0, 1000).map(row => ({
+      name: row.name,
+      year: row.appeared,
+      rank: row.rank
+    }))
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ rankscatterplot
+  x year
+  y rank
+  title The Top 1,000 Languages in PLDB by Year
+  subtitle 
+  caption Top 100 in blue, Top 10 in gold.
+  width 1000
+  height 260
+ data
+  ${data}`
+  }
+
+  get languagesPerYearChart() {
+    const counts = {}
+    this.pldb.forEach(row => {
+      if (!String(row.tags || "").split(" ").includes("pl")) return
+      const year = Number(row.appeared)
+      if (!Number.isFinite(year) || year < 1950 || year > 2026) return
+      counts[year] = (counts[year] || 0) + 1
+    })
+    const rows = Object.keys(counts)
+      .map(year => ({ year: Number(year), languages: counts[year] }))
+      .sort((a, b) => a.year - b.year)
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ yearbarchart
+  x year
+  y languages
+  title Programming Languages Created by Year
+  subtitle How many PLDB programming languages appeared each year since 1950.
+  caption Recent years (2023–2026) are still being indexed, so their bars will grow.
+  width 1000
+  height 400
+ data
+  ${data}`
+  }
+
+  get githubTopLanguagesChart() {
+    const rows = this.pldb
+      .filter(row => Number(row.githubBigQuery_repos) > 0)
+      .sort((a, b) => b.githubBigQuery_repos - a.githubBigQuery_repos)
+      .slice(0, 20)
+      .map(row => ({ name: row.name, repos: Number(row.githubBigQuery_repos) }))
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ horizontalbarchart
+  x repos
+  y name
+  title The Most Popular Languages on GitHub
+  subtitle Top 20 PLDB entries by number of GitHub repositories.
+  caption Repository counts from GitHub BigQuery. 420 PLDB entries currently have repository data.
+  width 1000
+  height 520
+ data
+  ${data}`
+  }
+
+  get countriesChart() {
+    const aliases = {
+      England: "United Kingdom",
+      Scotland: "United Kingdom",
+      Wales: "United Kingdom",
+      "N. Ireland": "United Kingdom",
+      "Northern Ireland": "United Kingdom",
+      "Great Britain": "United Kingdom",
+      UK: "United Kingdom",
+      "The Netherlands": "Netherlands",
+      USA: "United States",
+      "United State": "United States",
+      Czechia: "Czech Republic",
+      "The Czech Republic": "Czech Republic",
+      Italia: "Italy",
+      Brasil: "Brazil"
+    }
+    const counts = {}
+    this.pldb.forEach(row => {
+      let country = String(row.country || "").trim()
+      if (!country || /^(unknown|various)$/i.test(country)) return
+      country = aliases[country] || country
+      counts[country] = (counts[country] || 0) + 1
+    })
+    const rows = Object.entries(counts)
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, 15)
+      .map(([country, languages]) => ({ country, languages }))
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ horizontalbarchart
+  x languages
+  y country
+  title Where PLDB Entries Come From
+  subtitle Top 15 countries and regions by number of PLDB entries.
+  caption Excludes entries marked Unknown or Various and merges common aliases such as England and The Netherlands.
+  width 1000
+  height 460
+ data
+  ${data}`
+  }
+
+  get languageTypesChart() {
+    const counts = {}
+    this.pldb.forEach(row => {
+      const type = row.primaryTag
+      if (!type) return
+      counts[type] = (counts[type] || 0) + 1
+    })
+    const rows = Object.entries(counts)
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, 15)
+      .map(([type, languages]) => ({ type, languages }))
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ horizontalbarchart
+  x languages
+  y type
+  title What Kinds of Languages Are in PLDB?
+  subtitle Top 15 primary tags across all PLDB entries.
+  caption General-purpose programming languages (pl) make up most of PLDB; the rest span markup, data notations, query languages, templates, and more.
+  width 1000
+  height 460
+ data
+  ${data}`
+  }
+
+  get booksChart() {
+    const withBooks = this.pldb.filter(row => Number(row.bookCount) > 0)
+    const rows = withBooks
+      .sort((a, b) => b.bookCount - a.bookCount)
+      .slice(0, 15)
+      .map(row => ({ name: row.name, books: Number(row.bookCount) }))
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ horizontalbarchart
+  x books
+  y name
+  title The Languages with the Most Books Written About Them
+  subtitle Top 15 languages by number of books in PLDB.
+  caption Book counts are from ISBNdb; ${withBooks.length} PLDB entries currently have book data.
+  width 1000
+  height 460
+ data
+  ${data}`
+  }
+
   get TOTAL() {
     return numeral(this.top.length).format("0,0")
   }
