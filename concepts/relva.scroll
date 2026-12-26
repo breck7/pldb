@@ -1,0 +1,132 @@
+../code/conceptPage.scroll
+
+id relva
+name Relva
+appeared 2026
+creators Jordan Bell
+tags pl
+website https://reverbdesigns.github.io/Relva/
+webRepl https://reverbdesigns.github.io/Relva/
+latestVersion 0.12
+releaseNotes https://github.com/ReverbDesigns/Relva/blob/main/CHANGELOG.md
+oldName Verdigris
+description Relva is a statically typed, compiled programming language with built-in transactional undo and automatic referential integrity without a garbage collector or borrow checker. Persistent data lives in tables connected by links: deleting a row and committing repairs every reference across the program, while attempt/reject blocks execute speculative "what-if" changes (including trial commits) and roll them back. Compiles to native code via C and to WebAssembly, with JavaScript and C/C++ interop and compiler-verified parallel loops.
+fileExtensions rv
+writtenIn javascript c
+compilesTo c wasm
+
+isOpenSource true
+docs https://github.com/ReverbDesigns/Relva/blob/main/docs/guide.md
+fileType text
+related sql netlogo verse haskell setl vale hylo dex
+
+example
+ table Property { address: text, price: int }
+ table Lease { of: Property, rent: int }
+ 
+ fn income() -> int = sum(l.rent for l in Lease)
+ fn sell(p: Property) { delete p; commit }
+ pure fn income_if_sold(p: Property) -> int = attempt { sell(p); reject income() }
+ 
+ let elm = new Property("12 Elm St", 300)
+ new Lease(elm, 20)
+ let oak = new Property("1 Oak Ave", 200)
+ new Lease(oak, 5)
+ 
+ // Ask what would happen without changing the tables
+ for p in Property { print("without {p.address}: {income_if_sold(p)}") }
+ sell(elm)
+ print(income(), len(Property))
+
+githubRepo https://github.com/ReverbDesigns/Relva
+languageServerProtocolProject https://github.com/ReverbDesigns/Relva/tree/main/editors/vscode
+
+keywords table struct enum fn let var if else match for in while break continue return new delete commit attempt reject par and or not none true false mut const
+
+lineCommentToken //
+printToken print
+stringToken "
+assignmentToken =
+booleanTokens true false
+includeToken use
+
+canReadCommandLineArgs true
+canWriteToDisk true
+isCaseSensitive true
+hasComments true
+ // A comment
+hasLineComments true
+ // A comment
+hasMultiLineComments false
+hasPrintDebugging true
+ print("Hello, world!")
+hasStrings true
+ "Hello, world!"
+hasEscapeCharacters true
+ "line 1\nline 2"
+hasIntegers true
+ 42
+hasFloats true
+ 3.14
+hasScientificNotation true
+ 1.5e3
+hasHexadecimals true
+ 0xff
+hasBinaryNumbers true
+ 0b1010
+hasBooleans true
+ true
+hasNull true
+ none
+hasConstants true
+ const pi = 3.14159
+hasAssignment true
+ var n = 0
+ n = n + 1
+hasStaticTyping true
+hasTypeInference true
+ let x = 42
+hasTypeAnnotations true
+ let x: int = 42
+hasExplicitTypeCasting true
+ float(n)
+hasImplicitTypeConversions false
+hasFunctions true
+ fn add(a: int, b: int) -> int = a + b
+hasFirstClassFunctions false
+hasAnonymousFunctions false
+hasStructs true
+ struct Vec { x: float, y: float }
+hasEnums true
+ enum Shape { Circle(r: float), Dot }
+hasAlgebraicTypes true
+ enum Shape { Circle(r: float), Box(w: float, h: float) }
+hasPatternMatching true
+ match s {
+   Circle(r) => 3.14159 * r * r
+   Dot => 0.0
+ }
+hasLists true
+ let xs = [1, 2, 3]
+hasConditionals true
+ if x > 0 { print(x) }
+hasWhileLoops true
+ while n < 3 { n += 1 }
+hasForEachLoops true
+ for x in xs { print(x) }
+hasBreak true
+hasContinue true
+hasRangeOperators true
+ 0..10
+hasBitWiseOperators true
+hasIncrementAndDecrementOperators false
+hasImports true
+ use area from "shapes.rv"
+hasExports true
+ pub fn area(r: float) -> float = 3.14159 * r * r
+hasModules true
+hasGarbageCollection false
+hasZeroBasedNumbering true
+ xs[0]
+hasSemanticIndentation false
+hasRequiredMainFunction false
