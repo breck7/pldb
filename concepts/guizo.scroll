@@ -3,13 +3,60 @@
 id guizo
 name Guizo
 appeared 2026
-creators cfigueiroa
+creators Caio Figueirôa
 tags pl
 website https://guizo-lang.org
 description Guizo is an experimental language close to Rust in which a program carries its own proof. It is an independent fork of Rattle.
 fileExtensions rt
 
 isOpenSource true
+
+example
+ fn main() {
+     println!("Hello, world!");
+ }
+
+lineCommentToken //
+multiLineCommentTokens /* */
+printToken println!
+stringToken "
+booleanTokens true false
+assignmentToken =
+
+hasStrings true
+hasBooleans true
+hasIntegers true
+hasFloats true
+hasComments true
+hasLineComments true
+hasMultiLineComments true
+hasPrintDebugging true
+hasFunctions true
+hasConditionals true
+hasWhileLoops true
+hasConstants true
+hasAssignment true
+hasEnums true
+hasStructs true
+hasPointers true
+hasReferences true
+hasImports true
+hasModules true
+hasStandardLibrary true
+hasIterators true
+hasMacros true
+hasPatternMatching true
+hasOperatorOverloading true
+hasStaticTyping true
+hasTypeInference true
+hasTypeClasses true
+hasGenerics true
+hasThreads true
+hasAsyncAwait true
+hasSemanticIndentation false
+hasFunctionOverloading false
+hasNamedArguments false
+hasGarbageCollection false
 
 githubRepo https://github.com/cfigueiroa/guizo
  stars 10
