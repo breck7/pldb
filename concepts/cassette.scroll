@@ -9,6 +9,15 @@ website https://cassette-lang.com/
 description A small functional programming language for personal programming with immutable values, garbage collection, tail-call recursion, and modules.
 fileExtensions ct
 
+repoStats
+ firstCommit 2022
+ newestCommit 2025
+ commits 540
+ mb 3
+ committers 1
+ files 126
+ linesOfCode 17138
+
 example
  import IO, Net, String;
  

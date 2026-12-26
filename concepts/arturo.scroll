@@ -17,6 +17,16 @@ clocExtensions art
 docs https://arturo-lang.io/documentation/
 
 discord https://discord.gg/YdVK2CB
+
+repoStats
+ firstCommit 2019
+ newestCommit 2026
+ commits 64534
+ mb 120
+ committers 28
+ files 1223
+ linesOfCode 750532
+
 example
  factorial: function [n][
      switch n > 0 -> n * factorial n-1

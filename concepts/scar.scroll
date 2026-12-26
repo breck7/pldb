@@ -11,6 +11,15 @@ writtenIn rust
 
 isOpenSource true
 
+repoStats
+ firstCommit 2025
+ newestCommit 2026
+ commits 1621
+ mb 14
+ committers 1
+ files 90
+ linesOfCode 50125
+
 example
  def add[T: i32|i64|f32|f64](a T, b T) T
      return a + b
