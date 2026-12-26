@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id gojju
+name Gojju
+appeared 2025
+creators Hemanth H.M.
+tags pl
+website https://hemanth.github.io/gojju/
+description A programming language combining features from Python, Ruby, Haskell, Perl, and JavaScript.
+fileExtensions gj
+writtenIn python
+githubRepo https://github.com/hemanth/gojju
+
+example
+ [1,2,3] |> map(\x -> x * 2) |> sum
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46461481|Show HN: Gojju, a Fun Programming Language|https://hemanth.github.io/gojju/|2026-01-02 04:39:46 UTC|1767328786|init0|4|13

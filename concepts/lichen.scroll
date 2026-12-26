@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id lichen
+name Lichen
+appeared 2025
+creators James Boddie
+tags pl
+website https://projects.boddie.org.uk/Lichen/
+description A Python-like language and toolchain that analyzes a statically analyzable subset of Python and compiles it to C.
+fileExtensions py
+isOpenSource true
+
+example
+ def add(a, b):
+     return a + b
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 44045441|The Lichen Programming Language|https://projects.boddie.org.uk/Lichen/|2025-05-20 20:13:30 UTC|1747772010|CppPro|1|1

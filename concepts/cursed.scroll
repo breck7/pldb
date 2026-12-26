@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id cursed
+name Cursed
+appeared 2025
+creators Geoffrey Huntley
+tags pl esolang
+website https://cursed-lang.org/
+description A compiled programming language with Gen Z slang syntax that aims for near-C performance.
+isOpenSource true
+githubRepo https://github.com/ghuntley/cursed
+
+example
+ yeet "vibez"
+ 
+ slay main_character() {
+     sus i normie = 1
+     bestie i
+     ready i % 15 == 0 {
+         vibez.spill("FizzBuzz")
+     }
+     otherwise ready i % 3 == 0 {
+         vibez.spill("Fizz")
+     }
+     otherwise ready i % 5 == 0 {
+         vibez.spill("Buzz")
+     }
+     otherwise {
+         vibez.spill(i)
+     }
+     i = i + 1
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 45177133|The Cursed programming language|https://cursed-lang.org/|2025-09-09 03:39:47 UTC|1757389187|ghuntley|3|8

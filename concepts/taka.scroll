@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id taka
+name Taka
+appeared 2025
+creators Márton Gunyhó
+tags pl
+website https://codeberg.org/marton/taka
+description A small stack-based, functional programming language using Polish (prefix) notation and quotations for functions and control flow.
+fileExtensions taka
+writtenIn rust
+isOpenSource true
+
+example
+ range l[1 101]
+ map [
+     let $n
+     if-else [ n. mod 5. = 0 ] [ `Buzz' ] [ `' ]
+     if-else [ n. mod 3. = 0 ] [ `Fizz' ] [ `' ]
+     concat
+     if-else [dup. empty?] [ drop. n ] []
+     show
+ ]
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46134671|Show HN: The Taka Programming Language|https://codeberg.org/marton/taka|2025-12-03 14:11:27 UTC|1764771087|mgunyho|4|12

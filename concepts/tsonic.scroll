@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id tsonic
+name Tsonic
+appeared 2025
+creators Jeswin
+tags pl
+website https://tsonic.org/
+description A programming language with TypeScript syntax and an ownership system that compiles programs and libraries to JavaScript for Node.
+writtenIn typescript
+isOpenSource true
+githubRepo https://github.com/tsoniclang/tsonic
+
+example
+ class Pixel {
+     red: int32;
+     constructor(red: int32) { this.red = red; }
+ }
+ 
+ function brighten(channel: mut<int32>, by: int32): void {
+     channel += by;
+ }
+ 
+ export function example(): int32 {
+     let pixel = new Pixel(41);
+     brighten(pixel.red, 1);
+     return pixel.red;
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46604308|Show HN: The Tsonic Programming Language|https://tsonic.org|2026-01-13 17:26:22 UTC|1768325182|jeswin|9|62

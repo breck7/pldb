@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id u-umlaut
+name Ü
+appeared 2016
+creators Panzerschrek
+tags pl
+website https://github.com/Panzerschrek/U-00DC-Sprache
+description A statically typed, compiled systems programming language inspired by C++ and Rust, with RAII, templates, coroutines, and LLVM-based compilers.
+writtenIn cpp
+isOpenSource true
+githubRepo https://github.com/Panzerschrek/U-00DC-Sprache
+
+example
+ import "/main_wrapper.iu"
+ import "/stdout.iu"
+ 
+ pretty_main
+ {
+     ust::stdout_print( "Hello, world!\n" );
+     return 0;
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 45769161|Show HN: Ü Programming Language|https://github.com/Panzerschrek/U-00DC-Sprache|2025-10-31 07:11:58 UTC|1761894718|Panzerschrek|6|4

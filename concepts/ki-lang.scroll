@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id ki-lang
+name Ki
+appeared 2023
+creators 0xlorenz
+tags pl
+website https://github.com/ki-lang/ki
+description A compiled systems programming language focused on speed and simplicity with ownership and reference counting; later discontinued in favor of Valk.
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/ki-lang/ki
+
+example
+ let num : u8 = 5;
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 36030153|Show HN: Ki Programming Language|https://github.com/ki-lang/ki|2023-05-22 11:50:05 UTC|1684756205|ki_|70|40

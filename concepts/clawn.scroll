@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id clawn
+name Clawn
+appeared 2022
+creators Naoto Uehara
+tags pl
+website https://github.com/Naotonosato/Clawn
+description A statically typed programming language with a simple syntax, higher-rank polymorphism, and a focus on making it easy to write safe programs.
+fileExtensions clawn
+writtenIn cpp
+isOpenSource true
+githubRepo https://github.com/Naotonosato/Clawn
+
+example
+ print("Hello, World!")
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 33519698|Show HN: Clawn – A learning friendly statically typed programming language|https://github.com/Naotonosato/Clawn|2022-11-08 15:01:05 UTC|1667919665|NaotoUehara|1|3

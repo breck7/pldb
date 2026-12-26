@@ -1,0 +1,21 @@
+../code/conceptPage.scroll
+
+id blots
+name Blots
+appeared 2024
+creators Paul Russo
+tags pl
+website https://blots-lang.org/
+description A small, dynamic, functional, expression-oriented programming language for quick calculations and data transformation, especially with JSON.
+fileExtensions blots
+writtenIn rust
+isOpenSource true
+githubRepo https://github.com/paul-russo/blots-lang
+
+example
+ [1,2,3] via x => x * 2 where y => y > 2 // [4, 6]
+ output greeting = "Hey " + #name // "Hey Paul"
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 45305826|Show HN: The Blots Programming Language|https://blots-lang.org/|2025-09-19 19:57:36 UTC|1758311856|paulrusso|14|55

@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id aria
+name Aria
+appeared 2025
+creators Eric Granata
+tags pl
+website https://arialang.github.io/
+description A modern, dynamic scripting language with explicit error handling via algebraic data types and a memory-safe virtual machine written in Rust.
+writtenIn rust
+isOpenSource true
+githubRepo https://github.com/arialang/aria
+
+example
+ func main() {
+     val x = Int.parse("abc123");
+     match x {
+         case Ok(val) => {
+             println("Parsed value: {0}".format(val));
+         },
+         case Err(err) => {
+             println("Failed to parse integer: {0}".format(err));
+         }
+     }
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 44698513|Show HN: The Aria Programming Language|https://github.com/egranata/aria|2025-07-27 02:43:33 UTC|1753584213|egranata_aria|21|48

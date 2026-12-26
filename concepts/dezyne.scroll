@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id dezyne
+name Dezyne
+appeared 2015
+creators Rutger van Beusekom and Bert de Jonge and Paul Hoogendijk and Jan Nieuwenhuizen
+tags pl
+website https://dezyne.org/
+lab Verum
+description A component-based modeling and programming language for formally verifying and generating concurrent control software for embedded systems.
+fileExtensions dzn
+writtenIn scheme
+isOpenSource true
+docs https://dezyne.org/dezyne/manual/dezyne/dezyne.html
+
+example
+ interface ihello_world
+ {
+   in void hello ();
+   out void world ();
+   behavior
+   {
+     on hello: world;
+   }
+ }
+ 
+ component hello_world
+ {
+   provides ihello_world p;
+   behavior
+   {
+     on p.hello (): p.world ();
+   }
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 44013201|The Dezyne Programming Language|https://dezyne.org/dezyne/manual/dezyne/dezyne.html|2025-05-17 09:44:19 UTC|1747475059|aulisius|11|56

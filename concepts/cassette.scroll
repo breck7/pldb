@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id cassette
+name Cassette
+appeared 2023
+creators Zack Michener
+tags pl
+website https://cassette-lang.com/
+description A small functional programming language for personal programming with immutable values, garbage collection, tail-call recursion, and modules.
+fileExtensions ct
+githubRepo https://github.com/protestContest/Cassette
+
+example
+ import IO, Net, String;
+ 
+ def read_resp(conn) do
+   def loop(received) do
+     let chunk = IO.read_chunk(conn, 1024);
+     if # chunk == 0, received
+     else loop(received <> chunk)
+     end
+   end;
+   loop("")
+ end
+ 
+ let conn = Net.connect("cassette-lang.com", "80");
+ let req = String.join(["GET / HTTP/1.0", "Host: cassette-lang.com", "", ""], "\r\n");
+ IO.write(conn, req);
+ IO.print(read_resp(conn));
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 38827876|Show HN: Cassette, a Personal Programming Language|https://cassette-lang.com|2023-12-31 22:01:14 UTC|1704060074|news_to_me|71|231

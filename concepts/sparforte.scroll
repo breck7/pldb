@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id sparforte
+name SparForte
+appeared 2001
+creators Ken O. Burtch
+tags pl
+website https://sparforte.com/
+description An open-source programming language for high-integrity tasks based on ISO Ada, with strong typing, units of measure, and security policies.
+fileExtensions sp bush
+writtenIn ada
+isOpenSource true
+
+example
+ put_line( "Hello world!" );
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 45422920|The SparForte Programming Language|https://sparforte.com/|2025-09-30 07:37:25 UTC|1759217845|LiamPowell|1|4

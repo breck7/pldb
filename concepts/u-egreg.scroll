@@ -1,0 +1,17 @@
+../code/conceptPage.scroll
+
+id u-egreg
+name U
+appeared 2025
+creators Gregory Magarshak
+tags pl
+website https://gist.github.com/EGreg/8f1e2310e89145b142899ba46d0cf2f7
+description A minimalist programming language specified by example with one-letter keywords and built-in messages, designed to be simpler than C, safer than Rust, and more obvious than Python.
+
+example
+ f add(x:I, y:I) => x + y;
+ add(2, 3)
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 44890529|Show HN: The U Programming Language|https://gist.github.com/EGreg/8f1e2310e89145b142899ba46d0cf2f7|2025-08-13 16:26:13 UTC|1755102373|EGreg|7|1

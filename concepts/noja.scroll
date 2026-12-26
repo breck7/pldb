@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id noja
+name Noja
+appeared 2021
+creators Francesco Cozzuto
+tags pl
+website https://github.com/cozis/Noja
+description A high-level interpreted programming language written as a personal study of interpreters and compilers, with a CPython-inspired architecture.
+fileExtensions noja
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/cozis/Noja
+
+example
+ fun areValid(params) {
+     expect = {username: String, password: String};
+     return istypeof(expect, params)
+        and count(params.username) > 0
+        and count(params.password) > 0;
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 34513251|Show HN: The Noja Programming Language|https://github.com/cozis/Noja|2023-01-25 01:38:53 UTC|1674610733|cozis|1|5

@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id xoscript
+name XOScript
+appeared 2025
+creators Gabor de Mooij
+tags pl
+website https://xoscript.com/
+description A simple, auditable server-side scripting language with a small grammar, dynamic typing, localization to 112 human languages, and a focus on security and backward compatibility.
+fileExtensions xo
+isOpenSource true
+githubRepo https://github.com/gabordemooij/xoscript
+
+example
+ Out write: ['Hello World!'], stop.
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46617492|Show HN: Xoscript|https://xoscript.com/history.xo|2026-01-14 15:52:46 UTC|1768405966|gabordemooij|45|59

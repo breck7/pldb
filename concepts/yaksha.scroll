@@ -1,0 +1,21 @@
+../code/conceptPage.scroll
+
+id yaksha
+name Yaksha
+appeared 2021
+creators Bhathiya Perera
+tags pl
+website https://yakshalang.github.io/
+description A manually memory-managed programming language with Python-like off-side rule syntax that compiles to C99 and includes YakshaLisp for macros.
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/YakshaLang/Yaksha
+
+example
+ def main() -> int:
+     println("Hello World")
+     return 0
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 35217860|Show HN: Yaksha Programming Language|https://yakshalang.github.io/|2023-03-19 11:13:41 UTC|1679224421|JaDogg|86|205

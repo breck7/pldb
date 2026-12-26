@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id nax
+name Nax
+appeared 2023
+creators Wei Wenhao
+tags pl
+website https://naxlang.org/
+oldName Nature
+description A general-purpose system programming language and compiler, formerly known as Nature, with strong typing, generics, coroutines, GC and GC-free run modes, and direct machine-code compilation.
+fileExtensions n x
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/naxlang/nax
+
+example
+ fn main() {
+     println('hello nax')
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46369454|The Nature Programming Language|https://nature-lang.org/|2025-12-23 21:06:27 UTC|1766523987|birdculture|1|2

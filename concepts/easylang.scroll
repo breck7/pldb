@@ -1,0 +1,21 @@
+../code/conceptPage.scroll
+
+id easylang
+name Easylang
+appeared 2022
+creators Christof Kaser
+tags pl
+website https://easylang.online/
+description A browser-based programming language and development environment designed for teaching and learning programming.
+isOpenSource true
+
+example
+ repeat
+   a = number input
+   until error = 0
+ end
+ print a * a
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 33670353|Show HN: Easylang – A browser-based first programming language|https://easylang.online/ide/#tut=1|2022-11-19 14:27:25 UTC|1668868045|chkas|55|167

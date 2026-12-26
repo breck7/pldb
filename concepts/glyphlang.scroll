@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id glyphlang
+name GlyphLang
+appeared 2025
+creators Goose0004
+tags pl
+website https://glyphlang.dev/
+description An AI-first backend programming language with symbolic syntax designed for LLM token efficiency, compiling to a single static binary.
+fileExtensions glyph
+writtenIn go
+isOpenSource true
+githubRepo https://github.com/GlyphLang/GlyphLang
+
+example
+ @ GET /api/users/:id -> User | Error {
+   + auth(jwt)
+   + ratelimit(100/min)
+   % db: Database
+   $ user = db.users.get(id)
+   > user
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46571166|Show HN: GlyphLang – An AI-first programming language|https://news.ycombinator.com/item?id=46571166|2026-01-10 23:46:58 UTC|1768088818|goose0004|27|44

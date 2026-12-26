@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id b-ir
+name B-IR
+appeared 2026
+creators Jason Hall
+tags pl
+website https://articles.imjasonh.com/llm-programming-language.md
+description An LLM-optimized programming language introduced by Jason Hall in January 2026, short for Byte-encoded Intent Representation, later iterated on as TBIR and Loom.
+fileExtensions tbir
+
+example
+ init            # open input file
+ :loop
+   fetch         # read one byte
+   emit          # write it
+   loop loop     # repeat until EOF
+ exit
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46583581|Show HN: B-IR – An LLM-optimized programming language|https://github.com/ImJasonH/ImJasonH/blob/main/articles/llm-programming-language.md|2026-01-12 03:11:49 UTC|1768187509|ImJasonH|41|62

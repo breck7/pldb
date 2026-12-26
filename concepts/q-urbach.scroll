@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id q-urbach
+name Q
+appeared 2025
+creators Eduard Urbach
+tags pl
+website https://git.urbach.dev/cli/q
+description A minimal, dependency-free programming language and compiler that compiles to tiny machine code for x86-64 and arm64.
+fileExtensions q
+writtenIn go
+
+example
+ import io
+ 
+ main() {
+     io.write("Hello\n")
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 44784215|The Q Programming Language|https://git.urbach.dev/cli/q|2025-08-04 11:07:10 UTC|1754305630|ygritte|28|84

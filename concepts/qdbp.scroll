@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id qdbp
+name qdbp
+appeared 2022
+creators Joseph Tan
+tags pl
+website https://www.qdbplang.org/
+description A minimal programming language with one keyword and a small set of core constructs, full type inference, objects, and pattern matching.
+writtenIn ocaml
+isOpenSource true
+githubRepo https://github.com/dghosef/qdbp
+
+example
+ int_var: 0
+ string_var: "hello world"
+ object: {
+   Method1[arg1 arg2 | arg1 + arg2.]
+ }
+ extended_object: { object ::
+   Method2[arg1 arg2 | (arg1 * arg2)]
+ }
+ modified_object: { object
+   Method1[arg1 arg2 | arg1 - arg2.]
+ }
+ six: extended_object Method2 3 arg2: (2).
+ tagged_object: #Ok string_var
+ tagged_object
+   Ok? [s| s Print.]
+   Error? [ {} ].
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 35707836|Show HN: qdbp – a minimal, elegant, safe, and expressive programming language|https://github.com/dghosef/qdbp|2023-04-25 22:55:58 UTC|1682463358|dghosef|8|22

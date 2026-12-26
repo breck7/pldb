@@ -1,0 +1,17 @@
+../code/conceptPage.scroll
+
+id kedr
+name Kedr
+appeared 2024
+creators Denis Markelov
+tags pl
+website https://codeberg.org/denismarkelov/kedr
+description A statically typed programming language for games, deriving from F# and Rust, with automatic reference counting that can be selectively switched to manual memory management; compiles to C.
+isOpenSource true
+
+example
+ kedr/println "Hello, world!"
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 45749139|Show HN: Kedr Programming Language|https://codeberg.org/denismarkelov/kedr|2025-10-29 16:27:56 UTC|1761755276|denismarkelov|2|4

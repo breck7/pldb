@@ -1,0 +1,18 @@
+../code/conceptPage.scroll
+
+id quine
+name Quine
+appeared 2023
+creators Leon Bambrick
+tags pl esolang
+website https://github.com/secretGeek/quine
+description A programming language designed to write one specific quine; its only valid program is "quine", which outputs "quine".
+writtenIn csharp
+githubRepo https://github.com/secretGeek/quine
+
+example
+ quine
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 36825322|Show HN: The Quine Programming Language|https://github.com/secretGeek/quine|2023-07-22 11:26:00 UTC|1690025160|LeonB|1|2

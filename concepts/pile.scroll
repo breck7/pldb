@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id pile
+name Pile
+appeared 2023
+creators John (sixfootbeard)
+tags pl
+website https://github.com/sixfootbeard/pile
+description A compiled Lisp-1 implementation for the JVM inspired by Clojure, with persistent collections, macros, multimethods, and Java interop.
+writtenIn java
+isOpenSource true
+githubRepo https://github.com/sixfootbeard/pile
+
+example
+ (defn fib [a b] (cons a (lazy-seq (fib b (+ a b)))))
+ (take 20 (fib 0 1))
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 37564307|Show HN: Pile Programming Language|https://github.com/sixfootbeard/pile|2023-09-19 00:42:06 UTC|1695084126|jhhh|2|4

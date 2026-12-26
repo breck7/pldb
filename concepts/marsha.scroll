@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id marsha
+name Marsha
+appeared 2023
+creators Alan Technologies
+tags pl
+website https://github.com/alantech/marsha
+description An LLM-based programming language whose Markdown-like syntax describes functions, data types, and examples that its compiler turns into tested Python software.
+fileExtensions mrsh
+writtenIn python
+isOpenSource true
+githubRepo https://github.com/alantech/marsha
+
+example
+ # type EmployeeSkills
+ name, skill
+ Bob, math
+ Jake, spreadsheets
+ Lisa, coding
+ Sue, spreadsheets
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 36864021|Show HN: Marsha – An LLM-Based Programming Language|https://github.com/alantech/marsha|2023-07-25 15:43:56 UTC|1690299836|ISV_Damocles|66|140

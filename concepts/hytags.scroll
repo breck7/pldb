@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id hytags
+name hyTags
+appeared 2026
+creators Lasse Jansen
+tags pl
+website https://hytags.org/
+description A declarative programming language embedded directly in HTML for building interactive user interfaces in backend-driven web applications and static websites.
+writtenIn typescript
+isOpenSource true
+githubRepo https://github.com/lassejansen/hytags
+
+example
+ <button>Say something</button>
+ <on click>
+   <selection-insert-after>
+     <div>Hello, World</div>
+   </selection-insert-after>
+ </on>
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 46599403|Show HN: HyTags – HTML as a Programming Language|https://hytags.org|2026-01-13 10:57:02 UTC|1768301822|lassejansen|33|69
