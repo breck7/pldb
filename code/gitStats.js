@@ -1,6 +1,7 @@
 const { execSync } = require("child_process")
 
 const timeout = Number(process.env.GIT_TIMEOUT_MS) || 60 * 1000 * 10
+const gitEnv = { ...process.env, GIT_TERMINAL_PROMPT: "0" }
 
 class GitStats {
   constructor(repoUrl, targetDir) {
@@ -13,7 +14,7 @@ class GitStats {
     console.log(`Cloning into ${this.targetDir}`)
     const command = `git clone --quiet ${repoUrl} ${targetDir}`
     try {
-      execSync(command, { encoding: "utf8", timeout, stdio: "pipe" })
+      execSync(command, { encoding: "utf8", timeout, stdio: "pipe", env: gitEnv })
     } catch (err) {
       // Don't leave a half-cloned directory that a later run mistakes for a cache hit.
       try {
@@ -28,7 +29,7 @@ class GitStats {
     const { targetDir } = this
     console.log(`Pulling into ${this.targetDir}`)
     const command = `git pull --ff-only --quiet`
-    execSync(command, { encoding: "utf8", timeout, cwd: targetDir, stdio: "pipe" })
+    execSync(command, { encoding: "utf8", timeout, cwd: targetDir, stdio: "pipe", env: gitEnv })
     return this
   }
 
@@ -37,7 +38,8 @@ class GitStats {
       encoding: "utf8",
       cwd: this.targetDir,
       maxBuffer: 100 * 1024 * 1024,
-      timeout
+      timeout,
+      env: gitEnv
     })
   }
 
@@ -75,7 +77,7 @@ class GitStats {
 
   get mb() {
     const command = "du -sm .git/objects | cut -f1"
-    const output = execSync(`${command}`, { encoding: "utf8", cwd: this.targetDir, maxBuffer: 100 * 1024 * 1024 })
+    const output = execSync(`${command}`, { encoding: "utf8", cwd: this.targetDir, maxBuffer: 100 * 1024 * 1024, env: gitEnv })
     return Number(output.trim())
   }
 

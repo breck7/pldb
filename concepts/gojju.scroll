@@ -10,6 +10,15 @@ description A programming language combining features from Python, Ruby, Haskell
 fileExtensions gj
 writtenIn python
 
+repoStats
+ firstCommit 2025
+ newestCommit 2025
+ commits 41
+ mb 1
+ committers 1
+ files 27
+ linesOfCode 7464
+
 example
  [1,2,3] |> map(\x -> x * 2) |> sum
 
