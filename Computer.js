@@ -1533,23 +1533,24 @@ class Tables {
     return this.toTable(this.top.slice(0, 1000))
   }
 
-  get top1000Scatter() {
-    const rows = this.top.slice(0, 1000).map(row => ({
+  get allLanguagesScatter() {
+    const rows = this.pldb.map(row => ({
       name: row.name,
       year: row.appeared,
       rank: row.rank
     }))
+    const before1950 = rows.filter(row => Number(row.year) < 1950).length
     const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
     return `datatable
  delimiter ,
  rankscatterplot
   x year
   y rank
-  title The Top 1,000 Languages in PLDB by Year
+  title All ${rows.length.toLocaleString("en-US")} PLDB Entries by Year and Rank
   subtitle 
-  caption Top 100 in blue, Top 10 in gold.
+  caption Top 100 in blue, Top 10 in gold. ${before1950} entries before 1950 are outside the charted year range.
   width 1000
-  height 260
+  height 660
  data
   ${data}`
   }
@@ -1601,6 +1602,27 @@ class Tables {
   ${data}`
   }
 
+  get githubStarsChart() {
+    const withStars = this.pldb.filter(row => Number(row.githubRepo_stars) > 0)
+    const rows = withStars
+      .sort((a, b) => b.githubRepo_stars - a.githubRepo_stars)
+      .slice(0, 20)
+      .map(row => ({ name: row.name, stars: Number(row.githubRepo_stars) }))
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ horizontalbarchart
+  x stars
+  y name
+  title The Most-Starred Languages on GitHub
+  subtitle Top 20 PLDB entries by stars on their official GitHub repository.
+  caption Star counts are from each entry's GitHub repo; ${withStars.length.toLocaleString("en-US")} PLDB entries currently have star data.
+  width 1000
+  height 520
+ data
+  ${data}`
+  }
+
   get countriesChart() {
     const aliases = {
       England: "United Kingdom",
@@ -1621,13 +1643,13 @@ class Tables {
     const counts = {}
     this.pldb.forEach(row => {
       let country = String(row.country || "").trim()
-      if (!country || /^(unknown|various)$/i.test(country)) return
+      if (!country || /^(unknown|various)$/i.test(country) || /\b(and|or)\b|,/.test(country)) return
       country = aliases[country] || country
       counts[country] = (counts[country] || 0) + 1
     })
     const rows = Object.entries(counts)
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-      .slice(0, 15)
+      .slice(0, 30)
       .map(([country, languages]) => ({ country, languages }))
     const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
     return `datatable
@@ -1636,10 +1658,10 @@ class Tables {
   x languages
   y country
   title Where PLDB Entries Come From
-  subtitle Top 15 countries and regions by number of PLDB entries.
-  caption Excludes entries marked Unknown or Various and merges common aliases such as England and The Netherlands.
+  subtitle Top 30 countries and regions by number of PLDB entries.
+  caption Excludes entries marked Unknown, Various, or attributed to multiple countries, and merges common aliases such as England and The Netherlands.
   width 1000
-  height 460
+  height 780
  data
   ${data}`
   }
@@ -1687,6 +1709,27 @@ class Tables {
   caption Book counts are from ISBNdb; ${withBooks.length} PLDB entries currently have book data.
   width 1000
   height 460
+ data
+  ${data}`
+  }
+
+  get foundationChart() {
+    const withFoundation = this.pldb.filter(row => Number(row.foundationScore) > 0)
+    const rows = withFoundation
+      .sort((a, b) => b.foundationScore - a.foundationScore)
+      .slice(0, 20)
+      .map(row => ({ name: row.name, dependents: Number(row.foundationScore) }))
+    const data = new Particle(rows).asCsv.replace(/\n/g, "\n  ")
+    return `datatable
+ delimiter ,
+ horizontalbarchart
+  x dependents
+  y name
+  title The Languages Most Used by Other Languages
+  subtitle Top 20 languages by foundation score — how many PLDB entries are written in each.
+  caption Foundation score counts the PLDB entries written in each language and is one of the five inputs to the PLDB ranking algorithm.
+  width 1000
+  height 520
  data
   ${data}`
   }

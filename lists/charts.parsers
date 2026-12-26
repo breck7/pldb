@@ -100,10 +100,10 @@ rankScatterplotParser
      y: {
        label: "Rank (square-root scale · #1 at top)",
        type: "sqrt",
-       domain: [1, 1000],
+       domain: [1, Math.max(...data.map(d => d.${y}))],
        reverse: true,
        nice: false,
-       ticks: [1, 10, 25, 50, 100, 250, 500, 1000],
+       ticks: [1, 100, 500, 1000, 2500, 5000],
        tickFormat: d => d.toLocaleString("en-US")
      },
      marks: [
@@ -112,9 +112,9 @@ rankScatterplotParser
        Plot.dot(data.filter(d => d.${x} >= 1950), {
          x: "${x}",
          y: "${y}",
-         r: d => d.${y} <= 10 ? 4.2 : d.${y} <= 100 ? 3 : 2.1,
+         r: d => d.${y} <= 10 ? 4.2 : d.${y} <= 100 ? 3 : 1.7,
          fill: d => d.${y} <= 10 ? "#f59e0b" : d.${y} <= 100 ? "#3b82f6" : "currentColor",
-         fillOpacity: d => d.${y} <= 10 ? 0.95 : d.${y} <= 100 ? 0.78 : 0.32,
+         fillOpacity: d => d.${y} <= 10 ? 0.95 : d.${y} <= 100 ? 0.78 : 0.24,
          stroke: d => d.${y} <= 10 ? "#ffffff" : "none",
          strokeWidth: d => d.${y} <= 10 ? 1.2 : 0,
          title: d => d.name + " · " + d.year + " · Rank #" + d.rank
@@ -186,16 +186,6 @@ yearBarChartParser
          fillOpacity: d => d.${x} >= 2023 ? 0.48 : d.${y} >= 80 ? 0.9 : 0.72,
          rx: 1.5,
          title: d => d.${x} + " · " + d.${y} + " languages"
-       }),
-       Plot.text(data.filter(d => d.${y} === Math.max(...data.map(row => row.${y}))), {
-         x: "${x}",
-         y: "${y}",
-         text: d => d.${x} + " · " + d.${y} + " languages",
-         dy: -8,
-         fontSize: 11,
-         fontWeight: 650,
-         fill: "currentColor",
-         fillOpacity: 0.85
        })
      ]
    }`
@@ -210,11 +200,11 @@ horizontalBarChartParser
    return "pldbHorizontalBarChart"
   }
   get xAxisLabel() {
-   const labels = {repos: "GitHub repositories", languages: "PLDB entries", books: "Books"}
+   const labels = {repos: "GitHub repositories", stars: "GitHub stars", languages: "PLDB entries", books: "Books", dependents: "Languages written in it"}
    return labels[this.get("x")] || this.get("x")
   }
   get xUnit() {
-   const units = {repos: "GitHub repositories", languages: "PLDB entries", books: "books"}
+   const units = {repos: "GitHub repositories", stars: "GitHub stars", languages: "PLDB entries", books: "books", dependents: "languages"}
    return units[this.get("x")] || ""
   }
   get plotOptions() {

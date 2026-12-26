@@ -3,7 +3,7 @@ title PLDB Charts
 replaceNodejs
  const path = require("path")
  const {Tables} = require(path.join(process.cwd(), "..", "Computer.js"))
- module.exports = {RANK_CHART: Tables.top1000Scatter, YEAR_CHART: Tables.languagesPerYearChart, GITHUB_CHART: Tables.githubTopLanguagesChart, COUNTRIES_CHART: Tables.countriesChart, TYPES_CHART: Tables.languageTypesChart, BOOKS_CHART: Tables.booksChart}
+ module.exports = {RANK_CHART: Tables.allLanguagesScatter, YEAR_CHART: Tables.languagesPerYearChart, GITHUB_CHART: Tables.githubTopLanguagesChart, STARS_CHART: Tables.githubStarsChart, COUNTRIES_CHART: Tables.countriesChart, TYPES_CHART: Tables.languageTypesChart, BOOKS_CHART: Tables.booksChart, FOUNDATION_CHART: Tables.foundationChart}
 
 header.scroll
 
@@ -54,8 +54,10 @@ charts.parsers
 RANK_CHART
 YEAR_CHART
 GITHUB_CHART
+STARS_CHART
 COUNTRIES_CHART
 TYPES_CHART
 BOOKS_CHART
+FOUNDATION_CHART
 
 ../footer.scroll
