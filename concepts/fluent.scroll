@@ -1,0 +1,85 @@
+../code/conceptPage.scroll
+
+id fluent
+name Fluent
+appeared 2025
+creators Milan Lajtoš
+tags pl arrayLang
+website https://mlajtos.github.io/fluent/
+webRepl https://mlajtos.github.io/fluent/
+docs https://mlajtos.github.io/fluent/?code=RG9jdW1lbnRhdGlvbg
+githubRepo https://github.com/mlajtos/fluent
+ stars 26
+ forks 1
+ created 2025
+ updated 2026
+ description tiny lang for differentiable tensors and reactive programming
+ issues 0
+ subscribers 0
+reference https://x.com/mlajtos_mu/status/2136783342255120800
+description Fluent is a small browser-based language for differentiable tensors and reactive programming. It reads left to right, using spacing and glued operators for grouping instead of operator-precedence tables, and comes with a playground IDE, an interactive tour, and a WebGPU tensor engine with a CPU fallback.
+isOpenSource true
+writtenIn typescript python
+fileType text
+fileExtensions fluent
+country Czech Republic
+
+repoStats
+ firstCommit 2025
+ newestCommit 2026
+ commits 763
+ mb 6
+ committers 2
+ files 287
+ linesOfCode 87487
+
+example
+ ; Fluent reads left to right; spacing decides grouping.
+ 1 + 2 * 3        ; 9
+ 1 + 2*3          ; 7
+ 
+ ; Lists do math as one value.
+ [1, 2, 3] + 10   ; [11, 12, 13]
+ 
+ ; Functions are lambdas.
+ double: { x | x × 2 }
+ double(21)       ; 42
+
+lineCommentToken ;
+hasComments true
+ ; A comment
+hasLineComments true
+ ; A comment
+hasStrings true
+ "hello"
+hasEscapeCharacters true
+ "a \"quote\" and a \\ backslash"
+hasIntegers true
+ 42
+hasFloats true
+ 3.14
+hasFunctions true
+ double: { x | x × 2 }
+hasAnonymousFunctions true
+ { x | x × 2 }
+hasFirstClassFunctions true
+ isFunction(√) = 1
+hasAssignment true
+ a: 1 + 2
+hasOperators true
+ 1 + 2
+hasBinaryOperators true
+ 3 × 4
+hasInfixNotation true
+ 3 × 4
+hasLists true
+ [1, 2, 3]
+hasRangeOperators true
+ 0 ..< 10
+hasImports true
+ (:camera, :shot): import("https://mlajtos.github.io/fluent/examples/rays.fluent")
+hasStandardLibrary true
+hasZeroBasedNumbering true
+ [10, 20, 30] _ 0
+hasSemanticIndentation false
+hasStatementTerminatorCharacter false
