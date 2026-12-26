@@ -1,5 +1,6 @@
 #! /usr/bin/env node
 
+const fs = require("fs")
 const path = require("path")
 
 const { Particle } = require("scrollsdk/products/Particle.js")
@@ -89,32 +90,107 @@ class PLDBCli extends ScrollSetCLI {
     await this.addWrittenInCommand(lang)
   }
 
+  updateRepoStatsFile(file, summary) {
+    const filePath = this.makeFilePath(file.id)
+    const original = fs.readFileSync(filePath, "utf8")
+    const lines = original.split("\n")
+
+    if (!/^appeared /m.test(original) && summary.firstCommit) {
+      const nameIdx = lines.findIndex(line => /^name /.test(line))
+      if (nameIdx >= 0) lines.splice(nameIdx + 1, 0, `appeared ${summary.firstCommit}`)
+    }
+
+    const props = [
+      ["firstCommit", summary.firstCommit],
+      ["newestCommit", summary.newestCommit],
+      ["commits", summary.commits],
+      ["mb", summary.mb],
+      ["committers", summary.committers],
+      ["files", summary.files],
+      ["linesOfCode", summary.linesOfCode]
+    ].filter(([, value]) => value !== undefined && value !== null && value !== "")
+
+    const repoStatsIdx = lines.findIndex(line => /^repoStats(\s|$)/.test(line))
+    if (repoStatsIdx < 0) {
+      let insertAt = lines.findIndex(line => /^example(\s|$)/.test(line))
+      if (insertAt < 0) insertAt = lines.length
+      const block = ["repoStats", ...props.map(([key, value]) => ` ${key} ${value}`)]
+      if (insertAt > 0 && lines[insertAt - 1].trim() !== "") block.unshift("")
+      if (insertAt < lines.length && lines[insertAt].trim() !== "") block.push("")
+      lines.splice(insertAt, 0, ...block)
+    } else {
+      let blockEnd = repoStatsIdx + 1
+      while (blockEnd < lines.length && /^[ \t]+\S/.test(lines[blockEnd])) blockEnd++
+      const block = lines.slice(repoStatsIdx + 1, blockEnd)
+      const keyIndex = new Map()
+      block.forEach((line, i) => {
+        const m = /^[ \t]+([^\s]+)/.exec(line)
+        if (m && !keyIndex.has(m[1])) keyIndex.set(m[1], i)
+      })
+      const appended = []
+      for (const [key, value] of props) {
+        if (keyIndex.has(key)) {
+          lines[repoStatsIdx + 1 + keyIndex.get(key)] = ` ${key} ${value}`
+        } else {
+          appended.push(` ${key} ${value}`)
+        }
+      }
+      lines.splice(blockEnd, 0, ...appended)
+    }
+
+    const updated = lines.join("\n")
+    if (updated !== original) fs.writeFileSync(filePath, updated)
+  }
+
   async crawlGitsCommand(lang) {
     const { GitStats } = require("./code/gitStats.js")
-    // Todo: figuring out best repo orgnization for crawlers.
-    // Note: this currently assumes you have crawlers project installed separateely.
-    const shuffled = lodash.shuffle(this.concepts)
+    const concurrency = Math.max(1, Number(process.env.GITS_CONCURRENCY || 2))
+    const idsFilter = process.env.GITS_IDS
+      ? new Set(process.env.GITS_IDS.split(",").map(s => s.trim()).filter(Boolean))
+      : undefined
+    let files = this.concepts.filter(file => file.mainRepo)
+    if (lang && lang !== "all") files = files.filter(file => file.id === lang)
+    if (idsFilter) files = files.filter(file => idsFilter.has(file.id))
+    if (process.env.GITS_MISSING_ONLY === "1") {
+      files = files.filter(
+        file =>
+          file.repoStats_firstCommit === undefined &&
+          file.repoStats_commits === undefined &&
+          file.repoStats_files === undefined &&
+          file.repoStats_linesOfCode === undefined
+      )
+    }
+    if (!idsFilter && !lang) files = lodash.shuffle(files)
 
-    for (let file of shuffled) {
-      if (lang && lang !== file.id) continue
-      if (lang) console.log(`processing ${lang}`)
-      const { mainRepo } = file
-      if (!mainRepo) continue
+    console.log(`Crawling git stats for ${files.length} repos (concurrency ${concurrency})...`)
+    const failures = []
+    let index = 0
+    let done = 0
+    const runOne = async file => {
       const targetFolder = path.join(this.gitsFolder, file.id)
-      // if (Disk.exists(targetFolder)) continue
-      //if (file.repoStats_files) continue
-      //if (file.isFinished) continue
       try {
-        const gitStats = new GitStats(mainRepo, targetFolder)
+        const gitStats = new GitStats(file.mainRepo, targetFolder)
         if (!Disk.exists(targetFolder)) gitStats.clone()
-
-        const particle = this.getParticle(file)
-        particle.touchParticle("repoStats").setProperties(gitStats.summary)
-        if (!particle.has("appeared")) particle.set("appeared", gitStats.firstCommit.toString())
-        await this.formatAndSave(file, particle)
+        else gitStats.pull()
+        this.updateRepoStatsFile(file, gitStats.summary)
       } catch (err) {
-        console.error(err, file.id)
+        failures.push({ id: file.id, url: file.mainRepo, error: err.message })
+        console.error(`❌ ${file.id}: ${err.message}`)
       }
+      done++
+      if (done % 25 === 0 || done === files.length) console.log(`Crawled ${done}/${files.length}`)
+    }
+    const workers = Array.from({ length: Math.min(concurrency, files.length) }, async () => {
+      while (index < files.length) await runOne(files[index++])
+    })
+    await Promise.all(workers)
+    if (failures.length) {
+      const outPath = path.join(this.baseFolder, "ignore", "gitFailures.json")
+      Disk.mkdir(path.dirname(outPath))
+      Disk.write(outPath, JSON.stringify(failures, null, 2))
+      console.log(`Done with ${failures.length} failures written to ${outPath}`)
+    } else {
+      console.log(`Done with no failures`)
     }
   }
 

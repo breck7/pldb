@@ -1,0 +1,21 @@
+../code/conceptPage.scroll
+
+id rave
+name Rave
+appeared 2023
+creators Timofey
+tags pl
+website https://github.com/Ttimofeyka/Rave
+description A statically typed, compiled, procedural, general-purpose programming language using LLVM.
+fileExtensions rave
+writtenIn cpp
+isOpenSource true
+githubRepo https://github.com/Ttimofeyka/Rave
+
+example
+ import <std/io>
+ void main => std::println("Hello, world!");
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 34431634|The Rave Programming Language|https://github.com/Ttimofeyka/Rave|2023-01-18 19:24:27 UTC|1674069867|Ttimofeyka|1|3

@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id oberon-plus
+name Oberon+
+appeared 2023
+creators Rochus Keller
+tags pl
+website https://oberon-lang.github.io/
+description A lean, statically typed, compiled, procedural, object-oriented, and garbage-collected programming language in the Pascal tradition, with support for generic programming.
+isOpenSource true
+githubRepo https://github.com/oberon-lang/specification
+
+example
+ module Fibonacci
+   proc calc*(n : integer): integer
+     var a, b: integer
+   begin
+     if n > 1 then
+       a := calc(n - 1)
+       b := calc(n - 2)
+       return a + b
+     elsif n = 0 then
+       return 0
+     else
+       return 1
+     end
+   end calc
+   var res: integer
+ begin
+   res := calc(21)
+   assert(res = 10946)
+ end Fibonacci
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 35209102|The Oberon+ Programming Language|https://oberon-lang.github.io/|2023-03-18 13:48:05 UTC|1679147285|AlexeyBrin|111|182

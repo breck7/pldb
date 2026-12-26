@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id hylo
+name Hylo
+appeared 2022
+creators Dimi Racordon and Dave Abrahams
+tags pl
+website https://hylo-lang.org/
+oldName Val
+description A safe systems programming language that leverages mutable value semantics and generic programming for high-level systems programming; formerly known as Val.
+docs https://hylo-lang.org/docs/
+fileExtensions hylo
+writtenIn swift
+isOpenSource true
+githubRepo https://github.com/hylo-lang/hylo-new
+
+example
+ subscript min(a: inout Int, b: inout Int) inout -> Int {
+   if a < b { yield &a } else { yield &b }
+ }
+ 
+ var (x, y) = (4, 2)
+ inout m = &min[&x, &y]
+ &m += 1  // y is now 3
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 32955685|The Val Programming Language|https://www.val-lang.dev/|2022-09-23 18:54:27 UTC|1663959267|grahameb|3|4

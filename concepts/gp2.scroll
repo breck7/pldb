@@ -1,0 +1,40 @@
+../code/conceptPage.scroll
+
+id gp2
+name GP 2
+appeared 2009
+creators Detlef Plump and Christopher Bak
+tags pl
+website https://uoycs-plasma.github.io/GP2/
+description A graph transformation language for implementing graph algorithms and computing with graphs, with a compiler translating GP 2 programs into C.
+githubRepo https://github.com/UoYCS-plasma/GP2
+isOpenSource true
+
+example
+ Main = link!
+ 
+ link(a, b, c, d, e : list)
+ [
+   (n1, a)
+   (n2, c)
+   (n3, e)
+   |
+   (e1, n1, n2, b)
+   (e2, n2, n3, d)
+ ]
+ =>
+ [
+   (n1, a)
+   (n2, c)
+   (n3, e)
+   |
+   (e1, n1, n2, b)
+   (e2, n2, n3, d)
+   (e3, n1, n3, empty)
+ ]
+ interface = { n1, n2, n3 }
+ where not edge(n1, n3)
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 34936884|The Graph Programming Language (2009) [pdf]|https://www.cs.york.ac.uk/plasma/publications/pdf/Plump.CAI.09.pdf|2023-02-25 14:24:46 UTC|1677335086|mbustamanter|21|62

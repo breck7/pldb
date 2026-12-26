@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id snapscript
+name Snap
+appeared 2019
+creators Niall Gallagher
+tags pl
+website https://github.com/snapscript/snap
+description An optionally typed object-oriented programming language with first-class functions and coroutines, interpreted without an intermediate representation.
+fileExtensions snap
+githubRepo https://github.com/snapscript/snap
+
+example
+ let message = 'Hello World!';
+ println(message);
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 19109321|Show HN: The Snap Programming Language|https://github.com/snapscript/snap|2019-02-07 22:35:57 UTC|1549578957|gallna|6|10

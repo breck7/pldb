@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id kalandra
+name Kalandra
+appeared 2019
+creators Pouya Eghbali
+tags pl
+website https://kalandra.dev/
+description A functional, parallel, distributed programming language with a native implementation for CPU and GPU computing.
+oldName Clio
+fileExtensions k
+writtenIn cpp
+isOpenSource true
+githubRepo https://github.com/kalandra-lang/kalandra
+
+example
+ from "std/io" import println, IoError
+ from "std/fmt" import format
+ 
+ fn double(value: i64) -> i64:
+   return value * 2
+ 
+ fn main() -> unit ! (IoError | TaskError):
+   answer = try parallel:
+     try await spawn double(21)
+   try println(format("{}", answer))
+   return ()
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 19296691|Show HN: Clio Programming Language|https://github.com/clio-lang/clio|2019-03-03 20:38:10 UTC|1551645490|pouya-eghbali|7|14

@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id opend
+name OpenD
+appeared 2024
+creators Adam D. Ruppe and OpenD contributors
+tags pl
+website https://dpldocs.info/opend/language.html
+description The Open D Programming Language, a community language very similar to Walter Bright's D Programming Language.
+fileExtensions d
+writtenIn d
+isOpenSource true
+githubRepo https://github.com/opendlang/opend
+
+example
+ import std.stdio;
+ 
+ void main() {
+     writeln("Hello, World!");
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 38880601|The OpenD Programming Language|https://dpldocs.info/opend/language.html|2024-01-05 16:09:28 UTC|1704470968|brabel|6|8

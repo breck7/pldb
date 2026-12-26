@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id mint-2013
+name Mint
+appeared 2013
+creators Oliver Chu
+tags pl
+website https://mint.oliverchu.com/
+description An interpreted, dynamically typed general-purpose programming language written in Java, with operator precedence, lists, maps, objects, constructors, and first-class functions.
+writtenIn java
+isOpenSource true
+githubRepo https://github.com/Carrotlord/Mint-Programming-Language
+
+example
+ sub square(x)
+   return x ^ 2
+ end
+ print square(16)
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 5385602|Show HN: Mint Programming Language|http://www.mint.oliverchu.com|2013-03-16 15:10:35 UTC|1363446635|Carrotlord|3|3

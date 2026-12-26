@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id hark
+name Hark
+appeared 2020
+creators Ricardo Silva
+tags pl
+website https://github.com/condense9/hark-lang
+description A serverless virtual machine and programming language for quickly building data pipelines on AWS Lambda without managing infrastructure.
+oldName Teal
+fileExtensions hk
+writtenIn python
+isOpenSource true
+githubRepo https://github.com/condense9/hark-lang
+
+example
+ fn main() {
+   print("Hello Worlds!")
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 24270285|Show HN: Teal – a serverless VM and programming language|https://www.condense9.com/|2020-08-25 11:37:38 UTC|1598355458|rmhsilva|21|63

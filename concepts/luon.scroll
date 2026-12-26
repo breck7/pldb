@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id luon
+name Luon
+appeared 2024
+creators Rochus Keller
+tags pl
+website https://github.com/rochus-keller/Luon
+description A high-level statically typed language combining Oberon+ syntax with Lua concepts and targeting the LuaJIT VM.
+githubRepo https://github.com/rochus-keller/Luon
+isOpenSource true
+
+example
+ module Fibonacci
+   proc calc*(n : integer): integer
+     var a, b, i, next: integer
+   begin
+     b := 1
+     for i := 0 to n-1 do
+       next := a + b
+       a := b
+       b := next
+     end
+     return a
+   end calc
+   var res: integer
+ begin
+   res := calc(21)
+   assert(res = 10946)
+ end Fibonacci
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 42413343|The Luon programming language|https://github.com/rochus-keller/Luon/blob/master/Readme.md|2024-12-13 23:37:45 UTC|1734133065|thunderbong|119|233

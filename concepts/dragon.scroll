@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id dragon
+name Dragon
+appeared 2023
+creators Aavesh Jilani
+tags pl
+website https://dragon-lang.org/
+description A dynamic, high-level programming language designed for simplicity, speed, and power, with a UI framework and targets including Android, Windows, iOS, and bare metal.
+fileExtensions dgn
+writtenIn rust
+isOpenSource true
+githubRepo https://github.com/aaveshdev/dragon
+
+example
+ class Animal {
+   func init(name) {
+     this.name = name;
+   }
+ 
+   func speak() {
+     showln(this.name, "speaks");
+   }
+ }
+ 
+ animal = new Animal("Dragon");
+ animal.speak();
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 35029504|The Dragon Programming Language|https://dragon-lang.org/|2023-03-05 13:39:39 UTC|1678023579|bundie|51|48

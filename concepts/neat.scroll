@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id neat
+name Neat
+appeared 2023
+creators FeepingCreature
+tags pl
+website https://neat-lang.github.io/
+description A C-like statically typed native compiled language with automated reference counting, OOP, and macros, with syntax inspired by D.
+fileExtensions nt
+writtenIn d
+isOpenSource true
+githubRepo https://github.com/Neat-Lang/neat
+
+example
+ module longestline;
+ 
+ import std.file;
+ import std.stdio;
+ import std.string;
+ 
+ void main(string[] args) {
+     auto text = readText(args[1]);
+     string longestLine = [
+         argmax(line.strip.length) line
+         for line in text.split("\n")];
+     print(longestLine);
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 38764430|The Neat Programming Language|https://neat-lang.github.io/|2023-12-25 17:38:04 UTC|1703525884|FeepingCreature|76|96

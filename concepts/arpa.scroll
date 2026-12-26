@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id arpa
+name ARPA
+appeared 2024
+creators Berat ARPA
+tags pl
+website https://github.com/BeratARPA/ARPA-Programming-Language
+description A Turkish-language programming language with C#-like syntax, implemented with C# and ANTLR4 and shipped with the ARPA Studio IDE.
+writtenIn csharp
+isOpenSource true
+githubRepo https://github.com/BeratARPA/ARPA-Programming-Language
+
+example
+ sayi x = 10;
+ sayi y = 20;
+ eger (x < y)
+ {
+     yazdir("x, y'den küçüktür.");
+ }
+ değilse
+ {
+     yazdir("x, y'den büyük veya eşittir.");
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 41844743|The ARPA Programming Language|https://github.com/BeratARPA/ARPA-Programming-Language|2024-10-15 03:47:37 UTC|1728964057|thunderbong|1|2

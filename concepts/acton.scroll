@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id acton
+name Acton
+appeared 2024
+creators Kristian Larsson
+tags pl
+website https://www.acton-lang.org/
+description An actor-based programming language for building reactive, robust concurrent systems with a powerful static type system and inferred types.
+fileExtensions act
+isOpenSource true
+githubRepo https://github.com/actonlang/acton
+
+example
+ def greeting(name):
+     return "Hello {name}"
+ 
+ actor main(env):
+     names = ["Ada", "Vint", "Edsger"]
+     for name in names:
+         print(greeting(name))
+     env.exit(0)
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 42333053|The Acton Programming Language|https://www.acton-lang.org/|2024-12-05 21:36:59 UTC|1733434619|todsacerdoti|51|74

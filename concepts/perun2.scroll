@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id perun2
+name Perun2
+appeared 2024
+creators WojFil Games
+tags pl
+website https://perun2.org/
+description A small statically typed, declarative programming language for filesystem automation, used to add scripted buttons to file explorers.
+writtenIn cpp
+isOpenSource true
+githubRepo https://github.com/wojfil/perun2
+
+example
+ open files where extension = 'pdf' order by modification desc limit 1
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 39352354|The Perun2 Programming Language|https://perun2.org/|2024-02-12 23:55:53 UTC|1707782153|-mlv|43|97

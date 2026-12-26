@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id mil
+name Mil
+appeared 2022
+creators Tsuki
+tags pl
+website https://github.com/tsklxiv/mil
+description A small concatenative programming language implemented in portable C99, influenced by GNU dc and Forth.
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/tsklxiv/mil
+
+example
+ "Hello Mil!" $ # print("Hello world!")
+ 50 40 + sa # a = (40 + 50)
+ 30 20 - sb # b = (20 - 30)
+ la lb = . # print(a == b)
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 32763993|Show HN: A small and concatenative hobby programming language|https://github.com/HoangTuan110/mil|2022-09-08 11:22:39 UTC|1662636159|memorable|2|3

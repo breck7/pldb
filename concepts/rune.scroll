@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id rune
+name Rune
+appeared 2022
+creators Google
+tags pl
+website https://github.com/google/rune
+description A Python-inspired systems programming language developed by Google to test ideas for improving security and efficiency, with memory safety and constant-time processing of secrets.
+fileExtensions rn
+isOpenSource true
+githubRepo https://github.com/google/rune
+lab Google
+
+example
+ println "Hello, World!"
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 33761193|The Rune Programming Language|https://github.com/google/rune|2022-11-27 07:36:21 UTC|1669534581|rurban|186|248

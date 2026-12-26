@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id novus
+name Novus
+appeared 2020
+creators Bastian Blokland
+tags pl
+website https://github.com/BastianBlokland/novus
+description A general purpose, statically typed, expression-based pure functional programming language that compiles to the Novus virtual machine.
+writtenIn cpp
+isOpenSource true
+githubRepo https://github.com/BastianBlokland/novus
+
+example
+ fun square(int x) x * x
+ fun cube(int x) sqr = x * x; sqr * x
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 23347989|Show HN: I wrote a toy functional programming language|https://github.com/bastianblokland/novus|2020-05-29 09:29:00 UTC|1590744540|bastianblokland|2|5

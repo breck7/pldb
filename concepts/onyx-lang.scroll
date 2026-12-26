@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id onyx-lang
+name Onyx
+appeared 2020
+creators Brendan Hansen
+tags pl
+website https://onyxlang.io/
+description An efficient, procedural, and pragmatic programming language with a custom WebAssembly code generator and toolchain.
+fileExtensions onyx
+writtenIn c
+isOpenSource true
+githubRepo https://github.com/onyx-lang/onyx
+
+example
+ use core { printf }
+ 
+ main :: () {
+     printf("Hello, World!\n");
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 38569608|The Onyx Programming Language|https://onyxlang.io/|2023-12-08 14:43:46 UTC|1702046626|PaulHoule|20|110
+ 38489340|The Onyx Programming Language|https://wasmer.io/posts/onyxlang-powered-by-wasmer|2023-12-01 17:22:01 UTC|1701451321|bkolobara|138|197

@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id kcl-config
+name KCL
+appeared 2022
+creators KCL Language Team
+tags pl
+website https://kcl-lang.io/
+description An open-source, constraint-based record and functional language for writing and validating complex configurations, especially cloud-native ones.
+fileExtensions k
+writtenIn rust
+isOpenSource true
+githubRepo https://github.com/kcl-lang/kcl
+
+example
+ import units
+ 
+ schema Person:
+     name: str
+     age: int
+ 
+ alice = Person {
+     name = "Alice"
+     age = 18
+ }
+
+hackerNewsDiscussions
+ id|title|url|time|timestamp|by|comments|score
+ 34307586|The KCL Programming Language|https://medium.com/@xpf6677/validation-in-the-kcl-programming-language-dc3b88601108|2023-01-09 06:56:11 UTC|1673247371|peefy|1|34
+ 34144566|The KCL Programming Language|https://github.com/KusionStack/KCLVM|2022-12-27 03:11:51 UTC|1672110711|peefy|25|56
+ 34134305|The KCL Programming Language|https://github.com/KusionStack/KCLVM|2022-12-26 03:37:42 UTC|1672025862|peefy|1|10
