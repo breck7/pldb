@@ -182,8 +182,8 @@ yearBarChartParser
          x1: d => d.${x} - 0.42,
          x2: d => d.${x} + 0.42,
          y: "${y}",
-         fill: d => d.${x} >= 2023 ? "#94a3b8" : d.${y} >= 80 ? "#2563eb" : "#60a5fa",
-         fillOpacity: d => d.${x} >= 2023 ? 0.48 : d.${y} >= 80 ? 0.9 : 0.72,
+         fill: d => d.${x} >= 2023 ? "#94a3b8" : "#3b82f6",
+         fillOpacity: d => d.${x} >= 2023 ? 0.48 : 0.78,
          rx: 1.5,
          title: d => d.${x} + " · " + d.${y} + " languages"
        })
