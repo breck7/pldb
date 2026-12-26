@@ -12,37 +12,37 @@ description Plumlang is a small, statically typed programming language with a pl
 lab https://github.com/plumlang
 fileExtensions plum
 writtenIn c
-docs https://plum.elixpo.com/docs/
-packageRepository https://plum.elixpo.com/packages/
-githubRepo https://github.com/plumlang/plumlang
+
 isOpenSource true
+docs https://plum.elixpo.com/docs/
 fileType text
+packageRepository https://plum.elixpo.com/packages/
 
 example
  seed math
 
- tree Point {
-     x: float
-     y: float
+githubRepo https://github.com/plumlang/plumlang
+ stars 4
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description Plumlang: a small, fast, memory-safe programming language with a plain-English syntax. Static types, OOP, tasks, networking, TLS and HTTP in one dependency-free binary. An Elixpo production.
+ issues 17
 
-     branch length() -> float {
-         return math.sqrt(self.x * self.x + self.y * self.y)
-     }
- }
-
- plant p = Point(x: 3.0, y: 4.0)
- drop("Length: {p.length()}")
+lineCommentToken #
+multiLineCommentTokens #[ ]#
+printToken drop
+booleanTokens good bad
 
 hasComments true
  # A comment runs to the end of the line.
 hasLineComments true
  # A comment runs to the end of the line.
-lineCommentToken #
 hasMultiLineComments true
  #[ A block comment
     #[ nests ]#
     and spans lines. ]#
-multiLineCommentTokens #[ ]#
 hasDocComments true
  ## Doc comments document what follows them.
  branch square(x: int) -> int {
@@ -51,7 +51,6 @@ hasDocComments true
 hasSemanticIndentation false
 hasPrintDebugging true
  drop("Hello, world!")
-printToken drop
 hasStrings true
  "Hello, world!"
 hasImports true
@@ -62,7 +61,6 @@ hasFloats true
  plant ratio = 0.75
 hasBooleans true
  plant ready = good
-booleanTokens good bad
 hasStaticTyping true
 hasTypeInference true
  plant name = "Plum"
@@ -124,3 +122,15 @@ hasInheritance true
  tree Dog : Animal {
      branch name() -> str => "dog"
  }
+
+ tree Point {
+     x: float
+     y: float
+
+     branch length() -> float {
+         return math.sqrt(self.x * self.x + self.y * self.y)
+     }
+ }
+
+ plant p = Point(x: 3.0, y: 4.0)
+ drop("Length: {p.length()}")

@@ -8,8 +8,8 @@ tags pl
 website https://tsonic.org/
 description A programming language with TypeScript syntax and an ownership system that compiles programs and libraries to JavaScript for Node.
 writtenIn typescript
+
 isOpenSource true
-githubRepo https://github.com/tsoniclang/tsonic
 
 example
  class Pixel {
@@ -26,6 +26,15 @@ example
      brighten(pixel.red, 1);
      return pixel.red;
  }
+
+githubRepo https://github.com/tsoniclang/tsonic
+ stars 186
+ forks 0
+ subscribers 1
+ created 2025
+ updated 2026
+ description Compile TS to native code via NativeAOT
+ issues 2
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

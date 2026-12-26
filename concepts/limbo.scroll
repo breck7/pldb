@@ -12,9 +12,6 @@ isOpenSource true
 fileType text
 docs http://resibots.eu/limbo/
 rosettaCode http://www.rosettacode.org/wiki/Category:Limbo
-country United States
-
-helloWorldCollection Limbo
 antlr https://github.com/antlr/grammars-v4/tree/master/limbo
  Hello World in Limbo.
  Limbo is the programming language of the Inferno OS
@@ -35,6 +32,9 @@ antlr https://github.com/antlr/grammars-v4/tree/master/limbo
      sys := load Sys Sys->PATH;
      sys->print("Hello World\n");
  }
+country United States
+
+helloWorldCollection Limbo
 pygmentsHighlighter Limbo
  filename inferno.py
  fileExtensions b

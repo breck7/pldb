@@ -11,6 +11,7 @@ lab GitHub
 fileExtensions ql
 writtenIn java yaml javascript python markdown csharp cpp go starlark c typescript ruby kotlin restructuredtext swift rust json xml html bourne-shell gradle toml mustache jsx erb asp.net csv razor ejs css svg ini scss diff make bash java-server-pages protobuf lua thrift powershell scheme perl raml cmake lisp vim-script xhtml handlebars graphql sql objective-c
 
+antlr https://github.com/antlr/grammars-v4/tree/master/codeql
 repoStats
  firstCommit 2018
  commits 81423
@@ -20,7 +21,6 @@ repoStats
  mb 429
  linesOfCode 798031
 reference https://www.cyberark.com/resources/threat-research-blog/make-memcpy-safe-again-codeql
-antlr https://github.com/antlr/grammars-v4/tree/master/codeql
 
 example
  from DataFlow::PathNode source, DataFlow::PathNode sink, UnsafeDeserializationConfig conf
@@ -32,13 +32,13 @@ example
 
 githubRepo https://github.com/github/codeql
  firstCommit 2018
- stars 7389
- forks 1474
- subscribers 234
+ stars 10555
+ forks 2183
+ subscribers 306
  created 2018
- updated 2024
+ updated 2026
  description CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security
- issues 1129
+ issues 1582
 
 githubBigQuery CodeQL
  repos 25

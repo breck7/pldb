@@ -8,8 +8,9 @@ tags pl
 website https://osimmoapies.github.io/sipar/
 latestVersion 0.1.0
 description Sipar is a small programming language for AI agents with prompt-injection defence built into the runtime. Every value that came from a model, a web page, a file or a shell command carries a label, and the runtime does not let labelled data reach a shell command, a file write or a URL until the program has checked it.
-writtenIn python
 fileExtensions sipar
+writtenIn python
+
 isOpenSource true
 docs https://github.com/osimmoapies/sipar/blob/main/SPEC.md
 
@@ -29,3 +30,10 @@ example
  }
 
 githubRepo https://github.com/osimmoapies/sipar
+ stars 2
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description A small programming language for AI agents, with prompt-injection defence built into the runtime
+ issues 0

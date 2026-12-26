@@ -8,8 +8,8 @@ tags pl
 website https://www.qdbplang.org/
 description A minimal programming language with one keyword and a small set of core constructs, full type inference, objects, and pattern matching.
 writtenIn ocaml
+
 isOpenSource true
-githubRepo https://github.com/dghosef/qdbp
 
 example
  int_var: 0
@@ -28,6 +28,14 @@ example
  tagged_object
    Ok? [s| s Print.]
    Error? [ {} ].
+
+githubRepo https://github.com/dghosef/qdbp
+ stars 59
+ forks 2
+ subscribers 1
+ created 2022
+ updated 2025
+ issues 39
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

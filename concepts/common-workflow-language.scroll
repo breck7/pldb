@@ -2,15 +2,15 @@
 
 id common-workflow-language
 name CWL
-standsFor Common Workflow Language
-fileExtensions cwl
 appeared 2014
 creators Peter Amstutz John Chilton Michael R. Crusoe Nebojša Tijanić
 tags pl
 website https://www.commonwl.org/
 latestVersion 1.2
+standsFor Common Workflow Language
 maintainerOrganization Software Freedom Conservancy
 description The Common Workflow Language (CWL) is a standard for describing analysis workflows and tools in a way that makes them portable and scalable across a variety of software and hardware environments, from workstations to cluster, cloud, and high performance computing (HPC) environments. CWL is designed to meet the needs of data-intensive science, such as Bioinformatics, Medical Imaging, Astronomy, Physics, and Chemistry.
+fileExtensions cwl
 writtenIn python yaml markdown json restructuredtext bourne-shell javascript make ini dockerfile toml
 
 isOpenSource true
@@ -30,13 +30,13 @@ twitter https://twitter.com/commonwl
 
 githubRepo https://github.com/common-workflow-language/cwltool
  firstCommit 2014
- stars 326
- forks 227
- subscribers 44
+ stars 377
+ forks 259
+ subscribers 38
  created 2015
- updated 2024
+ updated 2026
  description Common Workflow Language reference implementation
- issues 470
+ issues 499
 
 lineCommentToken #
 

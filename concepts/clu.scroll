@@ -9,6 +9,7 @@ website http://www.pmg.lcs.mit.edu/CLU.html
 lab MIT
 
 fileType text
+antlr https://github.com/antlr/grammars-v4/tree/master/clu
 country United States
 
 leachim6 CLU
@@ -23,7 +24,6 @@ leachim6 CLU
 
 printToken stream$putl
 stringToken "
-antlr https://github.com/antlr/grammars-v4/tree/master/clu
 
 hasPrintDebugging true
 hasStrings true

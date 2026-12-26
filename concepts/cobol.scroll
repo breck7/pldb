@@ -19,14 +19,6 @@ emailList https://lists.openmainframeproject.org/g/wg-cobol/subgroups
 codeMirror cobol
 rosettaCode http://www.rosettacode.org/wiki/Category:COBOL
 quineRelay Cobol
-ubuntuPackage open-cobol
-country United States
-projectEuler COBOL
- memberCount
-  2019 34
-  2022 39
-
-helloWorldCollection COBOL
 antlr https://github.com/antlr/grammars-v4/tree/master/cobol85
         * Hello World in COBOL
  
@@ -40,6 +32,14 @@ antlr https://github.com/antlr/grammars-v4/tree/master/cobol85
  DISPLAY "Hello World!"
  STOP RUN.
  ****************************
+ubuntuPackage open-cobol
+country United States
+projectEuler COBOL
+ memberCount
+  2019 34
+  2022 39
+
+helloWorldCollection COBOL
 pygmentsHighlighter COBOL
  filename business.py
  fileExtensions cob COB cpy CPY

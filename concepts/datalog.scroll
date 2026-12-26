@@ -9,12 +9,12 @@ lab University of Maryland
 related datomic
 fileType text
 rosettaCode http://www.rosettacode.org/wiki/Category:Datalog
+antlr https://github.com/antlr/grammars-v4/tree/master/datalog
 country United States
 country Italy
 reference http://www.learndatalogtoday.org/
 reference http://datalog.sourceforge.net/datalog.html
 reference https://percival.jake.tl/
-antlr https://github.com/antlr/grammars-v4/tree/master/datalog
 
 example
  parent(john, douglas). % store some data

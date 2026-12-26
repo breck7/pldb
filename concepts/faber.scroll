@@ -8,19 +8,18 @@ tags pl
 website https://faberlang.org
 latestVersion v1.41.0
 lab https://github.com/faberlang
-fileExtensions fab
 description Faber is an open-core, statically typed language designed to be written by language models and read by people. Every operator is a single glyph with one meaning, types come before names, and failure is a typed second channel. The same analysed program can be rendered in several reader languages (fourteen reader locales, English by default). Programs compile to native code through Cranelift by default, code generators also emit Rust, Go, TypeScript, Swift, Python, C and LLVM IR, and kernels run on CPU threads and on Metal, CUDA and AMD GPUs. The compiler core is published under MIT OR Apache-2.0, and some code generators ship only in the official release binary. Experimental through version 1.x.
+fileExtensions fab
 writtenIn rust
 compilesTo rust go typescript swift python c llvmir wgsl racket
 
-docs https://faberlang.org/reference/current/
 isOpenSource false
+docs https://faberlang.org/reference/current/
 fileType text
 country United States
-twitter https://twitter.com/faberlang
-domainName faberlang.org
 reference https://agentlanguages.dev/languages/faber/
 
+twitter https://twitter.com/faberlang
 example
  fn greet(string name) → string {
      return "Salve, §!"(name)
@@ -40,6 +39,13 @@ example
  }
 
 githubRepo https://github.com/faberlang/faber
+ stars 2
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description The Faber programming language: compiler front end, runner, standard library and grammar. Experimental through version 1.
+ issues 872
 
 lineCommentToken #
 printToken print
@@ -95,3 +101,4 @@ hasImports true
 hasZeroBasedNumbering true
  print xs[0]
 
+domainName faberlang.org

@@ -12,6 +12,9 @@ writtenIn coq markdown c html yaml xml glsl json toml svg bourne-shell css docke
 
 exercism https://exercism.org/tracks/v
 docs https://github.com/vlang/v/blob/master/doc/docs.md
+antlr https://github.com/antlr/grammars-v4/tree/master/v
+ memberCount
+  2022 1547
 repoStats
  firstCommit 2019
  commits 19459
@@ -32,9 +35,6 @@ rijuRepl https://riju.codes/v
  website https://vlang.io/
  gitRepo https://github.com/vlang/v
 subreddit https://reddit.com/r/vlang
-antlr https://github.com/antlr/grammars-v4/tree/master/v
- memberCount
-  2022 1547
 example
  import json
  
@@ -88,13 +88,13 @@ gource https://www.youtube.com/watch?v=zqUE-57Bb1M
 
 githubRepo https://github.com/vlang/v
  firstCommit 2019
- stars 35595
- forks 2148
- subscribers 488
+ stars 38314
+ forks 2334
+ subscribers 448
  created 2019
- updated 2024
+ updated 2026
  description Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io
- issues 909
+ issues 623
 
 lineCommentToken //
 printToken println

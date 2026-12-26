@@ -8,8 +8,8 @@ tags pl
 website https://github.com/Panzerschrek/U-00DC-Sprache
 description A statically typed, compiled systems programming language inspired by C++ and Rust, with RAII, templates, coroutines, and LLVM-based compilers.
 writtenIn cpp
+
 isOpenSource true
-githubRepo https://github.com/Panzerschrek/U-00DC-Sprache
 
 example
  import "/main_wrapper.iu"
@@ -20,6 +20,15 @@ example
      ust::stdout_print( "Hello, world!\n" );
      return 0;
  }
+
+githubRepo https://github.com/Panzerschrek/U-00DC-Sprache
+ stars 121
+ forks 4
+ subscribers 5
+ created 2016
+ updated 2026
+ description "Ü" programming language
+ issues 4
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

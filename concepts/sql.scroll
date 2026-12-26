@@ -19,6 +19,11 @@ docs https://docs.data.world/documentation/sql/concepts/basic/intro.html
 monaco sql
 codeMirror sql
 rosettaCode http://www.rosettacode.org/wiki/Category:SQL
+antlr https://github.com/antlr/grammars-v4/tree/master/sql/drill
+ # Hello World in SQL
+ 
+ SELECT 'Hello World';
+ 
 country United States
 projectEuler SQL
  memberCount
@@ -26,11 +31,6 @@ projectEuler SQL
   2022 124
 
 helloWorldCollection Structured Query Language
-antlr https://github.com/antlr/grammars-v4/tree/master/sql/drill
- # Hello World in SQL
- 
- SELECT 'Hello World';
- 
 pygmentsHighlighter SQL
  filename sql.py
  fileExtensions sql

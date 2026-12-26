@@ -14,6 +14,19 @@ influencedBy algol-60
 fileType text
 docs https://people.inf.ethz.ch/wirth/Oberon/Oberon07.Report.pdf
 faq http://www.projectoberon.net/txt/FAQ.txt
+antlr https://github.com/antlr/grammars-v4/tree/master/oberon
+ filepath o/Oberon.o
+ fileExtensions o
+ example
+  MODULE HelloWorld;
+  
+  IMPORT Out;
+  
+  BEGIN
+     Out.Open;
+     Out.String('Hello World');
+  END HelloWorld.
+  
 country Switzerland
 projectEuler Oberon
  memberCount
@@ -35,19 +48,6 @@ subreddit https://www.reddit.com/r/Oberon
  memberCount
   2022 289
 leachim6 Oberon
-antlr https://github.com/antlr/grammars-v4/tree/master/oberon
- filepath o/Oberon.o
- fileExtensions o
- example
-  MODULE HelloWorld;
-  
-  IMPORT Out;
-  
-  BEGIN
-     Out.Open;
-     Out.String('Hello World');
-  END HelloWorld.
-  
 
 multiLineCommentTokens (* *)
 printToken Out.String

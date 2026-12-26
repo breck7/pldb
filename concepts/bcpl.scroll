@@ -11,9 +11,6 @@ lab University of Cambridge
 fileType text
 docs http://www.math.bas.bg/bantchev/place/bcpl.html
 rosettaCode http://www.rosettacode.org/wiki/Category:BCPL
-country United Kingdom
-
-helloWorldCollection Basic Combined Programming Language
 antlr https://github.com/antlr/grammars-v4/tree/master/bcpl
  // Hello world in BCLP
  GET "libhdr"
@@ -23,6 +20,9 @@ antlr https://github.com/antlr/grammars-v4/tree/master/bcpl
     RESULTIS 0
  $)
  
+country United Kingdom
+
+helloWorldCollection Basic Combined Programming Language
 example
  GET "LIBHDR"
  

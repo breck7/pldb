@@ -15,6 +15,10 @@ clocExtensions hcl nomad tf tfvars
 fileType text
 docs https://developer.hashicorp.com/terraform/language/syntax/configuration
 monaco hcl
+antlr https://github.com/antlr/grammars-v4/tree/master/terraform
+ example
+  output = "Hello, world!"
+  
 repoStats
  firstCommit 2014
  commits 1635
@@ -25,10 +29,6 @@ repoStats
  linesOfCode 10611
 
 rijuRepl https://riju.codes/hcl
-antlr https://github.com/antlr/grammars-v4/tree/master/terraform
- example
-  output = "Hello, world!"
-  
 example
  variable "ami" {
     description = "the AMI to use"
@@ -40,14 +40,14 @@ example
 
 keywords var local path for_each any string number bool true false null if  else  endif  for  in endfor
 githubRepo https://github.com/hashicorp/hcl
- stars 5192
- forks 585
- subscribers 367
+ stars 5855
+ forks 690
+ subscribers 322
  created 2014
- updated 2024
+ updated 2026
  firstCommit 2014
  description HCL is the HashiCorp configuration language.
- issues 208
+ issues 229
 
 lineCommentToken //
 multiLineCommentTokens /* */

@@ -12,6 +12,7 @@ description RON is a simple readable data serialization format that looks simila
 lab https://github.com/ron-rs
 writtenIn rust markdown yaml toml
 
+antlr https://github.com/antlr/grammars-v4/tree/master/ron
 repoStats
  firstCommit 2015
  commits 711
@@ -21,7 +22,6 @@ repoStats
  mb 6
  linesOfCode 27835
 country Finland
-antlr https://github.com/antlr/grammars-v4/tree/master/ron
 
 example
  GameConfig( // optional struct name
@@ -53,13 +53,13 @@ example
 
 githubRepo https://github.com/ron-rs/ron
  firstCommit 2015
- stars 3238
- forks 118
- subscribers 26
+ stars 4090
+ forks 179
+ subscribers 24
  created 2015
- updated 2024
+ updated 2026
  description Rusty Object Notation
- issues 31
+ issues 39
 
 lineCommentToken //
 multiLineCommentTokens /* */

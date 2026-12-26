@@ -15,6 +15,13 @@ wordRank 9961
 docs https://pike.lysator.liu.se/docs/man/
 rosettaCode http://www.rosettacode.org/wiki/Category:Pike
 quineRelay Pike
+antlr https://github.com/antlr/grammars-v4/tree/master/pike
+ // Hello world in Pike (pike.roxen.com)
+ 
+ int main(){
+         write("Hello World!\n");
+ }
+ 
 ubuntuPackage pike8.0
 country Sweden
 projectEuler Pike
@@ -23,13 +30,6 @@ projectEuler Pike
   2022 6
 
 helloWorldCollection Pike
-antlr https://github.com/antlr/grammars-v4/tree/master/pike
- // Hello world in Pike (pike.roxen.com)
- 
- int main(){
-         write("Hello World!\n");
- }
- 
 pygmentsHighlighter Pike
  filename c_like.py
  fileExtensions pike pmod

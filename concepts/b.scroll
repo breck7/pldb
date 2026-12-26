@@ -10,9 +10,6 @@ lab Bell Labs
 fileType text
 wordRank 124
 rosettaCode http://www.rosettacode.org/wiki/Category:B
-country United States
-
-leachim6 B
 antlr https://github.com/antlr/grammars-v4/tree/master/b
  filepath b/B.b
  fileExtensions b
@@ -21,6 +18,9 @@ antlr https://github.com/antlr/grammars-v4/tree/master/b
       putchar ('Hell'); putchar ('o Wo'); putchar ('rld'); putchar ('*n');
   }
   
+country United States
+
+leachim6 B
 
 multiLineCommentTokens /* */
 printToken putchar

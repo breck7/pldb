@@ -10,6 +10,14 @@ lab http://pespmc1.vub.ac.be/TURCHIN.html
 
 fileType text
 rosettaCode http://www.rosettacode.org/wiki/Category:Refal
+antlr https://github.com/antlr/grammars-v4/tree/master/refal
+ filepath r/Refal.ref
+ fileExtensions ref
+ example
+  $ENTRY Go { = <Hello>;}
+  Hello {
+     = <Prout 'Hello World'>;
+  }
 country United States
 
 helloWorldCollection Refal
@@ -20,14 +28,6 @@ helloWorldCollection Refal
     = <Prout 'Hello world'>;
  }
 leachim6 Refal
-antlr https://github.com/antlr/grammars-v4/tree/master/refal
- filepath r/Refal.ref
- fileExtensions ref
- example
-  $ENTRY Go { = <Hello>;}
-  Hello {
-     = <Prout 'Hello World'>;
-  }
 
 lineCommentToken *
 printToken <Prout

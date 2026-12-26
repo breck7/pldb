@@ -9,8 +9,8 @@ website https://github.com/alantech/marsha
 description An LLM-based programming language whose Markdown-like syntax describes functions, data types, and examples that its compiler turns into tested Python software.
 fileExtensions mrsh
 writtenIn python
+
 isOpenSource true
-githubRepo https://github.com/alantech/marsha
 
 example
  # type EmployeeSkills
@@ -19,6 +19,15 @@ example
  Jake, spreadsheets
  Lisa, coding
  Sue, spreadsheets
+
+githubRepo https://github.com/alantech/marsha
+ stars 467
+ forks 16
+ subscribers 9
+ created 2023
+ updated 2026
+ description Marsha is a functional, higher-level, English-based programming language that gets compiled into tested Python software by an LLM
+ issues 26
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

@@ -4,28 +4,20 @@ id blood
 name Blood
 appeared 2026
 creators Kit Langton
-maintainerOrganization Anomaly
 tags pl
 website https://blood-lang.org
-githubRepo https://github.com/anomalyco/blood
- stars 11749
- forks 428
- subscribers 83
- created 2026
- updated 2026
- description A stupidly fast language for building anything.
- issues 2296
-docs https://github.com/anomalyco/blood/tree/dev/docs/guide
-discord https://discord.gg/blood-lang
-domainName blood-lang.org
 latestVersion v0.0.23
-isOpenSource true
+maintainerOrganization Anomaly
+description Blood is a self-hosted systems programming language from Anomaly that compiles to native code and WebAssembly. It combines compile-time ownership checking without lifetime annotations, typed effects, refinement types, structured concurrency, incremental compilation and compile-time code generation, with bundled libraries for native UI, SQL and HTTP. It is in early pre-alpha.
+fileExtensions blood
 writtenIn blood c
 compilesTo wasm x86-64-isa arm
-description Blood is a self-hosted systems programming language from Anomaly that compiles to native code and WebAssembly. It combines compile-time ownership checking without lifetime annotations, typed effects, refinement types, structured concurrency, incremental compilation and compile-time code generation, with bundled libraries for native UI, SQL and HTTP. It is in early pre-alpha.
-fileType text
-fileExtensions blood
 
+isOpenSource true
+docs https://github.com/anomalyco/blood/tree/dev/docs/guide
+fileType text
+
+discord https://discord.gg/blood-lang
 example
  namespace hello
  
@@ -41,7 +33,18 @@ example
      assert greet("blood") == "hello, blood"
  }
 
+githubRepo https://github.com/anomalyco/blood
+ stars 11756
+ forks 428
+ subscribers 83
+ created 2026
+ updated 2026
+ description A stupidly fast language for building anything.
+ issues 2297
+
 lineCommentToken //
+booleanTokens true false
+
 hasComments true
  // A comment
 hasLineComments true
@@ -63,7 +66,6 @@ hasFloats true
  3.14
 hasBooleans true
  true
-booleanTokens true false
 hasStaticTyping true
 hasTypeAnnotations true
  let n: u64 = 1
@@ -158,3 +160,5 @@ canReadCommandLineArgs true
  std.os.args()
 canWriteToDisk true
  std.sys.Fs.write(path, bytes)
+
+domainName blood-lang.org

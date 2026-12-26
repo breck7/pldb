@@ -8,13 +8,22 @@ tags pl
 website https://scarlang.pages.dev/
 description A compiled, statically typed general-purpose systems programming language with Ruby-like syntax, generics, interfaces, and explicit memory management.
 writtenIn rust
+
 isOpenSource true
-githubRepo https://github.com/scar-lang/scar
 
 example
  def add[T: i32|i64|f32|f64](a T, b T) T
      return a + b
  end
+
+githubRepo https://github.com/scar-lang/scar
+ stars 30
+ forks 2
+ subscribers 1
+ created 2025
+ updated 2026
+ description Scar programming language
+ issues 0
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

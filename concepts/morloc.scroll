@@ -7,7 +7,7 @@ creators Zebulun Arendsee
 tags pl
 website https://morloc.io
 releaseNotes https://github.com/morloc-project/morloc/blob/master/ChangeLog.md
-description Compose functions across languages under a common type system and transform modules into CLIs, APIs, MCPs etc. 
+description Compose functions across languages under a common type system and transform modules into CLIs, APIs, MCPs etc.
 paper https://peerj.com/articles/cs-3435/
 fileExtensions loc
 writtenIn haskell rust
@@ -39,6 +39,12 @@ example
 githubRepo https://github.com/morloc-project/morloc
  created 2016
  firstCommit 2016
+ stars 220
+ forks 6
+ subscribers 6
+ updated 2026
+ description A strongly-typed, polyglot compiler
+ issues 69
 
 hasComments true
 hasLineComments true

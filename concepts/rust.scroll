@@ -29,6 +29,7 @@ codeMirror rust
 rosettaCode http://www.rosettacode.org/wiki/Category:Rust
 quineRelay Rust
 replit https://repl.it/languages/rust
+antlr https://github.com/antlr/grammars-v4/tree/master/rust
 packageRepository https://crates.io/
 ubuntuPackage rustc
 repoStats
@@ -53,7 +54,6 @@ helloWorldCollection Rust
      println!("Hello World!");
  }
 discord https://discord.gg/rust-lang
-antlr https://github.com/antlr/grammars-v4/tree/master/rust
 pygmentsHighlighter Rust
  filename rust.py
  fileExtensions rs rs.in
@@ -95,13 +95,13 @@ meetup https://www.meetup.com/topics/rust
  groupCount 122
 keywords abstract alignof as become box break const continue crate do else enum extern false final fn for if impl in let loop macro match mod move mut offsetof override priv proc pub pure ref return Self self sizeof static struct super trait true type typeof unsafe unsized use virtual where while yield
 githubRepo https://github.com/rust-lang/rust
- stars 95455
- forks 12294
- subscribers 1483
+ stars 122108
+ forks 16229
+ subscribers 1611
  created 2010
- updated 2024
+ updated 2026
  description Empowering everyone to build reliable and efficient software.
- issues 10063
+ issues 6595
 
 lineCommentToken //
 multiLineCommentTokens /* */

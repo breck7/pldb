@@ -8,7 +8,6 @@ tags pl
 website https://cassette-lang.com/
 description A small functional programming language for personal programming with immutable values, garbage collection, tail-call recursion, and modules.
 fileExtensions ct
-githubRepo https://github.com/protestContest/Cassette
 
 example
  import IO, Net, String;
@@ -27,6 +26,15 @@ example
  let req = String.join(["GET / HTTP/1.0", "Host: cassette-lang.com", "", ""], "\r\n");
  IO.write(conn, req);
  IO.print(read_resp(conn));
+
+githubRepo https://github.com/protestContest/Cassette
+ stars 8
+ forks 0
+ subscribers 1
+ created 2024
+ updated 2025
+ description A personal programming language
+ issues 0
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

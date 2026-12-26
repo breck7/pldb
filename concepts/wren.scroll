@@ -15,6 +15,7 @@ exercism https://exercism.org/tracks/wren
 tryItOnline https://tio.run/#wren
 fileType text
 rosettaCode http://www.rosettacode.org/wiki/Category:Wren
+antlr https://github.com/antlr/grammars-v4/tree/master/wren
 repoStats
  firstCommit 2013
  commits 1975
@@ -25,7 +26,6 @@ repoStats
  linesOfCode 320128
 country United States
 reference https://news.ycombinator.com/item?id=23660464
-antlr https://github.com/antlr/grammars-v4/tree/master/wren
 
 example
  System.print("Hello, world!")
@@ -49,14 +49,14 @@ leachim6 Wren
   
 
 githubRepo https://github.com/munificent/wren
- stars 6832
- forks 545
- subscribers 157
+ stars 8207
+ forks 647
+ subscribers 155
  created 2013
- updated 2024
+ updated 2025
  firstCommit 2013
  description The Wren Programming Language. Wren is a small, fast, class-based concurrent scripting language.
- issues 240
+ issues 281
 
 lineCommentToken //
 printToken IO.print

@@ -3,13 +3,40 @@
 id lsharp
 name L#
 appeared 2025
-tags pl
 creators Moude AI LLC
+tags pl
 website https://github.com/Arthurc1Moude/lsharp-language
-country United States
-originCommunity Moude AI LLC
-
 description L# (L-Sharp) is a native UI programming language with zero web dependencies. Like Flutter, but for native desktop development with React-like syntax.
+fileExtensions ls lsharp
+writtenIn c
+compilesTo c
+
+isOpenSource false
+country United States
+
+example
+ component HelloWorld {
+   render {
+     <Container>
+       <Text>Hello, L#!</Text>
+     </Container>
+   }
+ }
+
+keywords import export deport report component render useState useEffect
+githubRepo https://github.com/Arthurc1Moude/lsharp-language
+ stars 0
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description L# (L-Sharp) - Native UI Programming Language with Zero Web Dependencies. Like Flutter, but for native desktop development.
+ issues 0
+
+lineCommentToken //
+multiLineCommentTokens /* */
+stringToken "
+originCommunity Moude AI LLC
 
 features
  hasLineComments true
@@ -21,27 +48,4 @@ features
  hasWhileLoops true
  hasComponents true
 
-lineCommentToken //
-multiLineCommentTokens /* */
-stringToken "
-
-keywords import export deport report component render useState useEffect
-
-fileExtensions ls lsharp
-
-githubRepo https://github.com/Arthurc1Moude/lsharp-language
-
-example
- component HelloWorld {
-   render {
-     <Container>
-       <Text>Hello, L#!</Text>
-     </Container>
-   }
- }
-
-compilesTo c
-writtenIn c
-
-isOpenSource false
 license Proprietary

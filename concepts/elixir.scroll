@@ -23,6 +23,12 @@ docs https://elixir-lang.org/docs.html https://devdocs.io/elixir~1.5/
 monaco elixir
 rosettaCode http://www.rosettacode.org/wiki/Category:Elixir
 quineRelay Elixir
+antlr https://github.com/antlr/grammars-v4/tree/master/elixir
+ # Hello world in Elixir
+ 
+ defmodule HelloWorld do
+   IO.puts "Hello, World!"
+ end
 packageRepository https://hex.pm/
 ubuntuPackage elixir
 repoStats
@@ -40,12 +46,6 @@ projectEuler Elixir
   2022 173
 
 helloWorldCollection Elixir
-antlr https://github.com/antlr/grammars-v4/tree/master/elixir
- # Hello world in Elixir
- 
- defmodule HelloWorld do
-   IO.puts "Hello, World!"
- end
 pygmentsHighlighter Elixir
  filename erlang.py
  fileExtensions ex eex exs
@@ -73,14 +73,14 @@ meetup https://www.meetup.com/topics/elixir
  groupCount 211
 keywords after and catch do else end false fn in nil not or rescue true when
 githubRepo https://github.com/elixir-lang/elixir
- stars 24093
- forks 3329
- subscribers 673
+ stars 26834
+ forks 3570
+ subscribers 691
  created 2011
- updated 2024
+ updated 2026
  firstCommit 2011
- description Elixir is a dynamic, functional language for building scalable and maintainable applications
- issues 23
+ description Simple from zero to scale
+ issues 26
 
 lineCommentToken #
 printToken IO.puts

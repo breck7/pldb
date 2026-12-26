@@ -11,6 +11,7 @@ writtenIn c java m4 perl make lisp bourne-shell html tex yacc logos xml markdown
 
 isOpenSource true
 fileType text
+antlr https://github.com/antlr/grammars-v4/tree/master/tinyos_nesc
 repoStats
  firstCommit 2002
  commits 828
@@ -20,7 +21,6 @@ repoStats
  mb 28
  linesOfCode 163974
 country United States
-antlr https://github.com/antlr/grammars-v4/tree/master/tinyos_nesc
 
 pygmentsHighlighter nesC
  filename c_like.py
@@ -28,13 +28,13 @@ pygmentsHighlighter nesC
 
 githubRepo https://github.com/tinyos/nesc
  firstCommit 2002
- stars 100
- forks 53
- subscribers 30
+ stars 108
+ forks 52
+ subscribers 26
  created 2012
- updated 2024
+ updated 2018
  description Master nesc repository
- issues 13
+ issues 12
 
 wikipedia https://en.wikipedia.org/wiki/NesC
  related c

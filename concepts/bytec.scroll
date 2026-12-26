@@ -1,4 +1,3 @@
-
 ../code/conceptPage.scroll
 
 id bytec
@@ -6,10 +5,16 @@ name ByteC
 appeared 2026
 tags pl
 website https://github.com/ByteCompilier/ByteC
-githubRepo https://github.com/ByteCompilier/ByteC
-
-fileType text
+description A lightweight low-level programming language written in pure C11, built around a 64-bit virtual machine.
 fileExtensions bytec
 
-description A lightweight low-level programming language written in pure C11, built around a 64-bit virtual machine.
+fileType text
 
+githubRepo https://github.com/ByteCompilier/ByteC
+ stars 3
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description Lightweight low-level programming language emulating a 64-bit virtual processor, written in pure C11 with its own package manager (bpm).
+ issues 1

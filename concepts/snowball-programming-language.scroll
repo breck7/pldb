@@ -10,6 +10,7 @@ latestVersion v2.2.0
 lab https://lists.tartarus.org/pipermail/snowball-discuss
 writtenIn c python rust go ada csharp java perl pascal javascript restructuredtext markdown make yaml diff xml toml
 
+antlr https://github.com/antlr/grammars-v4/tree/master/esolang/snowball
 repoStats
  firstCommit 2003
  commits 1152
@@ -20,20 +21,19 @@ repoStats
  linesOfCode 37007
 country United Kingdom
 reference http://snowball.tartarus.org
-antlr https://github.com/antlr/grammars-v4/tree/master/esolang/snowball
 
 pygmentsHighlighter Snowball
  filename dsls.py
  fileExtensions sbl
 
 githubRepo https://github.com/snowballstem/snowball
- stars 736
- forks 174
- subscribers 35
+ stars 903
+ forks 226
+ subscribers 32
  created 2013
- updated 2024
+ updated 2026
  description Snowball compiler and stemming algorithms
- issues 27
+ issues 44
 
 wikipedia https://en.wikipedia.org/wiki/Snowball_%28programming_language%29
  related snobol java ascii c

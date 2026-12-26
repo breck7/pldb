@@ -8,8 +8,8 @@ tags pl
 website https://hytags.org/
 description A declarative programming language embedded directly in HTML for building interactive user interfaces in backend-driven web applications and static websites.
 writtenIn typescript
+
 isOpenSource true
-githubRepo https://github.com/lassejansen/hytags
 
 example
  <button>Say something</button>
@@ -18,6 +18,15 @@ example
      <div>Hello, World</div>
    </selection-insert-after>
  </on>
+
+githubRepo https://github.com/lassejansen/hytags
+ stars 20
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description hyTags – Declarative Programming in HTML
+ issues 1
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

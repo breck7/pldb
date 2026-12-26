@@ -8,6 +8,7 @@ website https://wang.neko233.com/
 description Wang is a programming language for game clients and backend services. Its Rust toolchain supports interpretation, ahead-of-time compilation and hot replacement of modules.
 fileExtensions wang
 writtenIn rust
+
 docs https://wang.neko233.com/docs/
 reference https://github.com/neko233-com/wang/blob/main/docs/language-reference.md
 reference https://github.com/neko233-com/wang/releases/tag/v0.1.0
@@ -18,6 +19,13 @@ example
  }
 
 githubRepo https://github.com/neko233-com/wang
+ stars 0
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description Wang is a programming language for game clients and backend services, with a Rust interpreter, ahead-of-time compilation and hot-reloadable modules.
+ issues 0
 
 lineCommentToken //
 printToken Io.Println

@@ -8,12 +8,21 @@ tags pl
 website https://github.com/sixfootbeard/pile
 description A compiled Lisp-1 implementation for the JVM inspired by Clojure, with persistent collections, macros, multimethods, and Java interop.
 writtenIn java
+
 isOpenSource true
-githubRepo https://github.com/sixfootbeard/pile
 
 example
  (defn fib [a b] (cons a (lazy-seq (fib b (+ a b)))))
  (take 20 (fib 0 1))
+
+githubRepo https://github.com/sixfootbeard/pile
+ stars 8
+ forks 0
+ subscribers 1
+ created 2023
+ updated 2026
+ description The Pile Programming Language
+ issues 0
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

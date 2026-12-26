@@ -8,11 +8,20 @@ tags pl
 website https://xoscript.com/
 description A simple, auditable server-side scripting language with a small grammar, dynamic typing, localization to 112 human languages, and a focus on security and backward compatibility.
 fileExtensions xo
+
 isOpenSource true
-githubRepo https://github.com/gabordemooij/xoscript
 
 example
  Out write: ['Hello World!'], stop.
+
+githubRepo https://github.com/gabordemooij/xoscript
+ stars 12
+ forks 4
+ subscribers 1
+ created 2025
+ updated 2026
+ description scripting language
+ issues 30
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

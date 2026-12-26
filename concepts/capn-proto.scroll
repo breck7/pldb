@@ -13,6 +13,7 @@ writtenIn cpp markdown bourne-shell cmake html starlark yaml m4 json protobuf cs
 isOpenSource true
 related protobuf
 fileType text
+antlr https://github.com/antlr/grammars-v4/tree/master/capnproto
 repoStats
  firstCommit 2013
  commits 5699
@@ -22,7 +23,6 @@ repoStats
  mb 25
  linesOfCode 234755
 country United States and Portugal
-antlr https://github.com/antlr/grammars-v4/tree/master/capnproto
 
 pygmentsHighlighter Cap'n Proto
  filename capnproto.py
@@ -31,13 +31,13 @@ twitter https://twitter.com/capnproto
 
 githubRepo https://github.com/capnproto/capnproto
  firstCommit 2013
- stars 11435
- forks 909
- subscribers 315
+ stars 13284
+ forks 1096
+ subscribers 311
  created 2013
- updated 2024
+ updated 2026
  description Cap'n Proto serialization/RPC system - core tools and C++ library
- issues 240
+ issues 384
 
 hasLineComments true
 hasComments true

@@ -6,13 +6,26 @@ appeared 2025
 creators Hosein Jalili
 tags pl
 website https://github.com/jhosein58/abyss
-githubRepo https://github.com/jhosein58/abyss
+description A minimalist, self-hosted systems programming language featuring compile-time reflection, arena allocation, and compile-time code splicing, compiling to both C99 and bytecode for a custom VM.
 fileExtensions a
 writtenIn abyss
-isOpenSource true
-description A minimalist, self-hosted systems programming language featuring compile-time reflection, arena allocation, and compile-time code splicing, compiling to both C99 and bytecode for a custom VM.
-
 compilesTo c
+
+isOpenSource true
+
+example
+ import print from "std/io"
+
+githubRepo https://github.com/jhosein58/abyss
+ stars 6
+ forks 0
+ subscribers 0
+ created 2025
+ updated 2026
+ description A programming language.
+ issues 0
+
+lineCommentToken --
 
 hasTypeInference true
 hasStaticTyping true
@@ -22,10 +35,6 @@ hasPointers true
 hasEnums true
 hasStructs true
 hasLineComments true
-lineCommentToken --
-
-example
- import print from "std/io"
 
  main :: fn() {
      print("Hello, World!")

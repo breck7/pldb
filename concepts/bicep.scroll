@@ -12,6 +12,7 @@ writtenIn csharp json typescript svg xml html markdown yaml javascript powershel
 compilesTo arm-templates
 
 monaco bicep
+antlr https://github.com/antlr/grammars-v4/tree/master/bicep
 repoStats
  firstCommit 2020
  commits 10260
@@ -22,7 +23,6 @@ repoStats
  linesOfCode 1639892
 country United States
 reference https://docs.microsoft.com/en-us/azure/azure-resource-manager/bicep/
-antlr https://github.com/antlr/grammars-v4/tree/master/bicep
 
 example
  @minLength(3)
@@ -59,13 +59,13 @@ example
 keywords targetScope resource module param var output for in if existing
 githubRepo https://github.com/Azure/bicep
  firstCommit 2020
- stars 3181
- forks 731
- subscribers 115
+ stars 3670
+ forks 840
+ subscribers 107
  created 2020
- updated 2024
+ updated 2026
  description Bicep is a declarative language for describing and deploying Azure resources
- issues 1239
+ issues 1076
 
 lineCommentToken //
 multiLineCommentTokens /* */

@@ -14,9 +14,6 @@ gdbSupport true
 fileType text
 docs https://www.modula2.org/tutor/introduction.php
 rosettaCode http://www.rosettacode.org/wiki/Category:Modula-2
-country Switzerland
-
-helloWorldCollection Modula-2
 antlr https://github.com/antlr/grammars-v4/tree/master/modula2pim4
  (* Hello World in Modula-2 *)
  
@@ -27,6 +24,9 @@ antlr https://github.com/antlr/grammars-v4/tree/master/modula2pim4
    WriteLn;
  END HelloWorld.
  
+country Switzerland
+
+helloWorldCollection Modula-2
 pygmentsHighlighter Modula-2
  filename modula2.py
  fileExtensions def mod

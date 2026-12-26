@@ -13,9 +13,9 @@ fileExtensions kai
 writtenIn kaikai c
 compilesTo llvmir
 
+isOpenSource true
 influencedBy koka effekt elixir erlang
 docs https://kaikai-lang.org/en/book
-isOpenSource true
 fileType text
 country Chile
 reference https://kaikai-lang.org/en/blog/kaikai-in-six-minutes
@@ -42,6 +42,13 @@ example
 
 keywords if else match case when handle with where requires ensures fn type effect protocol impl for axiom const theory unit kind let var import use as pub priv extern test bench check assert and or not
 githubRepo https://github.com/kaikailang-org/kaikai
+ stars 3
+ forks 1
+ subscribers 0
+ created 2026
+ updated 2026
+ description kaikai language — a functional, statically typed language with algebraic effects and LLVM native compilation
+ issues 0
 
 lineCommentToken #
 printToken println

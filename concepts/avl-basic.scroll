@@ -11,9 +11,10 @@ screenshot avl-basic.png
 aka AVL-BASIC
 description AVL BASIC is a BASIC interpreter for Windows, Linux and macOS. It combines classic line-numbered programming and immediate mode with a full-screen editor and debugger, matrix operations, sound synthesis, and built-in 2D and 3D graphics with dynamic lighting and shadows.
 fileExtensions bas
-dialectOf basic
 writtenIn rust
+
 isOpenSource true
+dialectOf basic
 docs https://github.com/dobleproblema/AVL-BASIC/blob/main/MANUAL.txt
 reference https://github.com/dobleproblema/AVL-BASIC/blob/main/MANUAL.es.txt
 reference https://gotbasic.com/alphabetical.html#a
@@ -100,6 +101,15 @@ example
  990   FloorF(Face,0)=K : FloorF(Face,1)=K+1 : FloorF(Face,2)=K+Stride+1 : FloorF(Face,3)=K+Stride
  1000 NEXT J : NEXT I : RETURN
 
+githubRepo https://github.com/dobleproblema/AVL-BASIC
+ stars 8
+ forks 0
+ subscribers 2
+ created 2026
+ updated 2026
+ description A modern, cross-platform BASIC interpreter that combines classic line-numbered programming and immediate mode with an integrated editor and debugger, matrix operations, sound, and built-in 2D and 3D graphics with dynamic lighting and shadows. Available for Windows, Linux and macOS.
+ issues 0
+
 lineCommentToken '
 printToken PRINT
 
@@ -108,5 +118,3 @@ hasLineComments true
 hasPrintDebugging true
  10 PRINT "Hello, world!"
 hasSemanticIndentation false
-
-githubRepo https://github.com/dobleproblema/AVL-BASIC

@@ -4,17 +4,37 @@ id nlp-plus-plus
 name NLP++
 appeared 1998
 creators Amnon Meyers and David de Hilster
-lab Text Analysis International
 tags pl
 website https://visualtext.org/nlp/
+lab Text Analysis International
 description A programming language for natural language processing. An NLP++ analyzer is a sequence of passes; each pass matches pattern rules against a shared parse tree and runs C++-like code when a rule fires, with a hierarchical knowledge base (Conceptual Grammar) built into the language.
-writtenIn cpp
-fileType text
 fileExtensions nlp pat
+writtenIn cpp
+
+fileType text
+rosettaCode https://rosettacode.org/wiki/Category:NLP%2B%2B
 country United States
+reference https://book.visualtext.org
+reference https://linguistlist.org/issues/37/2227/
+
+example
+ @POST
+ S("value") = num(N("value",1)) * num(N("numeric",2));
+ single();
+languageServerProtocolProject https://github.com/VisualText/vscode-nlp
+
+githubRepo https://github.com/VisualText/nlp-engine
+ stars 24
+ forks 18
+ subscribers 1
+ created 2019
+ updated 2026
+ description NLP engine code
+ issues 0
 
 lineCommentToken #
 multiLineCommentTokens /* */
+
 hasComments true
 hasLineComments true
  # A comment
@@ -23,20 +43,9 @@ hasMultiLineComments true
  */
 hasSemanticIndentation false
 
-example
- @POST
- S("value") = num(N("value",1)) * num(N("numeric",2));
- single();
-
  @RULES
  _money <-
      _money          ### (1)
      _number         ### (2)
      _currency [opt] ### (3)
      @@
-
-githubRepo https://github.com/VisualText/nlp-engine
-rosettaCode https://rosettacode.org/wiki/Category:NLP%2B%2B
-languageServerProtocolProject https://github.com/VisualText/vscode-nlp
-reference https://book.visualtext.org
-reference https://linguistlist.org/issues/37/2227/

@@ -6,10 +6,11 @@ appeared 2026
 creators connabyss
 tags pl
 website https://github.com/connabyss/past-forever
-webRepl https://connabyss.github.io/past-forever/
 latestVersion 0.2.0
+webRepl https://connabyss.github.io/past-forever/
 description A small language where a loop can run forever and the program carries on afterward. Numbers that settle from the right become exact 10-adic numbers, infinite to the left, so x = 5 then forever x = x * x gives ...918212890625, a number that is its own square. It only says "proved" when a built-in rule proves it; otherwise it says "can't see the end".
 writtenIn javascript
+
 docs https://github.com/connabyss/past-forever/blob/main/GUIDE.md
 
 example

@@ -9,8 +9,8 @@ website https://glyphlang.dev/
 description An AI-first backend programming language with symbolic syntax designed for LLM token efficiency, compiling to a single static binary.
 fileExtensions glyph
 writtenIn go
+
 isOpenSource true
-githubRepo https://github.com/GlyphLang/GlyphLang
 
 example
  @ GET /api/users/:id -> User | Error {
@@ -20,6 +20,15 @@ example
    $ user = db.users.get(id)
    > user
  }
+
+githubRepo https://github.com/GlyphLang/GlyphLang
+ stars 70
+ forks 3
+ subscribers 0
+ created 2025
+ updated 2026
+ description An AI-Optimized Programming Language
+ issues 4
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

@@ -10,6 +10,7 @@ download https://github.com/unfalltable/infal/releases/latest
 description Infal is a statically verified, capability-sandboxed programming language built for AI-authored and autonomous software. Its first-class syntax is multilingual Controlled Natural Language (English, Chinese, Japanese, Spanish) compiled to Proof-Carrying Bytecode and executed on a pure-Rust VM with Cranelift JIT, compile-time taint/effect/requirement verification, WebAssembly plugin sandboxing, and a built-in 25-tool MCP server.
 fileExtensions infal
 writtenIn rust
+
 isOpenSource false
 docs https://github.com/unfalltable/infal/blob/main/docs/tutorial/README.md
 reference https://github.com/unfalltable/infal/blob/main/benchmarks/v057_comparative/README.md

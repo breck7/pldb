@@ -7,10 +7,10 @@ creators Matheus Afonso Martins Moreira
 tags pl lisp
 description Freestanding no libc Lisp interpreter that runs directly on the Linux kernel
 fileExtensions ln
-fileType text
 writtenIn c
+
 isOpenSource true
-githubRepo https://github.com/lone-lang/lone
+fileType text
 reference https://www.matheusmoreira.com/articles/lone-lisp-heap
 reference https://www.matheusmoreira.com/articles/babys-second-garbage-collector
 reference https://www.matheusmoreira.com/articles/generators-in-lone-lisp
@@ -22,20 +22,26 @@ example
  (import (lone) (linux system-call))
  (system-call 'write 1 "Hello, world!" 13)
 
+githubRepo https://github.com/lone-lang/lone
+ stars 469
+ forks 14
+ subscribers 9
+ created 2023
+ updated 2026
+ description The standalone Linux Lisp
+ issues 4
+
 hasFunctions true
 hasAnonymousFunctions true
 hasFirstClassFunctions true
 hasVariadicFunctions true
 hasGarbageCollection true
-
 hasImports true
 hasStandardLibrary true
-
 hasLists true
 hasMaps true
 hasStrings true
 hasIntegers true
 hasBooleans true
-
 canReadCommandLineArgs true
 canWriteToDisk true

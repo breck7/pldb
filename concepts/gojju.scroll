@@ -9,10 +9,18 @@ website https://hemanth.github.io/gojju/
 description A programming language combining features from Python, Ruby, Haskell, Perl, and JavaScript.
 fileExtensions gj
 writtenIn python
-githubRepo https://github.com/hemanth/gojju
 
 example
  [1,2,3] |> map(\x -> x * 2) |> sum
+
+githubRepo https://github.com/hemanth/gojju
+ stars 4
+ forks 0
+ subscribers 0
+ created 2025
+ updated 2025
+ description A programming language combining the best of Python, Ruby, Haskell, Perl, and JavaScript
+ issues 2
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

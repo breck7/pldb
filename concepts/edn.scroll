@@ -12,6 +12,7 @@ writtenIn markdown
 isOpenSource true
 fileType text
 docs https://learnxinyminutes.com/docs/edn/#:~:text=Extensible%20Data%20Notation%20(EDN)%20is,restricted%20to%20data%2C%20no%20code.
+antlr https://github.com/antlr/grammars-v4/tree/master/edn
 repoStats
  firstCommit 2012
  commits 29
@@ -21,18 +22,17 @@ repoStats
  mb 1
  linesOfCode 300
 country Unknown
-antlr https://github.com/antlr/grammars-v4/tree/master/edn
 
 example
  {:a 1, "foo" :bar, [1 2 3] four}
 
 githubRepo https://github.com/edn-format/edn
  firstCommit 2012
- stars 2581
- forks 99
- subscribers 100
+ stars 2780
+ forks 100
+ subscribers 95
  created 2012
- updated 2024
+ updated 2014
  description Extensible Data Notation
  issues 25
 

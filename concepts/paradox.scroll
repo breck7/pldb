@@ -9,6 +9,7 @@ website https://github.com/connabyss/past-forever/tree/main/paradox
 description A small language with time travel. Writing x = future(x) makes x start as the value it will have when the program ends. PARADOX runs the program for every value the future could send at once, using the Z3 solver, and keeps only the consistent timelines, so you write a check for an answer instead of a way to find it. It reports exactly how many answers exist, or a paradox when none do.
 fileExtensions px
 writtenIn python
+
 docs https://github.com/connabyss/past-forever/blob/main/paradox/README.md
 
 example
@@ -22,10 +23,10 @@ example
  show p
  show q
 
+githubRepo https://github.com/connabyss/past-forever
+
 lineCommentToken #
 
 hasLineComments true
  # A comment
 hasComments true
-
-githubRepo https://github.com/connabyss/past-forever

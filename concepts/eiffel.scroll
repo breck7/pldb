@@ -17,6 +17,16 @@ fileType text
 docs https://www.eiffel.org/documentation
 codeMirror eiffel
 rosettaCode http://www.rosettacode.org/wiki/Category:Eiffel
+antlr https://github.com/antlr/grammars-v4/tree/master/eiffel
+ note "Hello World in Eiffel"
+ class HELLO
+ create run
+ feature run
+        do
+                print ("Hello World!%N")
+        end
+ end
+ 
 repoStats
  firstCommit 1993
  commits 98515
@@ -29,16 +39,6 @@ country Various
 reference https://www.eiffel.org/doc/eiffel/Eiffel_programming_language_syntax
 
 helloWorldCollection Eiffel
-antlr https://github.com/antlr/grammars-v4/tree/master/eiffel
- note "Hello World in Eiffel"
- class HELLO
- create run
- feature run
-        do
-                print ("Hello World!%N")
-        end
- end
- 
 pygmentsHighlighter Eiffel
  filename eiffel.py
  fileExtensions e
@@ -68,13 +68,13 @@ leachim6 Eiffel
   
 
 githubRepo https://github.com/EiffelSoftware/EiffelStudio
- stars 49
- forks 25
- subscribers 16
+ stars 55
+ forks 27
+ subscribers 11
  created 2016
  updated 2024
  description Public mirror of https://svn.eiffel.com/eiffelstudio-public/trunk with 12 months delay, see https://github.com/EiffelSoftware/libraries for the latest libraries
- issues 7
+ issues 4
 
 lineCommentToken --
 assignmentToken :=

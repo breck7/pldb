@@ -10,11 +10,13 @@ latestVersion 0.11.0
 description Simple, expressive and portable programming language for efficient scripting. Code is a list of words, symbols and literal values, and there are no reserved words.
 fileExtensions art
 writtenIn nim
-isOpenSource true
-docs https://arturo-lang.io/documentation/
-discord https://discord.gg/YdVK2CB
-related rebol forth logo ruby haskell d smalltalk tcl lisp
 
+isOpenSource true
+related rebol forth logo ruby haskell d smalltalk tcl lisp
+clocExtensions art
+docs https://arturo-lang.io/documentation/
+
+discord https://discord.gg/YdVK2CB
 example
  factorial: function [n][
      switch n > 0 -> n * factorial n-1
@@ -23,6 +25,15 @@ example
  
  loop 1..19 [x]->
      print ["Factorial of" x "=" factorial x]
+
+githubRepo https://github.com/arturo-lang/arturo
+ stars 903
+ forks 41
+ subscribers 19
+ created 2019
+ updated 2026
+ description Simple, expressive & portable programming language for efficient scripting
+ issues 336
 
 lineCommentToken ;
 printToken print
@@ -34,10 +45,6 @@ hasLineComments true
 hasPrintDebugging true
 hasStrings true
  "Hello world"
-
-clocExtensions art
-
-githubRepo https://github.com/arturo-lang/arturo
 
 domainName arturo-lang.io
  registered 2019

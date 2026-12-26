@@ -6,11 +6,12 @@ appeared 2026
 creators connabyss
 tags pl
 website https://github.com/connabyss/trawl
-webRepl https://connabyss.github.io/trawl/
 latestVersion 0.2.0
+webRepl https://connabyss.github.io/trawl/
 description A small stack language for searching for patterns in the integers: iterate a rule, find the loops, search for the first number with a property. Exact whole numbers of any size, loops that prove when they are stuck, and a native compiler through C for long searches. Its searches found new terms of OEIS A343507 (Erdős problem 727).
 fileExtensions trawl tide
 writtenIn python c
+
 related forth
 docs https://github.com/connabyss/trawl/blob/main/docs/SPEC.md
 

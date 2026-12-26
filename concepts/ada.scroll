@@ -18,14 +18,6 @@ docs https://pyjarrett.github.io/programming-with-ada/
 emailList http://www.ada-auth.org/comment.html
 rosettaCode http://www.rosettacode.org/wiki/Category:Ada
 quineRelay Ada
-ubuntuPackage gnat
-country United States
-projectEuler Ada
- memberCount
-  2019 120
-  2022 129
-
-helloWorldCollection Ada
 antlr https://github.com/antlr/grammars-v4/tree/master/ada/ada83
  -- Hello World in Ada
  
@@ -36,6 +28,14 @@ antlr https://github.com/antlr/grammars-v4/tree/master/ada/ada83
    Text_IO.Put_Line("Hello World!");
  end Hello_World;
  
+ubuntuPackage gnat
+country United States
+projectEuler Ada
+ memberCount
+  2019 120
+  2022 129
+
+helloWorldCollection Ada
 pygmentsHighlighter Ada
  filename ada.py
  fileExtensions adb ads ada

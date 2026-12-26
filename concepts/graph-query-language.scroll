@@ -9,20 +9,23 @@ spec https://www.iso.org/standard/76120.html
 latestVersion ISO/IEC 39075:2024
 standsFor Graph Query Language
 maintainerOrganization ISO/IEC JTC 1/SC 32 WG3
+dblp https://dblp.org/search?q=GQL+graph+query+language
+ hits 0
+ publications
+  year|title|doi|url
 description GQL (Graph Query Language) is a declarative, standardized query language for property graphs, published as ISO/IEC 39075:2024 on April 12, 2024. It is the first new ISO database query language standard since SQL was standardized in 1987. GQL queries property graphs by matching ASCII-art style node and edge patterns and supports both read and write operations on graph data.
 
 influencedBy sql cypher gsql pgql sparql
 fileType text
+antlr https://github.com/opengql/grammar
 country Various
 
-antlr https://github.com/opengql/grammar
+keywords ALL AND ANY AS ASC BY CALL CASE COUNT CREATE CURRENT DELETE DESC DETACH DISTINCT DROP ELSE END EXISTS FALSE FILTER FOR FROM GRAPH GROUP HAVING IN INSERT INTO IS KEEP LABEL LET LIKE LIMIT MATCH MERGE NEXT NOT NULL OF ON OPTIONAL OR ORDER PATH PATHS PROPERTY REMOVE RETURN SET SHORTEST SIMPLE SINGLE SKIP SOME THEN TRUE TRAIL UNION UNIQUE UNWIND USING WALK WHERE WITH XOR YIELD
 
 lineCommentToken //
 multiLineCommentTokens /* */
 stringToken "
 booleanTokens TRUE FALSE
-
-keywords ALL AND ANY AS ASC BY CALL CASE COUNT CREATE CURRENT DELETE DESC DETACH DISTINCT DROP ELSE END EXISTS FALSE FILTER FOR FROM GRAPH GROUP HAVING IN INSERT INTO IS KEEP LABEL LET LIKE LIMIT MATCH MERGE NEXT NOT NULL OF ON OPTIONAL OR ORDER PATH PATHS PROPERTY REMOVE RETURN SET SHORTEST SIMPLE SINGLE SKIP SOME THEN TRUE TRAIL UNION UNIQUE UNWIND USING WALK WHERE WITH XOR YIELD
 
 hasComments true
 hasLineComments true
@@ -52,8 +55,3 @@ wikipedia https://en.wikipedia.org/wiki/Graph_Query_Language
  backlinksCount 500
  revisionCount 190
  appeared 2024
-
-dblp https://dblp.org/search?q=GQL+graph+query+language
- hits 0
- publications
-  year|title|doi|url

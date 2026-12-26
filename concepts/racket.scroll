@@ -24,6 +24,11 @@ fileType text
 docs https://docs.racket-lang.org/
 faq https://www.cs.uni.edu/~wallingf/teaching/cs3540/resources/racket-faq.html
 rosettaCode http://www.rosettacode.org/wiki/Category:Racket
+antlr https://github.com/antlr/grammars-v4/tree/master/racket-bsl
+ ;; Hello world in Racket
+ 
+ #lang racket/base
+ "Hello, World!"
 packageRepository https://pkgs.racket-lang.org/
 repoStats
  firstCommit 1997
@@ -39,11 +44,6 @@ projectEuler Racket
   2022 316
 
 helloWorldCollection Racket
-antlr https://github.com/antlr/grammars-v4/tree/master/racket-bsl
- ;; Hello world in Racket
- 
- #lang racket/base
- "Hello, World!"
 pygmentsHighlighter Racket
  filename lisp.py
  fileExtensions rkt rktd rktl
@@ -62,13 +62,13 @@ leachim6 Racket
   
 
 githubRepo https://github.com/racket/racket
- stars 4741
- forks 651
- subscribers 147
+ stars 5245
+ forks 716
+ subscribers 133
  created 2010
- updated 2024
+ updated 2026
  description The Racket repository
- issues 530
+ issues 623
 meetup https://www.meetup.com/topics/racket
  memberCount 735
  groupCount 6

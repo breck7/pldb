@@ -8,11 +8,11 @@ tags pl
 website https://github.com/ScarfazeCompany/scar-script
 description A programming language currently built in Go, with a future roadmap to Rust and LLVM.
 
-gitRepo https://github.com/ScarfazeCompany/scar-script
-
 example
  func greet(name: str) {
      print("Hello, {name}!")
  }
+
+gitRepo https://github.com/ScarfazeCompany/scar-script
 
  greet("Zawiyar")

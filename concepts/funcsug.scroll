@@ -4,15 +4,33 @@ id funcsug
 name FuncSug
 appeared 2022
 creators Claude Lion
-country France
 tags pl
 website https://github.com/cl4cnam/funcSug
-rosettaCode http://www.rosettacode.org/wiki/Category:FuncSug
-description FuncSug is a simple alternative to event-driven programming and game loops. It features deterministic structured concurrency, waiting of a determinate event and automatic branch cancellation. 
+description FuncSug is a simple alternative to event-driven programming and game loops. It features deterministic structured concurrency, waiting of a determinate event and automatic branch cancellation.
 fileExtensions fg
 writtenIn javascript
+
+isOpenSource true
 tryItOnline https://cl4cnam.github.io/try_FuncSug
+rosettaCode http://www.rosettacode.org/wiki/Category:FuncSug
+country France
+
+example
+ parallel exitAfter 1 finished:
+ 	while true:
+ 		waitSeconds(2)
+ 		displayNewMessage('Hello, World!')
+ 	awaitClick('#stop')
+
 keywords and awaitBeep awaitBip branch break calljs def do else exitAfter exitWith false finished for if in js not onBreak or par parallel select seq sequence spawn true var while
+githubRepo https://github.com/cl4cnam/funcSug
+ stars 16
+ forks 0
+ subscribers 1
+ created 2022
+ updated 2026
+ description FuncSug is a simple alternative to event-driven programming and game loops. No main loops or event-action associations any more thanks to concurrency, waiting for specific events and a special handling of interruptions.
+ issues 9
 
 lineCommentToken #
 assignmentToken :=
@@ -30,13 +48,3 @@ hasInfixNotation true
 hasLists true
  myParallelList := |1, 2, 3, 4, 5|
 hasSemanticIndentation true
-
-isOpenSource true
-example
- parallel exitAfter 1 finished:
- 	while true:
- 		waitSeconds(2)
- 		displayNewMessage('Hello, World!')
- 	awaitClick('#stop')
-
-githubRepo https://github.com/cl4cnam/funcSug

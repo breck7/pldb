@@ -8,15 +8,22 @@ website https://tint-gamma.vercel.app
 latestVersion 0.3.0
 fileExtensions tn
 writtenIn rust
-isOpenSource true
 
-githubRepo https://github.com/tintlang/tint
- description Statically typed UI language that keeps structure, style, state and logic in a single file. Runs in the browser on a small WebAssembly runtime and renders into the real DOM.
+isOpenSource true
 
 helloWorldCollection Tint
  ui fn App() {
      Text { "Hello, world!" }
  }
+
+githubRepo https://github.com/tintlang/tint
+ description Build entire UIs in one small language. No HTML, CSS or JavaScript required.
+ stars 4
+ forks 0
+ subscribers 1
+ created 2026
+ updated 2026
+ issues 0
 
 lineCommentToken //
 stringToken "

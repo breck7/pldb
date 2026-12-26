@@ -9,12 +9,12 @@ website https://machlang.org
 description Mach is a small, explicit, self-hosted systems programming language for compilers, kernels, runtimes and games, with no hidden control flow, no hidden allocation and no type inference.
 fileExtensions mach
 writtenIn mach
-docs https://machlang.org/docs/
-discord https://discord.com/invite/dfWG9NhGj7
 
 isOpenSource true
 influencedBy c
+docs https://machlang.org/docs/
 
+discord https://discord.com/invite/dfWG9NhGj7
 example
  use std.print;
  use std.runtime;

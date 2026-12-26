@@ -11,6 +11,15 @@ lab https://github.com/PCRE2Project
 writtenIn html c cmake bourne-shell python yaml perl m4 starlark make zig markdown
 
 fileType text
+antlr https://github.com/antlr/grammars-v4/tree/master/pcre
+ firstCommit 2014
+ stars 858
+ forks 176
+ subscribers 36
+ created 2021
+ updated 2024
+ description PCRE2 development is now based here.
+ issues 41
 repoStats
  firstCommit 2014
  commits 2090
@@ -22,15 +31,13 @@ repoStats
 country Unknown
 
 githubRepo https://github.com/philiphazel/pcre2
-antlr https://github.com/antlr/grammars-v4/tree/master/pcre
- firstCommit 2014
- stars 858
- forks 176
- subscribers 36
+ stars 1423
+ forks 338
+ subscribers 30
  created 2021
- updated 2024
- description PCRE2 development is now based here.
- issues 41
+ updated 2026
+ description PCRE2 is a library implementing regular expression pattern matching with a C API
+ issues 124
 
 wikipedia https://en.wikipedia.org/wiki/Perl_Compatible_Regular_Expressions
  related regex c perl php r cmake unicode ascii utf-8 python

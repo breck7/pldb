@@ -28,6 +28,10 @@ docs https://www.typescriptlang.org/docs/ https://devdocs.io/typescript/
 monaco typescript
 rosettaCode http://www.rosettacode.org/wiki/Category:TypeScript
 quineRelay TypeScript
+antlr https://github.com/antlr/grammars-v4/tree/master/javascript/typescript
+ // Hello world in TypeScript
+ 
+ alert('Hello world!');
 packageRepository https://npmjs.org/
 ubuntuPackage node-typescript
 repoStats
@@ -40,10 +44,6 @@ repoStats
  linesOfCode 1965447
 
 helloWorldCollection TypeScript
-antlr https://github.com/antlr/grammars-v4/tree/master/javascript/typescript
- // Hello world in TypeScript
- 
- alert('Hello world!');
 pygmentsHighlighter TypeScript
  filename javascript.py
  fileExtensions ts
@@ -67,13 +67,13 @@ languageServerProtocolProject https://github.com/theia-ide/typescript-language-s
 githubCopilotOptimized true
 
 githubRepo https://github.com/microsoft/TypeScript
- stars 99410
- forks 12318
- subscribers 2135
+ stars 112197
+ forks 13946
+ subscribers 2280
  created 2014
- updated 2024
+ updated 2026
  description TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
- issues 5892
+ issues 5367
 
 lineCommentToken //
 multiLineCommentTokens /* */

@@ -9,8 +9,8 @@ website https://github.com/cozis/Noja
 description A high-level interpreted programming language written as a personal study of interpreters and compilers, with a CPython-inspired architecture.
 fileExtensions noja
 writtenIn c
+
 isOpenSource true
-githubRepo https://github.com/cozis/Noja
 
 example
  fun areValid(params) {
@@ -19,6 +19,15 @@ example
         and count(params.username) > 0
         and count(params.password) > 0;
  }
+
+githubRepo https://github.com/cozis/Noja
+ stars 95
+ forks 5
+ subscribers 3
+ created 2021
+ updated 2024
+ description A programming language written for fun!
+ issues 0
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

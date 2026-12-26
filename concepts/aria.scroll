@@ -8,8 +8,8 @@ tags pl
 website https://arialang.github.io/
 description A modern, dynamic scripting language with explicit error handling via algebraic data types and a memory-safe virtual machine written in Rust.
 writtenIn rust
+
 isOpenSource true
-githubRepo https://github.com/arialang/aria
 
 example
  func main() {
@@ -23,6 +23,15 @@ example
          }
      }
  }
+
+githubRepo https://github.com/arialang/aria
+ stars 336
+ forks 20
+ subscribers 8
+ created 2025
+ updated 2026
+ description The Aria Programming Language
+ issues 102
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

@@ -6,12 +6,12 @@ appeared 2026
 creators Maksim Martianov
 tags pl
 website https://gala.fyi/
-fileExtensions gala
 description GALA (Go Alternative LAnguage) is a statically typed, functional-first language that transpiles to Go. It adds sealed types with exhaustive pattern matching, Option/Either/Try in place of nil and error pairs, immutability by default and compile-time data-race checks, and it calls any Go module directly.
+fileExtensions gala
 writtenIn go
 compilesTo go
+
 influencedBy scala go
-githubRepo https://github.com/martianoff/gala
 
 example
  package main
@@ -32,3 +32,12 @@ example
      val shapes = ListOf(Circle(1.0), Rectangle(2.0, 3.0))
      shapes.ForEach((s) => Println(f"area: ${area(s)}%.2f"))
  }
+
+githubRepo https://github.com/martianoff/gala
+ stars 70
+ forks 3
+ subscribers 0
+ created 2026
+ updated 2026
+ description Go, the functional way. Inspired by Scala: sealed types, exhaustive pattern matching, Option/Either/Try, bind/also do-notation, and compile-time data-race safety — transpiled to plain Go with full third-party module interop, zero-reflection JSON, and IDE tooling.
+ issues 2

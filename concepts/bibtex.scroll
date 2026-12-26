@@ -9,9 +9,6 @@ lab The TeX Users Group
 fileExtensions bib
 
 fileType text
-country United States
-
-helloWorldCollection BibTeX
 antlr https://github.com/antlr/grammars-v4/tree/master/bibtex
  %Hello world in BibTex
  
@@ -24,6 +21,9 @@ antlr https://github.com/antlr/grammars-v4/tree/master/bibtex
  
  READ
  EXECUTE {hello.world}
+country United States
+
+helloWorldCollection BibTeX
 pygmentsHighlighter BibTeX
  filename bibtex.py
  fileExtensions bib

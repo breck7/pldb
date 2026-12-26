@@ -10,8 +10,6 @@ description A statically typed smart contract language for the Quantova blockcha
 lab Quantova
 fileExtensions qs
 
-githubRepo https://github.com/Quantova/Quanta-Smart-Contract-language
-
 example
  contract Counter {
    state {
@@ -30,3 +28,12 @@ example
    }
    event Bumped(value: u64);
  }
+
+githubRepo https://github.com/Quantova/Quanta-Smart-Contract-language
+ stars 29
+ forks 0
+ subscribers 1
+ created 2026
+ updated 2026
+ description The Quanta smart contract language and compiler. A .qs source compiles to a QVM container, and reentrancy, overflow, forged auth, infinite mint, dropped value, and front running fail to compile.
+ issues 0

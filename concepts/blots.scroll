@@ -9,12 +9,21 @@ website https://blots-lang.org/
 description A small, dynamic, functional, expression-oriented programming language for quick calculations and data transformation, especially with JSON.
 fileExtensions blots
 writtenIn rust
+
 isOpenSource true
-githubRepo https://github.com/paul-russo/blots-lang
 
 example
  [1,2,3] via x => x * 2 where y => y > 2 // [4, 6]
  output greeting = "Hey " + #name // "Hey Paul"
+
+githubRepo https://github.com/paul-russo/blots-lang
+ stars 30
+ forks 1
+ subscribers 1
+ created 2024
+ updated 2026
+ description Small, simple, expression-oriented programming language.
+ issues 0
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

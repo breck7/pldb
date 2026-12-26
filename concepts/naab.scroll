@@ -12,36 +12,12 @@ fileExtensions naab
 writtenIn cpp cmake
 
 isOpenSource true
-license mit
 fileType text
 docs https://github.com/b-macker/NAAb/blob/master/docs/book/QUICK_START.md
-
-githubRepo https://github.com/b-macker/NAAb
- stars 2
- forks 0
- subscribers 1
- created 2024
- updated 2026
- firstCommit 2024
- issues 0
-
 repoStats
  firstCommit 2024
  commits 100
  committers 1
-
-hasLineComments true
- // A comment
-hasMultiLineComments false
-hasSemanticIndentation false
-hasBooleans true
-hasIntegers true
-hasFloats true
-hasStrings true
-hasLambdas true
-hasPipeOperator true
-hasExceptions true
-hasModules true
 
 example
  main {
@@ -51,3 +27,29 @@ example
  >>
      io.write("Mean: " + data)
  }
+
+githubRepo https://github.com/b-macker/NAAb
+ stars 3
+ forks 0
+ subscribers 1
+ created 2026
+ updated 2026
+ firstCommit 2024
+ issues 2
+ description Stop AI agents before they do damage — behavioral sequence detection blocks credential exfiltration, config harvesting, and secret leakage before the network call fires
+
+hasLineComments true
+ // A comment
+hasMultiLineComments false
+hasSemanticIndentation false
+hasBooleans true
+hasIntegers true
+hasFloats true
+hasStrings true
+hasExceptions true
+hasModules true
+
+license mit
+
+hasLambdas true
+hasPipeOperator true

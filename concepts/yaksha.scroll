@@ -8,13 +8,22 @@ tags pl
 website https://yakshalang.github.io/
 description A manually memory-managed programming language with Python-like off-side rule syntax that compiles to C99 and includes YakshaLisp for macros.
 writtenIn c
+
 isOpenSource true
-githubRepo https://github.com/YakshaLang/Yaksha
 
 example
  def main() -> int:
      println("Hello World")
      return 0
+
+githubRepo https://github.com/YakshaLang/Yaksha
+ stars 229
+ forks 18
+ subscribers 2
+ created 2021
+ updated 2026
+ description 😈 Yaksha Programming Language - Offside rule + Lisp system for macros. 🐣 WIP
+ issues 16
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

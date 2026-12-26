@@ -24,6 +24,12 @@ faq https://dart.dev/faq
 monaco dart
 codeMirror dart
 rosettaCode http://www.rosettacode.org/wiki/Category:Dart
+antlr https://github.com/antlr/grammars-v4/tree/master/dart2
+ // Hello world in Dart
+ 
+ main() {
+    print('Hello world!');
+ }
 packageRepository https://pub.dartlang.org/
 projectEuler Dart
  memberCount
@@ -31,12 +37,6 @@ projectEuler Dart
   2022 54
 
 helloWorldCollection Dart
-antlr https://github.com/antlr/grammars-v4/tree/master/dart2
- // Hello world in Dart
- 
- main() {
-    print('Hello world!');
- }
 pygmentsHighlighter Dart
  filename javascript.py
  fileExtensions dart

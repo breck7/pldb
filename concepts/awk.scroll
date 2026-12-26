@@ -18,6 +18,12 @@ fileType text
 docs https://www.gnu.org/software/gawk/manual/gawk.html
 rosettaCode http://www.rosettacode.org/wiki/Category:AWK
 quineRelay Awk
+antlr https://github.com/antlr/grammars-v4/tree/master/awk
+ # Hello world in AWK
+ 
+ BEGIN {
+   print "Hello World!"
+ }
 ubuntuPackage gawk
 country United States
 projectEuler AWK
@@ -26,12 +32,6 @@ projectEuler AWK
   2022 14
 
 helloWorldCollection Aho%2C Weinberger%2C Kernighan
-antlr https://github.com/antlr/grammars-v4/tree/master/awk
- # Hello world in AWK
- 
- BEGIN {
-   print "Hello World!"
- }
 pygmentsHighlighter Awk
  filename textedit.py
  fileExtensions awk

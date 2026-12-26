@@ -14,10 +14,6 @@ wordRank 2368
 docs https://www2.cs.arizona.edu/icon/
 rosettaCode http://www.rosettacode.org/wiki/Category:Icon
 quineRelay Icon
-ubuntuPackage icont
-country United States
-
-helloWorldCollection Icon
 antlr https://github.com/antlr/grammars-v4/tree/master/icon
  # Hello world in Icon (http://www.cs.arizona.edu/icon/)
  
@@ -25,6 +21,10 @@ antlr https://github.com/antlr/grammars-v4/tree/master/icon
      write("Hello world")
  end
  
+ubuntuPackage icont
+country United States
+
+helloWorldCollection Icon
 pygmentsHighlighter Icon
  filename unicon.py
  fileExtensions icon ICON

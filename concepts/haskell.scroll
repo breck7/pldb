@@ -25,6 +25,10 @@ codeMirror haskell
 rosettaCode http://www.rosettacode.org/wiki/Category:Haskell
 quineRelay Haskell
 replit https://repl.it/languages/haskell
+antlr https://github.com/antlr/grammars-v4/tree/master/haskell
+ -- Hello World in Haskell
+ main = putStrLn "Hello World"
+ 
 packageRepository https://hackage.haskell.org/
 ubuntuPackage ghc
 country United States and United Kingdom
@@ -34,10 +38,6 @@ projectEuler Haskell
   2022 7098
 
 helloWorldCollection Haskell
-antlr https://github.com/antlr/grammars-v4/tree/master/haskell
- -- Hello World in Haskell
- main = putStrLn "Hello World"
- 
 pygmentsHighlighter Haskell
  filename haskell.py
  fileExtensions hs

@@ -36,14 +36,14 @@ leachim6 FStar
 
 keywords abstract attributes noeq unopteq andbegin by default effect else end ensures exception exists false forall fun function if in include inline inline_for_extraction irreducible logic match module mutable new new_effect noextract of open opaque private range_of reifiable reify reflectable requires set_range_of sub_effect synth then total true try type unfold unfoldable val when with not
 githubRepo https://github.com/FStarLang/FStar
- stars 2659
- forks 231
- subscribers 80
+ stars 3178
+ forks 272
+ subscribers 69
  created 2014
- updated 2024
+ updated 2026
  firstCommit 2014
  description A Proof-oriented Programming Language
- issues 501
+ issues 382
 
 printToken FStar.IO.print_string
 booleanTokens true false

@@ -8,20 +8,30 @@ tags pl
 website https://github.com/cobrust-lang/cobrust
 description Cobrust is a statically typed Python successor implemented in Rust with an AI-native compiler that closed-loop translates the Python ecosystem. It keeps Python ergonomics (indentation blocks, comprehensions, pattern matching, f-strings) while adopting Rust's ownership model and Result/Option error handling. No GIL, no implicit truthiness, no mutable default arguments. Targets Cranelift and LLVM backends. File extension: .cb
 fileExtensions cb
-license Apache-2.0 OR MIT
-isOpenSource true
 writtenIn rust toml markdown
-
-githubRepo https://github.com/cobrust-lang/cobrust
- stars 0
- forks 0
- created 2026
-
 compilesTo llvmir
 
+isOpenSource true
 influencedBy python rust
-
 country International
+
+example
+ fn greet(name: str) -> str:
+     f"Hello, {name}!"
+leachim6 Cobrust
+ filepath c/Cobrust.cb
+ fileExtensions cb
+ example
+  print("Hello World")
+
+githubRepo https://github.com/cobrust-lang/cobrust
+ stars 4
+ forks 0
+ created 2026
+ subscribers 0
+ updated 2026
+ description AI-friendly Python successor in Rust with LLM-driven translation pipeline and AI-native stdlib in development (Phase F.2).
+ issues 0
 
 lineCommentToken #
 printToken print
@@ -37,7 +47,6 @@ hasPatternMatching true
 hasGenerics true
 hasEnums true
 hasFirstClassFunctions true
-hasLambda true
 hasStrings true
  "Hello, world!"
 hasBooleans true
@@ -46,16 +55,9 @@ hasIntegers true
 hasFloats true
 hasLineComments true
  # This is a comment
+license Apache-2.0 OR MIT
 
-leachim6 Cobrust
- filepath c/Cobrust.cb
- fileExtensions cb
- example
-  print("Hello World")
-
-example
- fn greet(name: str) -> str:
-     f"Hello, {name}!"
+hasLambda true
 
  fn main():
      result = greet("World")

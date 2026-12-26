@@ -8,11 +8,20 @@ tags pl
 website https://github.com/ki-lang/ki
 description A compiled systems programming language focused on speed and simplicity with ownership and reference counting; later discontinued in favor of Valk.
 writtenIn c
+
 isOpenSource true
-githubRepo https://github.com/ki-lang/ki
 
 example
  let num : u8 = 5;
+
+githubRepo https://github.com/ki-lang/ki
+ stars 47
+ forks 2
+ subscribers 3
+ created 2023
+ updated 2024
+ description High performance compiled language with simplicity and safety.
+ issues 1
 
 hackerNewsDiscussions
  id|title|url|time|timestamp|by|comments|score

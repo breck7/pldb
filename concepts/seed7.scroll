@@ -9,8 +9,8 @@ website https://seed7.net
 lab https://sourceforge.net/p/seed7/mailman/seed7-users
 fileExtensions sd7 s7i
 writtenIn c seed7
-isOpenSource true
 
+isOpenSource true
 fileType text
 rosettaCode http://www.rosettacode.org/wiki/Category:Seed7
 country Austria
@@ -37,6 +37,15 @@ leachim6 Seed7
       writeln("Hello World");
     end func;
   
+
+githubRepo https://github.com/ThomasMertes/seed7
+ stars 483
+ forks 30
+ subscribers 13
+ created 2020
+ updated 2026
+ description Source code of Seed7
+ issues 51
 
 lineCommentToken #
 multiLineCommentTokens (* *)
@@ -71,7 +80,5 @@ wikipedia https://en.wikipedia.org/wiki/Seed7
 tiobe Seed7
 
 domainName seed7.net
-
-githubRepo https://github.com/ThomasMertes/seed7
 
 semanticScholar 0

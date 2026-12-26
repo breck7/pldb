@@ -13,6 +13,11 @@ clocExtensions cmake cmake.in CMakeLists.txt
 fileType text
 codeMirror cmake
 rosettaCode http://www.rosettacode.org/wiki/Category:CMake
+antlr https://github.com/antlr/grammars-v4/tree/master/cmake
+ # Hello World in CMake
+ 
+ message(STATUS "Hello World!")
+ 
 repoStats
  firstCommit 2000
  commits 69706
@@ -25,11 +30,6 @@ country United States
 reference https://www.jetbrains.com/help/clion/cmakelists-txt-file.html
 
 helloWorldCollection CMake
-antlr https://github.com/antlr/grammars-v4/tree/master/cmake
- # Hello World in CMake
- 
- message(STATUS "Hello World!")
- 
 pygmentsHighlighter CMake
  filename make.py
  fileExtensions cmake CMakeLists.txt

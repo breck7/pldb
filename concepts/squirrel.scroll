@@ -17,6 +17,15 @@ fileType text
 docs http://squirrel-lang.org/squirreldoc/
 rosettaCode http://www.rosettacode.org/wiki/Category:Squirrel
 quineRelay Squirrel
+antlr https://github.com/antlr/grammars-v4/tree/master/squirrel
+ stars 895
+ forks 149
+ subscribers 56
+ created 2015
+ updated 2024
+ firstCommit 2015
+ description Official repository for the programming language Squirrel
+ issues 91
 ubuntuPackage squirrel3
 repoStats
  firstCommit 2015
@@ -48,15 +57,13 @@ leachim6 Squirrel
   print("Hello World");
 
 githubRepo https://github.com/albertodemichelis/squirrel
-antlr https://github.com/antlr/grammars-v4/tree/master/squirrel
- stars 895
- forks 149
- subscribers 56
+ stars 1075
+ forks 197
+ subscribers 53
  created 2015
- updated 2024
- firstCommit 2015
+ updated 2026
  description Official repository for the programming language Squirrel
- issues 91
+ issues 119
 
 lineCommentToken //
 printToken print

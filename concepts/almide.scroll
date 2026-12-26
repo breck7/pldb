@@ -11,10 +11,10 @@ description Almide is a statically typed programming language for code that AI a
 fileExtensions almd
 writtenIn rust
 compilesTo rust wasm
+
+isOpenSource true
 influencedBy rust
 docs https://almide.github.io/docs/
-githubRepo https://github.com/almide/almide
-isOpenSource true
 fileType text
 
 example
@@ -35,21 +35,32 @@ example
    }
  }
 
+githubRepo https://github.com/almide/almide
+ stars 41
+ forks 6
+ subscribers 0
+ created 2026
+ updated 2026
+ description A statically-typed language built for LLMs to write correctly. When the model is wrong, the compiler names the fix. Builds native binaries and WebAssembly from one source.
+ issues 177
+
+lineCommentToken //
+multiLineCommentTokens /* */
+printToken println
+stringToken "
+booleanTokens true false
+
 hasComments true
  // A comment runs to the end of the line.
 hasLineComments true
  // A comment runs to the end of the line.
-lineCommentToken //
 hasMultiLineComments true
  /* A comment
     over two lines. */
-multiLineCommentTokens /* */
 hasPrintDebugging true
  println("Hello, world!")
-printToken println
 hasStrings true
  "Hello, world!"
-stringToken "
 hasImports true
  import fs
 hasIntegers true
@@ -58,7 +69,6 @@ hasFloats true
  let ratio = 0.75
 hasBooleans true
  let ready = true
-booleanTokens true false
 hasStaticTyping true
 hasTypeInference true
  let words = ["a", "b"]

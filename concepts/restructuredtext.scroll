@@ -13,9 +13,9 @@ clocExtensions rest rest.txt rst rst.txt
 fileType text
 docs https://docutils.sourceforge.io/rst.html
 monaco restructuredtext
+antlr https://github.com/antlr/grammars-v4/tree/master/restructuredtext
 country Canada
 reference http://docutils.sourceforge.net/rst.html
-antlr https://github.com/antlr/grammars-v4/tree/master/restructuredtext
 
 pygmentsHighlighter reStructuredText
  filename markup.py

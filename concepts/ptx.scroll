@@ -10,8 +10,8 @@ description PTX, a low-level parallel thread execution virtual machine and instr
 lab Nvidia
 
 fileType text
-reference https://www.nvidia.com/content/cuda-ptx_isa_1.4.pdf
 antlr https://github.com/antlr/grammars-v4/tree/master/asm/ptx/ptx-isa-1.0
+reference https://www.nvidia.com/content/cuda-ptx_isa_1.4.pdf
 
 wikipedia https://en.wikipedia.org/wiki/Parallel_Thread_Execution
  example
