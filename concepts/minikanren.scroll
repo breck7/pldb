@@ -1,14 +1,25 @@
 ../code/conceptPage.scroll
 
 id minikanren
-name minikanren
-appeared 2013
+name miniKanren
+appeared 2005
+creators Daniel P. Friedman and William E. Byrd and Oleg Kiselyov
 tags pl
-website http://minikanren.org/
-lab https://github.com/miniKanren
+website https://minikanren.org/
+conferences https://icfp26.sigplan.org/home/minikanren-2026
+lab Indiana University
+description miniKanren is a family of domain-specific languages for relational (logic) programming, embedded in a host language such as Scheme. The core language has three logical operators (== for unification, fresh to introduce logic variables, and conde for disjunction) plus the interface operators run and run*. Because relations do not distinguish inputs from outputs, a miniKanren program can be run "backwards", and its interleaved search will eventually find any solution that exists. The name kanren comes from the Japanese word 関連, meaning "relation". It was introduced in the book The Reasoned Schemer (MIT Press, 2005) and descends from Friedman and Kiselyov's earlier Kanren. It has been implemented in many host languages, including Scheme, Racket, Clojure, Haskell, Python, JavaScript, Scala, Ruby, and OCaml.
+paper https://doi.org/10.1145/2661103.2661105
+interviews https://www.infoq.com/interviews/byrd-relational-programming-minikanren/
 writtenIn scheme markdown
 
 isOpenSource true
+influencedBy scheme prolog
+related clojure racket
+irc irc://irc.libera.chat/minikanren
+docs https://io.livecode.ch/learn/webyrd/webmk
+emailList https://groups.google.com/g/minikanren
+fileType text
 repoStats
  firstCommit 2013
  commits 7
@@ -18,8 +29,29 @@ repoStats
  mb 1
  linesOfCode 3549
 country United States
+reference https://minikanren.org/minikanren-and-prolog.html
+reference https://github.com/miniKanren/TheReasonedSchemer
+reference https://github.com/TheReasonedSchemer2ndEd/CodeFromTheReasonedSchemer2ndEd
+reference https://scholarworks.iu.edu/dspace/bitstream/handle/2022/8777/Byrd_indiana_0093A_10344.pdf
 
-twitter https://twitter.com/minikanren
+example
+ (define appendo
+   (lambda (l s out)
+     (conde
+       [(== '() l) (== s out)]
+       [(fresh (a d res)
+          (== `(,a . ,d) l)
+          (== `(,a . ,res) out)
+          (appendo d s res))])))
+ 
+ ; appendo can be run forwards...
+ (run* (q) (appendo '(a b c) '(d e) q))
+ ; => ((a b c d e))
+ 
+ ; ...or backwards.
+ (run* (q) (appendo q '(d e) '(a b c d e)))
+ ; => ((a b c))
+twitter https://twitter.com/miniKanren
 
 githubRepo https://github.com/miniKanren/miniKanren
  firstCommit 2013
@@ -30,6 +62,8 @@ githubRepo https://github.com/miniKanren/miniKanren
  updated 2018
  description Canonical miniKanren implementation
  issues 4
+
+wikipedia https://en.wikipedia.org/wiki/MiniKanren
 
 domainName minikanren.org
  awisRank
