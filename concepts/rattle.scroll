@@ -1,0 +1,47 @@
+../code/conceptPage.scroll
+
+id rattle
+name Rattle
+appeared 2026
+tags pl
+website https://github.com/anthropics/rattle
+lab Anthropic
+description Rattle is a Rust-like, dependently typed systems programming language from Anthropic, released as a research preview. Functions are annotated with requires and ensures contracts written in AnTT, a dependent type theory and proof assistant similar to Agda or Lean, so programs can be verified end to end, down to the bytes of the x86-64 Linux executable they produce. It includes memory safety by default and aims for fast compilation and fast binaries, with a verified, self-hosted optimizing backend. It is not security audited and is not meant for production use.
+fileExtensions rt
+writtenIn rust lean agda
+compilesTo assembly-language
+
+isOpenSource true
+influencedBy rust
+related guizo
+docs https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md
+fileType text
+repoStats
+ firstCommit 2026
+ newestCommit 2026
+ commits 1
+ committers 1
+ files 59151
+ mb 259
+ linesOfCode 1331133
+country United States
+
+example
+ #[total]
+ pub fn max(x: u8, y: u8) -> u8
+     ensures { result ≡ specs.larger x y }
+ {
+     if x < y { y } else { x }
+ }
+
+githubRepo https://github.com/anthropics/rattle
+ stars 33869
+ forks 2896
+ subscribers 249
+ created 2026
+ updated 2026
+ issues 465
+
+lineCommentToken //
+printToken println!
+stringToken "
