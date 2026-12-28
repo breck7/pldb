@@ -6,6 +6,7 @@ appeared 2026
 creators Rahul Chaube
 tags pl
 website https://www.blyx-lang.space/
+blog https://www.blyx-lang.space/articles
 spec https://github.com/Rahulchaube1/blyxxxx/blob/6f7426208f70fce2e040c177818363a29487847e/docs/spec/0.6.md
 latestVersion 0.6.0
 download https://www.blyx-lang.space/download
@@ -15,6 +16,8 @@ webRepl https://www.blyx-lang.space/play
 description An open-source programming language with a numerical bytecode interpreter, a WebAssembly playground, and an x86-64 native compiler.
 fileExtensions blyx
 writtenIn blyx
+compilesTo x86-64-isa rust wasm
+influencedBy rust python c
 
 isOpenSource true
 clocExtensions blyx
@@ -22,7 +25,14 @@ fileType text
 docs https://doc.blyx-lang.space/guide/language-reference
 rosettaCode https://rosettacode.org/wiki/Category:Blyx
 packageRepository https://nest.blyx-lang.space/
+centralPackageRepositoryCount 1
 proposals https://github.com/Rahulchaube1/blyxxxx/tree/blyx-main/RFC
+country Nepal
+antlr https://github.com/antlr/grammars-v4/tree/master/blyx
+discord https://discord.gg/ZPNWqNsvC
+forums https://www.blyx-lang.space/community
+youtubes https://www.youtube.com/@Blyx-Lang
+demoVideo https://www.youtube.com/watch?v=PFGiRk6V7tw
 
 repoStats
  firstCommit 2026
@@ -56,6 +66,7 @@ printToken println!
 stringToken "
 booleanTokens true false
 assignmentToken =
+includeToken use
 
 hasComments true
  // line comment
@@ -70,6 +81,9 @@ hasPrintDebugging true
  println!("hello");
 hasStrings true
  "hello world"
+hasMultilineStrings true
+ "line1
+ line2"
 hasEscapeCharacters true
  "line1\nline2"
 hasCharacters true
@@ -109,6 +123,7 @@ hasPatternMatching true
 hasAssignment true
 hasConstants true
  const MAX_ITEMS: i64 = 1024;
+hasGlobalScope true
 hasAssertStatements true
  assert_eq!(6 * 7, 42);
 hasOperators true
@@ -117,12 +132,24 @@ hasBinaryOperators true
 hasBitWiseOperators true
 hasInfixNotation true
 hasZeroBasedNumbering true
+hasLists true
+ let v = [10.0, 20.0, 30.0];
+hasBoundedCheckedArrays true
+hasSingleTypeArrays true
 hasTypeAnnotations true
+hasTypeAliases true
+ type Count = i64;
 hasTypeInference true
 hasStaticTyping true
 hasImports true
  use std::json;
+hasModules true
+hasExports true
+hasAccessModifiers true
+ pub fn answer() -> i64 { 42 }
 hasStandardLibrary true
+hasExplicitStandardLibrary true
+hasStatements true
 hasStatementTerminatorCharacter true
 hasExpressions true
 hasUnicodeIdentifiers true
@@ -136,6 +163,41 @@ canReadCommandLineArgs true
 canWriteToDisk true
  use std::fs;
  write_text("out.txt", "hello");
+supportsBreakpoints true
 hasSemanticIndentation false
+hasSinglePassParser false
 hasBuiltInRegex false
+hasRegularExpressionsSyntaxSugar false
 hasHereDocs false
+hasDynamicTyping false
+hasCaseInsensitiveIdentifiers false
+canUseQuestionMarksAsPartOfIdentifier false
+hasStringConcatOperator false
+hasGotos false
+hasSwitch false
+hasClasses false
+hasTryCatch false
+hasTernaryOperators false
+hasIncrementAndDecrementOperators false
+hasDefaultParameters false
+hasNamedArguments false
+hasArraySlicingSyntax false
+hasPipes false
+hasDecorators false
+hasLabels false
+hasFunctionOverloading false
+hasOperatorOverloading false
+hasVariadicFunctions false
+hasForEachLoops false
+hasDestructuring false
+hasVariableSubstitutionSyntax false
+hasSExpressions false
+hasPostfixNotation false
+hasNull false
+hasExplicitTypeCasting false
+hasAsyncAwait false
+hasPointers false
+hasAnonymousFunctions false
+
+domainName blyx-lang.space
+ registered 2026
