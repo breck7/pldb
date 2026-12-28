@@ -19,10 +19,10 @@ githubRepo https://github.com/mlajtos/fluent
 reference https://x.com/mlajtos_mu/status/2136783342255120800
 description Fluent is a small browser-based language for differentiable tensors and reactive programming. It reads left to right, using spacing and glued operators for grouping instead of operator-precedence tables, and comes with a playground IDE, an interactive tour, and a WebGPU tensor engine with a CPU fallback.
 isOpenSource true
-writtenIn typescript python
+writtenIn typescript
 fileType text
 fileExtensions fluent
-country Czech Republic
+country Slovakia
 
 repoStats
  firstCommit 2025
@@ -38,12 +38,20 @@ example
  1 + 2 * 3        ; 9
  1 + 2*3          ; 7
  
- ; Lists do math as one value.
+ ; Tensors do math as one value.
  [1, 2, 3] + 10   ; [11, 12, 13]
  
  ; Functions are lambdas.
- double: { x | x × 2 }
+ double: { x | x * 2 }
  double(21)       ; 42
+ 
+ ; Any function has a gradient.
+ ∇({ x | x^2 })(3)    ; 6
+ 
+ ; Values can be reactive: b follows a.
+ a: $2,
+ b: ${ a * 10 },
+ b                ; 20
 
 lineCommentToken ;
 hasComments true
@@ -59,9 +67,9 @@ hasIntegers true
 hasFloats true
  3.14
 hasFunctions true
- double: { x | x × 2 }
+ double: { x | x * 2 }
 hasAnonymousFunctions true
- { x | x × 2 }
+ { x | x * 2 }
 hasFirstClassFunctions true
  isFunction(√) = 1
 hasAssignment true
@@ -69,11 +77,11 @@ hasAssignment true
 hasOperators true
  1 + 2
 hasBinaryOperators true
- 3 × 4
+ 3 * 4
 hasInfixNotation true
- 3 × 4
+ 3 * 4
 hasLists true
- [1, 2, 3]
+ (1, "two", [3, 4])
 hasRangeOperators true
  0 ..< 10
 hasImports true
@@ -81,5 +89,50 @@ hasImports true
 hasStandardLibrary true
 hasZeroBasedNumbering true
  [10, 20, 30] _ 0
+hasExpressions true
+ 1 + 2
+hasScientificNotation true
+ 2.5e-3
+hasMultilineStrings true
+ "two
+ lines"
+hasStringConcatOperator true
+ "flu" ++ "ent"
+hasUnicodeIdentifiers true
+ θ: 3
+isCaseSensitive true
+hasDynamicTyping true
+hasDestructuring true
+ (a, b): (1, 2)
+hasMaps true
+ person: (name: "Ada", born: 1815),
+ person_(:born)
+hasConditionals true
+ cond(guard(1 > 2, { "a" }), { "b" })
+hasExceptions true
+ cond(try({ [1, 2] + [1, 2, 3] }), "caught")
+hasPipes true
+ [1, 4, 9] . √ . Σ
+hasMapFunctions true
+ (1, 2, 3) ' { x | x * 2 }
+hasFunctionComposition true
+ { x | x + 1 } ∘ { x | x * 2 }
+hasUserDefinedOperators true
+ (⊕): { a, b | a * 10 + b },
+ 1 ⊕ 2
+hasModules true
+ square: { x | x * x },
+ export(square)
+hasExports true
+ export(square)
 hasSemanticIndentation false
 hasStatementTerminatorCharacter false
+hasBooleans false
+hasNull false
+hasClasses false
+hasInheritance false
+hasStaticTyping false
+hasMultiLineComments false
+hasHexadecimals false
+hasBinaryNumbers false
+hasOctals false
