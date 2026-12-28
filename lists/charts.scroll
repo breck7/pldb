@@ -29,6 +29,10 @@ css
  .pldbChartSurface svg { display: block; width: 100%; height: auto; overflow: visible; }
  .pldbChartSurface svg text { pointer-events: none; }
  .pldbChartMark { cursor: pointer; }
+ .pldbRankScatterplot svg text.pldbChartToggleLabel {
+  pointer-events: auto;
+  cursor: pointer;
+ }
  .pldbChartTooltip {
   position: absolute;
   top: 0;

@@ -1535,6 +1535,7 @@ class Tables {
 
   get allLanguagesScatter() {
     const rows = this.pldb.map(row => ({
+      id: row.id,
       name: row.name,
       year: row.appeared,
       rank: row.rank

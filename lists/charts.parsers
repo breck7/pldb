@@ -113,32 +113,190 @@ rankScatterplotParser
          x: "${x}",
          y: "${y}",
          r: d => d.${y} <= 10 ? 4.2 : d.${y} <= 100 ? 3 : 1.7,
-         fill: d => d.${y} <= 10 ? "#f59e0b" : d.${y} <= 100 ? "#3b82f6" : "currentColor",
+         fill: d => d.${y} <= 10 ? "#3b82f6" : d.${y} <= 100 ? "#3b82f6" : "currentColor",
          fillOpacity: d => d.${y} <= 10 ? 0.95 : d.${y} <= 100 ? 0.78 : 0.24,
          stroke: d => d.${y} <= 10 ? "#ffffff" : "none",
          strokeWidth: d => d.${y} <= 10 ? 1.2 : 0,
          title: d => d.name + " · " + d.year + " · Rank #" + d.rank
        }),
-       ...[
-         {name: "JavaScript", dx: 8, dy: -3, anchor: "start"},
-         {name: "Java", dx: 8, dy: 10, anchor: "start"},
-         {name: "Python", dx: -8, dy: -4, anchor: "end"},
-         {name: "C", dx: -8, dy: -3, anchor: "end"},
-         {name: "C++", dx: -8, dy: 3, anchor: "end"}
-       ].map(l => Plot.text(data.filter(d => d.name === l.name), {
+       Plot.dot(data.filter(d => d.${x} >= 1950 && highlighted.has(d.id)), {
          x: "${x}",
          y: "${y}",
-         text: "name",
-         dx: l.dx,
-         dy: l.dy,
-         textAnchor: l.anchor,
-         fontSize: 11,
-         fontWeight: 650,
-         fill: "currentColor",
-         fillOpacity: 0.85
-       }))
+         r: 5.5,
+         fill: highlightColor,
+         fillOpacity: 1,
+         stroke: highlightColor,
+         strokeWidth: 1.5,
+         title: d => d.name + " · " + d.year + " · Rank #" + d.rank
+       }),
+       ...data.filter(d => d.${x} >= 1950 && highlighted.has(d.id)).map(d => {
+         const l = labelPlacements[d.name] || (d.${x} > 2012 ? {dx: -8, dy: -4, anchor: "end"} : {dx: 8, dy: -4, anchor: "start"})
+         return Plot.text([d], {
+           x: "${x}",
+           y: "${y}",
+           text: "name",
+           dx: l.dx,
+           dy: l.dy,
+           textAnchor: l.anchor,
+           fontSize: 11,
+           fontWeight: 650,
+           fill: highlightColor,
+           stroke: "var(--pldbPanel, transparent)",
+           strokeWidth: 3,
+           strokeLinejoin: "round"
+         })
+       })
      ]
    }`
+  }
+  buildInstance() {
+   const id = "chart" + this._getUid()
+   const width = Number(this.get("width") || 1000)
+   const height = Number(this.get("height") || 560)
+   return `<div id="${id}" class="pldbChart ${this.chartClass}">
+  <div class="pldbChartSurface"></div>
+  <div class="pldbChartTooltip" role="status" hidden></div>
+  </div><script>
+  {
+   const renderChart = () => {
+    const data = ${this.dataCode}
+    const root = document.getElementById("${id}")
+    const surface = root.querySelector(".pldbChartSurface")
+    const tip = root.querySelector(".pldbChartTooltip")
+    const defaultIds = ["javascript", "python", "c"]
+    const knownIds = new Map(data.map(d => [String(d.id).toLowerCase(), d.id]))
+    let highlighted = new Set()
+    const readHashIds = () => {
+     let raw = window.location.hash.slice(1)
+     try {
+      raw = decodeURIComponent(raw)
+     } catch (error) {}
+     const ids = raw.split(",").map(id => id.trim().toLowerCase()).filter(id => id)
+     if (!ids.length) return null
+     if (ids.length === 1 && !knownIds.has(ids[0])) {
+      const anchor = document.getElementById(raw.trim())
+      if (anchor && !root.contains(anchor)) return null
+     }
+     return ids.filter(id => knownIds.has(id)).map(id => knownIds.get(id))
+    }
+    const applyHash = () => {
+     const ids = readHashIds()
+     highlighted = new Set(ids === null ? defaultIds.filter(id => knownIds.has(id)) : ids)
+    }
+    const writeHash = () => {
+     const ids = Array.from(highlighted)
+     const url = ids.length ? window.location.pathname + window.location.search + "#" + ids.map(id => encodeURIComponent(id)).join(",") : window.location.pathname + window.location.search
+     window.history.replaceState(window.history.state, "", url)
+    }
+    const highlightColor = "darkred"
+    const labelPlacements = {
+     "JavaScript": {dx: 8, dy: -3, anchor: "start"},
+     "Python": {dx: -8, dy: -4, anchor: "end"},
+     "C": {dx: -8, dy: -3, anchor: "end"}
+    }
+    const chartWidth = ${width}
+    const chartHeight = ${height}
+    const marginTop = 28
+    const marginRight = 30
+    const marginBottom = 46
+    const marginLeft = 58
+    const plotted = data.filter(d => d.year >= 1950)
+    const maxRank = Math.max(...data.map(d => d.rank))
+    const xPos = year => marginLeft + (year - 1949) / (2031 - 1949) * (chartWidth - marginLeft - marginRight)
+    const yPos = rank => marginTop + (Math.sqrt(rank) - 1) / (Math.sqrt(maxRank) - 1) * (chartHeight - marginTop - marginBottom)
+    const moveTip = event => {
+     const rect = root.getBoundingClientRect()
+     const tipWidth = tip.offsetWidth
+     const tipHeight = tip.offsetHeight
+     let x = event.clientX - rect.left + 14
+     let y = event.clientY - rect.top - tipHeight - 10
+     if (x + tipWidth > rect.width - 8) x = event.clientX - rect.left - tipWidth - 14
+     if (y < 8) y = event.clientY - rect.top + 18
+     tip.style.transform = "translate(" + Math.max(8, x) + "px," + Math.max(8, y) + "px)"
+    }
+    const toggle = id => {
+     if (highlighted.has(id)) highlighted.delete(id)
+     else highlighted.add(id)
+     writeHash()
+     draw()
+    }
+    const nearest = (event, maxDistance) => {
+     const svg = surface.querySelector("svg")
+     if (!svg || !svg.getScreenCTM()) return null
+     const pt = svg.createSVGPoint()
+     pt.x = event.clientX
+     pt.y = event.clientY
+     const p = pt.matrixTransform(svg.getScreenCTM().inverse())
+     let best = null
+     let bestDistance = maxDistance
+     plotted.forEach(d => {
+      const distance = Math.hypot(xPos(d.year) - p.x, yPos(d.rank) - p.y)
+      if (distance < bestDistance || (distance === bestDistance && best && d.rank < best.rank)) {
+       best = d
+       bestDistance = distance
+      }
+     })
+     return best
+    }
+    const draw = () => {
+     const figure = Plot.plot(${this.plotOptions})
+     surface.replaceChildren(figure)
+     const svg = figure.querySelector("svg")
+     if (!svg) return
+     svg.style.cursor = "pointer"
+     svg.querySelectorAll("circle").forEach(el => {
+      const title = Array.from(el.children).find(child => child.tagName && child.tagName.toLowerCase() === "title")
+      if (!title) return
+      const tipText = title.textContent
+      title.remove()
+      el.classList.add("pldbChartMark")
+      el.addEventListener("pointerenter", event => {
+       tip.textContent = tipText
+       tip.hidden = false
+       moveTip(event)
+      })
+      el.addEventListener("pointermove", moveTip)
+      el.addEventListener("pointerleave", () => {
+       tip.hidden = true
+      })
+     })
+     const highlightedPoints = plotted.filter(d => highlighted.has(d.id))
+     svg.querySelectorAll("text").forEach(el => {
+      const candidates = highlightedPoints.filter(d => d.name === el.textContent)
+      if (!candidates.length) return
+      let box
+      try {
+       box = el.getBBox()
+      } catch (error) {
+       return
+      }
+      const lx = box.x + box.width / 2
+      const ly = box.y + box.height / 2
+      let owner = candidates[0]
+      candidates.forEach(d => {
+       if (Math.hypot(xPos(d.year) - lx, yPos(d.rank) - ly) < Math.hypot(xPos(owner.year) - lx, yPos(owner.rank) - ly)) owner = d
+      })
+      el.classList.add("pldbChartToggleLabel")
+      el.addEventListener("click", event => {
+       event.stopPropagation()
+       toggle(owner.id)
+      })
+     })
+     svg.addEventListener("click", event => {
+      const hit = nearest(event, 12)
+      if (hit) toggle(hit.id)
+     })
+    }
+    applyHash()
+    window.addEventListener("hashchange", () => {
+     applyHash()
+     draw()
+    })
+    draw()
+   }
+   renderChart()
+  }
+  </script>`
   }
 
 yearBarChartParser
