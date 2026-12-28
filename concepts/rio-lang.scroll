@@ -1,0 +1,69 @@
+../code/conceptPage.scroll
+
+id rio-lang
+name Rio Lang
+appeared 2026
+creators Gustavo Coimbra
+tags pl
+website https://gustavocoimbradev.github.io/rio/
+webRepl https://gustavocoimbradev.github.io/rio/playground/
+docs https://gustavocoimbradev.github.io/rio/docs/
+description Rio is a small declarative language for personal apps, made to be written by AI assistants. One file describes the records, calculations and screens of an app, and it runs in its own window with encrypted local data. Field types are inferred from names and use. Apps can be exported to Windows, Linux and the web.
+fileExtensions rio
+fileType text
+writtenIn rust
+latestVersion 0.8.0
+releaseNotes https://github.com/gustavocoimbradev/rio/releases
+
+isOpenSource true
+
+example
+ app "My Clients"
+   currency: USD
+ 
+ data client
+   name, phone, value
+   stage: Lead, Talking, Won
+ 
+ screen "Pipeline"
+   number: "Won", sum(client.value where stage == Won)
+   board: client(name, value) by stage
+ 
+ screen "Clients"
+   table: client(name, phone, stage)
+   search: name
+
+githubRepo https://github.com/gustavocoimbradev/rio
+
+keywords app data total state function action every start route theme style screen if else for in while break continue return try otherwise add delete show stop go open log and or not where by sort limit
+stringToken "
+assignmentToken =
+booleanTokens yes no
+
+hasComments false
+hasSemanticIndentation true
+hasStrings true
+ "Hello"
+hasBooleans true
+ yes
+hasAssignment true
+ total = 0
+hasFunctions true
+ function double(x)
+   return x * 2
+hasConditionals true
+ if total >= 500
+   return 0.1
+hasWhileLoops true
+ while x > 0
+   x -= 1
+hasForEachLoops true
+ for item in list
+   total += item
+hasBreak true
+hasContinue true
+hasLists true
+ [1, 2, 3]
+hasZeroBasedNumbering true
+ list[0]
+hasTypeInference true
