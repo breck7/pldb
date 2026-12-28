@@ -1,18 +1,18 @@
 ../code/conceptPage.scroll
 
 id rio-lang
-name Rio Lang
+name rio lang
 appeared 2026
 creators Gustavo Coimbra
 tags pl
-website https://gustavocoimbradev.github.io/rio/
-webRepl https://gustavocoimbradev.github.io/rio/playground/
-docs https://gustavocoimbradev.github.io/rio/docs/
-description Rio is a small declarative language for personal apps, made to be written by AI assistants. One file describes the records, calculations and screens of an app, and it runs in its own window with encrypted local data. Field types are inferred from names and use. Apps can be exported to Windows, Linux and the web.
+website https://riolang.org/
+webRepl https://riolang.org/playground/
+docs https://riolang.org/docs/
+description rio is a small declarative language for personal apps, made to be written by AI assistants. One file describes the records, calculations and screens of an app, and it runs in its own window with encrypted local data. Field types are inferred from names and use. Apps can be exported to Windows, Linux and the web.
 fileExtensions rio
 fileType text
 writtenIn rust
-latestVersion 0.8.0
+latestVersion 0.9.0
 releaseNotes https://github.com/gustavocoimbradev/rio/releases
 
 isOpenSource true
