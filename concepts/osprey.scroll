@@ -1,0 +1,58 @@
+../code/conceptPage.scroll
+
+id osprey
+name Osprey
+appeared 2025
+creators Christian Findlay
+tags pl
+website https://www.ospreylang.dev/
+blog https://www.ospreylang.dev/blog/
+latestVersion v0.51.2
+releaseNotes https://github.com/Nimblesite/osprey/releases/tag/v0.51.2
+webRepl https://www.ospreylang.dev/playground/
+lab Nimblesite
+description Osprey is a functional programming language with inferred types and checked algebraic effects. It compiles ahead of time to native code through LLVM and also targets WebAssembly. It offers several syntax flavors, including ML-like and Python-like syntax, and its memory backend can be chosen per build.
+fileExtensions osp
+writtenIn rust c
+compilesTo llvmir wasm
+
+isOpenSource true
+docs https://www.ospreylang.dev/docs/
+fileType text
+packageRepository https://packages.ospreylang.dev/
+country Australia
+reference https://github.com/Nimblesite/osprey/discussions/12
+
+discord https://discord.gg/VvFk7kuBNE
+example
+ effect Files { write: fn(string, string) -> Result<int, string> }
+ effect Log { info: fn(string) -> Unit }
+ 
+ // Deep in the app: no disk or logger is passed in.
+ fn writeLock(lock) = match perform Files.write("osprey.lock", lock) {
+     Success _ => "installed"
+     Error { message: message } => "rolled back: ${message}"
+ }
+ fn install(name) = {
+     perform Log.info("resolving ${name}")
+     writeLock("${name} = 2")
+ }
+ 
+ // The app's edge picks the real disk and logger, once.
+ let shipped = {
+     handle Files { write path text => writeFile(path, text) }
+     handle Log { info text => print("log: ${text}") }
+     install("serde")
+ }
+ print(shipped)
+
+githubRepo https://github.com/Nimblesite/osprey
+ stars 99
+ forks 8
+ subscribers 0
+ created 2025
+ updated 2026
+ description A modern functional programming language designed for elegance, safety, and performance. Written in Rust, outputs to LLVM.
+ issues 300
+
+lineCommentToken //
