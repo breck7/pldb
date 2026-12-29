@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id miser
+name Miser
+appeared 2026
+creators Robert Smith
+tags pl
+website https://github.com/coalton-lang/miser
+latestVersion v0.6.0
+releaseNotes https://github.com/coalton-lang/miser/releases/tag/v0.6.0
+download https://github.com/coalton-lang/miser/releases
+description Miser is a cross-platform implementation of ANSI Common Lisp designed for small disk and memory usage. It compiles Common Lisp to a compact, portable bytecode that runs on a virtual machine written in C, and its built-in tree shaking can produce a Hello World executable of about 1 MiB. It runs on Windows, macOS, and Linux and is distributed under the MIT license.
+fileExtensions lisp
+writtenIn common-lisp c
+
+isOpenSource true
+related common-lisp sbcl clisp
+docs https://github.com/coalton-lang/miser/blob/main/docs/manual.md
+fileType text
+reference https://www.stylewarning.com/posts/miser/
+reference https://lobste.rs/s/ya5mq2/miser_economical_common_lisp
+reference https://www.reddit.com/r/lisp/comments/1yjhkuh/miser_an_economical_common_lisp/
+
+example
+ (defun main () (write-line "Hello, world!"))
+ (miser-exe:save-executable "hello" :toplevel 'main :level 3)
+
+githubRepo https://github.com/coalton-lang/miser
+ stars 134
+ forks 11
+ subscribers 4
+ created 2026
+ updated 2026
+ description An economical implementation of ANSI Common Lisp.
+ issues 52
+
+lineCommentToken ;
