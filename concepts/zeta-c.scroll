@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id zeta-c
+name Zeta-C
+appeared 1983
+creators Scott L. Burson
+tags pl
+download https://www.bitsavers.org/bits/TI/Explorer/zeta-c/ZETA-C-PD.tgz
+lab ZETA-SOFT, Ltd.
+description Zeta-C is an implementation of C for Lisp machines, including the Symbolics 3600, LMI Lambda, and TI Explorer. Written by Scott L. Burson, it integrates C into the Lisp Machine environment, with incremental compilation and automatic checking of array bounds and pointers. Its author released the source code into the public domain in 2003.
+fileExtensions c
+writtenIn lisp-machine-lisp
+
+isPublicDomain true
+isOpenSource true
+implementationOf c
+related symbolics-c
+fileType text
+reference https://www.bitsavers.org/bits/TI/Explorer/zeta-c/
+reference https://www.bitsavers.org/bits/TI/Explorer/zeta-c/ZETA-C-PD_releaseMail.txt
+reference https://news.ycombinator.com/item?id=22323333
+reference https://news.ycombinator.com/item?id=7881065
+
+example
+ void
+ draw_line(x1, y1, x2, y2)
+ float x1, y1, x2, y2;
+ {
+      int x1i, y1i, x2i, y2i;
+      x1i = x1 + origin.x; y1i = origin.y - y1;
+      x2i = x2 + origin.x; y2i = origin.y - y2;
+ #lisp
+      (global:send |window| :draw-line |x1i| |y1i| |x2i| |y2i| tv:alu-xor ())
+ #endlisp
+ }

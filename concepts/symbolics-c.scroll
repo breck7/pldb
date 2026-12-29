@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id symbolics-c
+name Symbolics C
+appeared 1985
+tags pl
+lab Symbolics, Inc.
+description Symbolics C is Symbolics' implementation of C for its Lisp machines, fully integrated with the Genera operating system. Written in Lisp, it supports incremental compilation from the editor, a source-level debugger, and a Dynamic C Listener. The Genera 8 user's guide describes it as conforming to the draft ANSI C standard.
+fileExtensions c
+writtenIn lisp
+
+implementationOf c
+related zeta-c
+docs https://www.bitsavers.org/pdf/symbolics/software/genera_8/User_s_Guide_to_Symbolics_C.pdf
+fileType text
+country United States
+reference https://archive.org/details/bitsavers_symbolicssGuidetoSymbolicsC_543959
+reference https://archive.org/details/bitsavers_symbolicssseNotesforSymbolicsC1.1_96298
+reference https://www.symbolics.biz/genera.html
+reference https://cl-pdx.com/comp.lang.lisp/2001/may/63863.html
+
+example
+ /*-*- Mode: C; Package: C-USER -*- */
+ 
+ void revarray()
+ {
+   #define ASIZE 10
+ 
+   int a[ASIZE], i;
+ 
+   extern lispobj listarray(int a[], int count);
+   lisp "global:reverse" lispobj reverse(lispobj list);
+   lisp "global:print" void print(lispobj anyobj);
+ 
+   for (i = 0; i < 10; i++) a[i] = i;
+   print(reverse(listarray(a, ASIZE)));
+ }
