@@ -11,10 +11,6 @@ description Toit is a modern high-level language designed specifically for micro
 fileExtensions toit
 
 docs https://docs.toit.io/language
-
-discord https://chat.toit.io
-subreddit https://www.reddit.com/r/toitlang/
-
 repoStats
  firstCommit 2021
  newestCommit 2026
@@ -24,6 +20,8 @@ repoStats
  files 4528
  linesOfCode 559193
 
+discord https://chat.toit.io
+subreddit https://www.reddit.com/r/toitlang/
 example
  hi:
    print "Hello World!"
@@ -36,13 +34,13 @@ example
    greet "Kasper"
 
 githubRepo https://github.com/toitlang/toit
- stars 1524
+ stars 1525
  forks 96
  subscribers 21
  created 2021
  updated 2026
  description Program your microcontrollers in a fast and robust high-level language.
- issues 450
+ issues 395
 
 lineCommentToken //
 

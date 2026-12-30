@@ -42,14 +42,14 @@ example
    def max(self, rhs: Self) -> Self:
      return (self >= rhs).select(self, rhs)
 
-githubRepo https://github.com/modularml/mojo
- stars 30325
- forks 3304
+githubRepo https://github.com/modular/modular
+ stars 30341
+ forks 3306
  subscribers 270
  created 2023
  updated 2026
  description The Modular Platform (includes MAX & Mojo)
- issues 1272
+ issues 1295
 
 lineCommentToken #
 

@@ -40,15 +40,15 @@ example
    io.println("hello, friend!")
  }
 
-githubRepo https://github.com/lpil/gleam
+githubRepo https://github.com/gleam-lang/gleam
  firstCommit 2016
- stars 22150
- forks 1053
- subscribers 86
+ stars 22165
+ forks 1055
+ subscribers 85
  created 2016
  updated 2026
  description ⭐️ A friendly language for building type-safe, scalable systems!
- issues 237
+ issues 236
 
 hasImports true
  import gleam/io

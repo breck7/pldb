@@ -35,13 +35,13 @@ example
    # Note that this will overflow the maximum value of a number in Bend
    return Sum(1, 1_000_000)
 
-githubRepo https://github.com/HigherOrderCO/Bend
- stars 26475
- forks 874
- subscribers 110
+githubRepo https://github.com/bendlang/bend
+ stars 26551
+ forks 875
+ subscribers 111
  created 2023
  updated 2026
  description Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh
- issues 300
+ issues 309
 
 wikipedia https://en.wikipedia.org/wiki/Bend_(programming_language)

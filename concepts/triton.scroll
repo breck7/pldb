@@ -43,12 +43,12 @@ example
     y = load(Y + idx, mask=mask)
     store(Z + idx, x + y, mask=mask)
 
-githubRepo https://github.com/openai/triton
+githubRepo https://github.com/triton-lang/triton
  firstCommit 2021
- stars 20820
- forks 3554
- subscribers 200
+ stars 20843
+ forks 3578
+ subscribers 199
  created 2014
  updated 2026
  description Development repository for the Triton language and compiler
- issues 1585
+ issues 1601

@@ -16,9 +16,6 @@ compilesTo wasm x86-64-isa arm
 isOpenSource true
 docs https://github.com/anomalyco/blood/tree/dev/docs/guide
 fileType text
-
-discord https://discord.gg/blood-lang
-
 repoStats
  firstCommit 2026
  newestCommit 2026
@@ -28,6 +25,7 @@ repoStats
  files 7598
  linesOfCode 4660096
 
+discord https://discord.gg/blood-lang
 example
  namespace hello
  
@@ -44,13 +42,13 @@ example
  }
 
 githubRepo https://github.com/anomalyco/blood
- stars 11756
- forks 428
- subscribers 83
+ stars 28492
+ forks 1389
+ subscribers 160
  created 2026
  updated 2026
  description A stupidly fast language for building anything.
- issues 2297
+ issues 4231
 
 lineCommentToken //
 booleanTokens true false

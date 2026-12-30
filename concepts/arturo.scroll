@@ -15,9 +15,6 @@ isOpenSource true
 related rebol forth logo ruby haskell d smalltalk tcl lisp
 clocExtensions art
 docs https://arturo-lang.io/documentation/
-
-discord https://discord.gg/YdVK2CB
-
 repoStats
  firstCommit 2019
  newestCommit 2026
@@ -27,6 +24,7 @@ repoStats
  files 1223
  linesOfCode 750532
 
+discord https://discord.gg/YdVK2CB
 example
  factorial: function [n][
      switch n > 0 -> n * factorial n-1
@@ -37,13 +35,13 @@ example
      print ["Factorial of" x "=" factorial x]
 
 githubRepo https://github.com/arturo-lang/arturo
- stars 903
+ stars 904
  forks 41
  subscribers 19
  created 2019
  updated 2026
  description Simple, expressive & portable programming language for efficient scripting
- issues 336
+ issues 356
 
 lineCommentToken ;
 printToken print

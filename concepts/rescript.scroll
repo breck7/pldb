@@ -43,14 +43,14 @@ leachim6 ReScript
  example
   Js.log("Hello World")
 
-githubRepo https://github.com/rescript-lang/rescript-compiler
- stars 7497
- forks 486
+githubRepo https://github.com/rescript-lang/rescript
+ stars 7496
+ forks 485
  subscribers 113
  created 2016
  updated 2026
  description ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.
- issues 199
+ issues 197
 
 lineCommentToken //
 printToken Js.log

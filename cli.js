@@ -57,13 +57,14 @@ class PLDBCli extends ScrollSetCLI {
     return rows
   }
 
-  async crawlGitHubCommand() {
-    // Todo: figuring out best repo orgnization for crawlers.
-    // Note: this currently assumes you have crawlers project installed separateely.
-    const { GitHubImporter } = require("../crawlers/github.com/GitHub.js")
-    const importer = new GitHubImporter(this)
-    await importer.fetchAllRepoDataCommand()
-    await importer.writeAllRepoDataCommand()
+  async crawlGitHubCommand(id) {
+    const { crawlGitHub } = require("./code/crawlGitHub.js")
+    try {
+      await crawlGitHub({ baseFolder: this.baseFolder, conceptsFolder: this.conceptsFolder, id })
+    } catch (error) {
+      console.error(error.message || error)
+      process.exitCode = 1
+    }
   }
 
   async crawlWikipediaCommand(id) {

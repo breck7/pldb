@@ -31,7 +31,7 @@ example
  // operation that dereferences a pointer.
  %3 = cir.load deref %0 : cir.ptr <!cir.ptr<i32>>
 
-githubRepo https://github.com/facebookincubator/clangir
+githubRepo https://github.com/facebookarchive/clangir
  firstCommit 2001
  stars 154
  forks 5
