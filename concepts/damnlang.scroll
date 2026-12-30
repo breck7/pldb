@@ -1,0 +1,59 @@
+../code/conceptPage.scroll
+
+id damnlang
+name Damn
+appeared 2026
+creators Steve Tran
+tags pl
+website https://damnlang.org
+webRepl https://damnlang.org/play/
+latestVersion v0.7.0
+description One programming language for every platform. An app, a game, a command-line tool or a service is written once and compiled to each platform's own technology: native code through Rust and LLVM, JavaScript and the DOM or WebAssembly with WebGPU for the web, Flutter, SwiftUI and Jetpack Compose for phones, and Arduino C++ for boards. Made to be written by AI coding agents as well as people. Formerly called Elysium.
+fileExtensions dn dnx
+writtenIn rust javascript dart
+compilesTo rust javascript wasm dart swift kotlin cpp
+influencedBy swift kotlin rust typescript
+docs https://damnlang.org/guide/
+releaseNotes https://damnlang.org/changelog.html
+isOpenSource true
+githubRepo https://github.com/imstevetran/damn
+
+lineCommentToken //
+
+example
+ enum Shape { Circle(r: Float), Square(side: Float) }
+
+ func area(s: Shape) -> Float {
+     match s {
+         case Circle(r) => 3.14 * r * r
+         case Square(side) => side * side
+     }
+ }
+
+ func main() {
+     print(area(Square(2.0)))
+ }
+
+hasAssignment true
+hasBooleans true
+hasComments true
+hasConditionals true
+hasEnums true
+hasExceptions true
+hasFloats true
+hasFunctions true
+hasImports true
+hasIntegers true
+hasLineComments true
+hasLists true
+hasPatternMatching true
+hasPrintDebugging true
+hasStandardLibrary true
+hasStrings true
+hasClasses true
+hasInterfaces true
+hasWhileLoops true
+hasForLoops true
+hasTypeInference true
+hasNull true
+ nil
