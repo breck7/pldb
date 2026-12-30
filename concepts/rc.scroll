@@ -23,7 +23,7 @@ hasComments true
  # A comment
 hasSemanticIndentation false
 
-wikipedia https://en.wikipedia.org/wiki/Rc
+wikipedia https://en.wikipedia.org/wiki/Rc_(Unix_shell)
  example
   a |[2] b    # pipe only standard error of a to b — in Bourne shell as a 3>&2 2>&1 >&3 | b
   a <>b       # opens b as a's standard input and standard output
