@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id gpucc
+name gpucc
+appeared 2026
+creators Kristian Klemon
+tags compiler
+website https://github.com/kklemon/gpucc
+description gpucc is an experimental C99 and GNU-C compiler written in CUDA that runs its compilation pipeline on an NVIDIA GPU. It outputs x86-64 ELF64 object files. It is an early-stage proof of concept and is not intended for production builds.
+writtenIn cuda
+compilesTo elf
+
+isOpenSource true
+inputLanguages c
+related gcc clang
+docs https://github.com/kklemon/gpucc/blob/master/docs/architecture.md
+reference https://x.com/swarogan/status/2137819459364553121
+
+example
+ # Build gpucc (auto-detects your GPU architecture via nvidia-smi)
+ make -j$(nproc)
+ 
+ # Compile and link a C program directly
+ ./build/gpucc hello.c -o hello && ./hello
+ 
+ # Compile a multi-file project into .o files with per-stage GPU profiling
+ ./build/gpucc --profile --outdir /tmp/objs -Iinclude src/*.c
+
+githubRepo https://github.com/kklemon/gpucc
+ stars 660
+ forks 40
+ subscribers 5
+ created 2026
+ updated 2026
+ description An experimental fully GPU-based C compiler.
+ issues 10
