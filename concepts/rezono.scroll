@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id rezono
+name Rezono
+appeared 2026
+creators Vleer Doing
+tags pl
+website https://rezono.org/
+description Rezono is an exact rule language that computes what follows from facts and what changes under an assumption. Its rules have Datalog semantics, including recursion, negation and counting, and use exact numbers and units. Every value is known, unknown, not applicable or invalid. Each result comes with a proof that an independent checker can verify, and the incremental engine updates only the results affected by a change.
+fileExtensions rezono
+writtenIn rust python
+
+isOpenSource true
+related datalog catala
+docs https://code.rezono.org/blob/docs/tutorial.md
+fileType text
+
+example
+ rezono 1
+ pack learn
+ 
+ -- A kind names a thing that facts describe; each slot holds one of its values.
+ kind Host
+   memory: Int
+ 
+ -- A derived value is never recorded: a rule computes it from the slots.
+ -- When the memory of a host is unknown, its double is unknown as well.
+ extend Host
+   derived double_memory: Int
+     definition twice when true then memory + memory
+
+gitRepo https://code.rezono.org/rezono.git
+
+lineCommentToken --
