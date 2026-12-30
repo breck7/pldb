@@ -13,6 +13,7 @@ dblp https://dblp.org/search?q=GQL+graph+query+language
  hits 0
  publications
   year|title|doi|url
+lab ISO/IEC JTC 1
 description GQL (Graph Query Language) is a declarative, standardized query language for property graphs, published as ISO/IEC 39075:2024 on April 12, 2024. It is the first new ISO database query language standard since SQL was standardized in 1987. GQL queries property graphs by matching ASCII-art style node and edge patterns and supports both read and write operations on graph data.
 
 influencedBy sql cypher gsql pgql sparql

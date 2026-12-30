@@ -3,10 +3,11 @@
 id bam-format
 name Binary Alignment Map
 appeared 2009
+creators Heng Li and Bob Handsaker and Alec Wysoker and Tim Fennell and Jue Ruan and Nils Homer and Gabor Marth and Gonçalo Abecasis and Richard M. Durbin
 tags binaryDataFormat
 aka BAM
 description BAM is the compressed binary representation of SAM (Sequence Alignment Map). BAM is in compressed BGZF format.
-lab Samtools
+lab Samtools && 1000 Genomes Project
 
 fileType binary
 country Various
