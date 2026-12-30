@@ -1,0 +1,55 @@
+../code/conceptPage.scroll
+
+id muro
+name Muro
+appeared 2026
+creators Ricardo Corral-Corral
+tags pl
+website https://muro-lang.dev/
+download https://github.com/murolang/muro/releases
+releaseNotes https://github.com/murolang/muro/blob/main/CHANGELOG.md
+description Muro is a statically typed programming language with explicit dependent types for writing programs together with proofs. Proofs are separate evidence: the checker verifies them and they are erased before the program is compiled. Muro also checks protocols between processes, using session types, choreographies, and temporal properties.
+fileExtensions muro
+writtenIn elixir
+compilesTo elixir c rust zig go javascript python haskell v cobol bend
+
+isOpenSource true
+docs https://muro-lang.dev/docs
+fileType text
+
+example
+ -- Addition on natural numbers.
+ def plus : run Π (n : Nat) → Π (m : Nat) → Nat :=
+   λ (n : Nat) → λ (m : Nat) →
+     match n motive (λ _ → Nat)
+       | 0 => m
+       | suc np => suc(plus np m)
+ 
+ -- Proof by induction. The checker verifies this proof and erases it.
+ def plus-right-zero : evidence Π (n : Nat) → {plus n 0 ≡ n : Nat} :=
+   λ (n : Nat) →
+     match n motive (λ (i : Nat) → {plus i 0 ≡ i : Nat})
+       | 0 => refl
+       | suc n1 =>
+           rewrite (plus-right-zero n1)
+             motive (λ z → {suc z ≡ suc n1 : Nat})
+           in refl
+
+githubRepo https://github.com/murolang/muro
+
+lineCommentToken --
+
+hasStaticTyping true
+hasTypeInference false
+hasDependentTypes true
+hasAlgebraicTypes true
+hasPatternMatching true
+hasFunctions true
+hasAnonymousFunctions true
+hasLists true
+hasStreams true
+hasImports true
+hasStandardLibrary true
+hasComments true
+hasLineComments true
+hasTypedHoles true
