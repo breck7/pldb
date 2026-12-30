@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id dyalect
+name Dyalect
+appeared 2019
+tags pl
+website https://github.com/vorov2/dyalect
+description Dyalect is a dynamic programming language for .NET platform.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ func fib(n) {
+     func fib(a = 0, b = 1, c) {
+         return a when c is 0
+         fib(b, a + b, c - 1)
+     }
+     fib(c: n)
+ }
+ 
+ //Calculate the n-th fibonacci number
+ fib(50)
+
+githubRepo https://github.com/vorov2/dyalect
+ stars 79
+ forks 6
+ subscribers 6
+ created 2019
+ updated 2025
+ description Dyalect is a dynamic programming language for .NET.
+ issues 4

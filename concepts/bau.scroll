@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id bau
+name Bau
+appeared 2024
+creators Thomas Mueller
+tags pl
+website https://thomasmueller.github.io/bau-lang/
+description Bau is a simple, concise, safe, powerful and fast programming language. Features: Easy to learn; Concise syntax; Memory-safe; Statically typed; Fast compilation and execution (transpiles to C).
+writtenIn java
+
+isOpenSource true
+
+example
+ fun fibonacci(n int) int
+     if n<3
+         ret 1
+     else
+         ret fibonacci(n-1) + fibonacci(n-2)
+ 
+ println(fibonacci(10))
+
+githubRepo https://github.com/thomasmueller/bau-lang
+ stars 80
+ forks 4
+ subscribers 3
+ created 2024
+ updated 2026
+ description Bau is a simple, concise, safe, powerful and fast programming language.
+ issues 0

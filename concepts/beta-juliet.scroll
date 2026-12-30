@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id beta-juliet
+name β-Juliet
+appeared 2001
+tags pl
+website https://catseye.tc/node/beta-Juliet
+description β-Juliet is a fairly minimal event-oriented language.
+writtenIn c
+
+example
+ // Description of a burglar alarm in beta-Juliet (v1.0 or v2.0)
+ 
+ event WindowSwitchBroken,
+   causes Alarm;
+ 
+ event MotionDetectorTriggered,
+   causes Alarm;
+ 
+ event Alarm,
+   causes Alarm.
+
+githubRepo https://github.com/catseye/beta-Juliet
+ stars 5
+ forks 1
+ subscribers 2
+ created 2012
+ updated 2023
+ description MIRROR of https://codeberg.org/catseye/beta-Juliet : A minimal event-oriented language
+ issues 2

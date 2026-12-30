@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id zang
+name Zang
+appeared 2023
+tags pl
+website https://github.com/cmspeedrunner/Zang
+description Zang is a dynamically typed high level programming language.
+writtenIn python
+
+example
+ let x = read(">")
+ writeln(x)
+ let x = read_int(">")
+ writeln(x+x)
+
+githubRepo https://github.com/cmspeedrunner/Zang
+ stars 35
+ forks 3
+ subscribers 2
+ created 2023
+ updated 2023
+ description Zang is a dynamically typed high level programming language.
+ issues 3

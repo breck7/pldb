@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id xlisp
+name xlisp
+appeared 1983
+creators David Betz
+tags pl
+website https://github.com/dbetz/xlisp
+description XLISP - an object-oriented LISP
+writtenIn c
+
+isOpenSource true
+
+example
+ (define (fact n)
+   (let loop ((n n))
+     (if (= n 1)
+       1
+       (* n (loop (- n 1))))))
+
+githubRepo https://github.com/dbetz/xlisp
+ stars 49
+ forks 18
+ subscribers 7
+ created 2017
+ updated 2024
+ description XLISP - an object-oriented LISP
+ issues 4

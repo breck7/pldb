@@ -1,0 +1,40 @@
+../code/conceptPage.scroll
+
+id bleach
+name Bleach
+appeared 2024
+creators Victor Miguel de Morais Costa
+tags pl
+website https://vmmc2.github.io/Bleach-Docs/
+description Bleach: a programming language aimed for teaching introductory 'Compilers' courses.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ Bleach/
+ ├─ src/                              # C++17 interpreter source (single translation unit, main.cpp)
+ │  ├─ lexer/                         # Scanner
+ │  ├─ parser/                        # Recursive-descent parser
+ │  ├─ resolver/                      # Static resolver (variable binding, error checks)
+ │  ├─ interpreter/                   # Tree-walk evaluator and runtime
+ │  ├─ error/                         # Error types
+ │  ├─ utils/                         # Shared runtime data structures
+ │  └─ Makefile                       # Builds the `BleachInterpreter` executable
+ ├─ scripts/                          # Build/run/clean/test entry points (see Installation)
+ ├─ tests/                            # 44-case test suite + 11 algorithm/data-structure programs
+ │  ├─ valid_bleach_programs/         # .bch test inputs (expressions, native_functions, statements)
+ │  ├─ valid_bleach_programs_output/  # Expected stdout for each test input
+ │  └─ algorithms_and_data_structures/ # Larger .bch programs (sorting, search, graph algorithms, etc.)
+ ├─ Dockerfile                        # Reproducible build/run environment (see Installation)
+ ├─ LICENSE                           # MIT License
+ └─ README.md                         # This file
+
+githubRepo https://github.com/vmmc2/Bleach
+ stars 35
+ forks 2
+ subscribers 1
+ created 2024
+ updated 2026
+ description The implementation of my undergraduate thesis: "Bleach: A programming language aimed for teaching Compilers."
+ issues 0

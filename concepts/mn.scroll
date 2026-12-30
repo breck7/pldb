@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id mn
+name Mn
+appeared 2021
+creators Fabio Cevasco
+tags pl
+website https://github.com/h3rald/mn
+description A truly minimal concatenative programming language.
+
+isOpenSource true
+
+example
+ #!/usr/bin/env bash
+ 
+ nim c -d:release --opt:size --gc:orc --deepcopy:on mn
+
+githubRepo https://github.com/h3rald/mn
+ stars 30
+ forks 1
+ subscribers 3
+ created 2021
+ updated 2026
+ description A truly minimal concatenative programming language
+ issues 0

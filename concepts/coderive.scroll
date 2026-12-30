@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id coderive
+name Coderive
+appeared 2025
+tags pl
+website https://coderive-lang.github.io/Coderive/
+description Coderive is a modern multiparadigm programming language that tries to make a loop even with a stagerring 1 quintillion range in O(1) by analyzing its structure and converting it into a formula and technically flattening the loop if it doesn't have a side-effect.
+writtenIn java
+
+isOpenSource true
+
+example
+ let age: int = 20
+ fin role: text = "admin"
+ 
+ if all[age >= 18, role == "admin"|"owner"] {
+     out("Access granted for {role}")
+ } else if age >= 16 {
+     out("Almost there")
+ }
+
+githubRepo https://github.com/coderive-lang/Coderive
+ stars 27
+ forks 1
+ subscribers 3
+ created 2025
+ updated 2026
+ description A modern general programming language implemented in Java. Offering fast array handling while coding in imperative syntax.
+ issues 0

@@ -1,0 +1,49 @@
+../code/conceptPage.scroll
+
+id quil
+name Quil
+appeared 2019
+tags pl
+website https://quil-lang.github.io/
+description A Portable Quantum Instruction Language.
+
+isOpenSource true
+
+example
+ @aside{This document is in @emph{DRAFT STATUS} and is for review
+ purposes only. It is being developed by the @link[:target
+ "https://github.com/quil-lang/"]{Quil-Lang group} on GitHub.}
+ 
+ @section[:title "Preamble"]
+ 
+ @subsection[:title "An Introduction to Quil"]
+ 
+ @p{This is the language specification for Quil, a language for hybrid
+ classical/quantum computations.}
+ 
+ @p{Quil is an instruction-based language; each line of a Quil program
+ generally corresponds to a single, discrete action. Despite its
+ resemblance, Quil is @emph{not} an assembly language.}
+ 
+ @aside{An @emph{assembly language} is a textual format for the machine
+ code of a specific computer architecture. Quil is not that, and may be
+ used for a variety of quantum computer architectures.}
+ 
+ @p{This is an example Quil program that simulates a coin flip:
+ 
+ @clist{
+ DECLARE ro BIT[1]
+ H 0
+ MEASURE 0 ro[0]
+ }
+ 
+ Here, we can see the use of both classical data and quantum data. The
+
+githubRepo https://github.com/quil-lang/quil
+ stars 130
+ forks 22
+ subscribers 14
+ created 2019
+ updated 2026
+ description Specification of Quil: A Practical Quantum Instruction Set Architecture
+ issues 29

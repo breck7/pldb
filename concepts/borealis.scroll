@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id borealis
+name Borealis
+appeared 2021
+tags pl
+website https://github.com/Usbac/borealis
+description Borealis is a small, elegant and consistent scripting language. Includes a C-like syntax that's easy to implement.
+writtenIn c
+
+isOpenSource true
+
+example
+ foo == bar; # Compare as numbers
+ foo eq bar; # Compare as strings
+ foo + bar; # Addition
+ foo ^ bar; # Concatenation
+ foo << bar; # Function call and assignation
+
+githubRepo https://github.com/Usbac/borealis
+ stars 33
+ forks 1
+ subscribers 1
+ created 2021
+ updated 2023
+ description The elegant and consistent programming language.
+ issues 1

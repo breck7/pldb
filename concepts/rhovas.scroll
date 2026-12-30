@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id rhovas
+name Rhovas
+appeared 2020
+tags pl
+website https://github.com/Rhovas/Compiler
+description Rhovas is a programming language for API design and enforcement. Using Rhovas, developers can better express the contracts and intention of their code to help create correct, maintainable software.
+writtenIn kotlin
+
+isOpenSource true
+
+example
+ func iterFactorial(num: Integer): Integer {
+     require num >= 0;
+     var result = 1;
+     for (val i in range(2, num, :incl)) {
+         result = result * i;
+     }
+     return result;
+ }
+ 
+ assert iterFactorial(0) == 1;
+ assert iterFactorial(1) == 1;
+ assert iterFactorial(5) == 120;
+ assert iterFactorial(10) == 3628800;
+ assert iterFactorial(20) == 2432902008176640000;
+ 
+ func recFactorial(num: Integer): Integer {
+     require num >= 0;
+     match {
+         num == 0: return 1;
+         else: return num * recFactorial(num - 1);
+     }
+ }
+ 
+ assert recFactorial(0) == 1;
+ assert recFactorial(1) == 1;
+ assert recFactorial(5) == 120;
+ assert recFactorial(10) == 3628800;
+ assert recFactorial(20) == 2432902008176640000;
+
+githubRepo https://github.com/Rhovas/Interpreter
+ stars 38
+ forks 3
+ subscribers 1
+ created 2020
+ updated 2026
+ description The interpreter for Rhovas, a programming language for API design and enforcement.
+ issues 7

@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id bait
+name Bait
+appeared 2023
+tags pl
+website https://github.com/tiabeast/bait
+description Bait is a compiled general purpose programming language with a simple syntax but still powerful feature set and standard library for building reliable software.
+
+isOpenSource true
+
+example
+ fun main() {
+     println('hello world')
+ }
+
+githubRepo https://github.com/bait-lang/bait
+ stars 23
+ forks 4
+ subscribers 3
+ created 2023
+ updated 2026
+ description Simple yet powerful programming language. Work in progress.
+ issues 18

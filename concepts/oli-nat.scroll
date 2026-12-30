@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id oli-nat
+name Oli-Nat
+appeared 2026
+creators Natan Guzinski
+tags pl
+website https://github.com/NateTheGrappler/OliNat-Programming-Language
+description A statically-typed programming language with its own hand-written bytecode compiler and virtual machine, built in C from scratch with no external dependencies, including a custom garbage collector.
+writtenIn c
+
+isOpenSource true
+
+example
+ typedef struct {
+     ValueType type;
+     union { bool boolean_val; int integer_val; float float_val;
+             double double_val; Obj* object_val; } as;
+ } Value;
+
+githubRepo https://github.com/NateTheGrappler/OliNat-Programming-Language
+ stars 14
+ forks 4
+ subscribers 3
+ created 2026
+ updated 2026
+ description A statically typed, bytecode-VM programming language written from scratch in C.
+ issues 3

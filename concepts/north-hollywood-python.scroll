@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id north-hollywood-python
+name North-Hollywood Python
+appeared 2022
+creators Michael Wang
+tags pl
+website https://github.com/TheRealMichaelWang/NoHoPython
+description A strongly-typed, memory-safe, compiled dialect of Python, that transpiles to human-readable C.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ ﻿#this is a barebones implementation of hello world
+ 
+ def main():
+   cdef puts(handle<char>) None
+   puts("Hello World!")
+
+githubRepo https://github.com/TheRealMichaelWang/NoHoPython
+ stars 13
+ forks 0
+ subscribers 1
+ created 2022
+ updated 2024
+ description A strongly-typed, compiled dialect of Python.
+ issues 0

@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id lark
+name Lark
+appeared 2010
+creators Bob Nystrom
+tags pl
+website https://github.com/munificent/lark
+description Lark is an experiment in designing a homoiconic language with a syntax inspired by SmallTalk. It's very early, so there isn't much to see yet, but you can play with it.
+writtenIn java
+
+example
+ global: makePoint is: [x y] => (
+     method => (
+         if: method = "x" then: () => x else: () => y
+     )
+ )
+ 
+ def: a is: makePoint (1, 2)
+ 
+ print (a "x") () # prints 1
+ print (a "y") () # prints 2
+
+githubRepo https://github.com/munificent/lark
+ stars 60
+ forks 5
+ subscribers 1
+ created 2010
+ updated 2010
+ description The Lark programming language.
+ issues 0

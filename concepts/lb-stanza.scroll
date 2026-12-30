@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id lb-stanza
+name L.B.Stanza
+appeared 2017
+tags pl
+website https://lbstanza.org/
+description L.B. Stanza (or Stanza for short) is a new optionally-typed general purpose programming language from the University of California, Berkeley. Stanza was designed to help programmers tackle the complexity of architecting large programs and significantly increase the...
+writtenIn cpp
+
+example
+ defpackage helloworld :
+   import core
+ 
+ println("Hello World")
+
+githubRepo https://github.com/StanzaOrg/lbstanza
+ stars 27
+ forks 4
+ subscribers 5
+ created 2023
+ updated 2025
+ description L.B. Stanza Programming Language
+ issues 5

@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id squilu
+name Squilu
+appeared 2013
+creators Domingo Alvarez Duarte
+tags pl
+website https://github.com/mingodad/squilu
+description A scripting language that accepts a subset of javascript and C/C++.
+writtenIn c
+
+example
+ #!/bin/sh
+ srcPath="/home/mingo/dev/squilu-git/SquiLu/samples/test-*.nut"
+ for fn in $srcPath
+ do
+     echo $fn
+     zzuf-env zzuf -s 0:1000 -c -C 0 -q -T 3 squilu $fn
+ done
+
+githubRepo https://github.com/mingodad/squilu
+ stars 79
+ forks 9
+ subscribers 8
+ created 2015
+ updated 2026
+ description A scripting language that accepts a subset of javascript and C/C++
+ issues 2

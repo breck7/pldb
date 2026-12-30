@@ -1,0 +1,40 @@
+../code/conceptPage.scroll
+
+id boba
+name Boba
+appeared 2021
+tags pl
+website https://github.com/glossopoeia/boba
+description A general purpose statically-typed concatenative programming language. Key features include:
+
+isOpenSource true
+
+example
+ func is-even n = n 2 rem-i32 0 eq-i32
+ 
+ about :
+ /// The `hailstone` function is sometimes named that because of how the values
+ /// 'bounce' up and down (like hail in a storm cloud) as the sequence computes.
+ rec func hailstone n =
+     switch {
+         | n 1 eq-i32 => []
+         | n is-even  => n 2 div-i32 hailstone
+         | else       => 3 n mul-i32 inc-i32 hailstone
+     }
+     n cons-list
+ 
+ test hailstone-1? = 1 hailstone is [1]
+ test hailstone-2? = 2 hailstone is [1, 2]
+ test hailstone-3? = 3 hailstone is [1, 2, 4, 8, 16, 5, 10, 3]
+ test hailstone-6? = 6 hailstone is [1, 2, 4, 8, 16, 5, 10, 3, 6]
+ 
+ export { hailstone }
+
+githubRepo https://github.com/glossopoeia/boba
+ stars 59
+ forks 3
+ subscribers 2
+ created 2021
+ updated 2023
+ description A general purpose statically-typed concatenative programming language.
+ issues 8

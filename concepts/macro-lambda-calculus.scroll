@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id macro-lambda-calculus
+name Macro Lambda Calculus
+appeared 2015
+creators Anton Salikhmetov
+tags pl
+website https://www.npmjs.com/package/@alexo/lambda
+description lambda calculus using interaction nets, providing CLI and API. Its browserified version is available as an online demo.
+writtenIn javascript
+
+example
+ SAMPLE          ABSTRACT         CLOSED        OPTIMAL       STANDARD
+ counter              N/A         162/25         582/14        2322/14
+ w2eta               37/7         137/16          207/7          374/7
+ 1021              199/55     11871/1088     1599877/55     4307803/55
+ 22210i            494/68       2539/254       58603/68            N/A
+ 3222i            1206/50       8638/819      804530/50            N/A
+ 1022i            4317/69     33369/3139            N/A            N/A
+ 2222101   2621862/327818            N/A            N/A            N/A
+ facty6nt        1112/210     80562/2436    2790152/210    3013433/210
+ facty9i         1629/287 3746232/130949            N/A            N/A
+ 33-fact4        3770/704      16114/912      80708/704     234075/704
+ fibo16nt      24931/3042    134135/5673   5462375/3042   8959455/3042
+ fact100i      28502/3752   121854/10565            N/A            N/A
+ 35-fact5     72944/13480   805218/16206  4702711/13480            N/A
+ fibo20i       93534/6863   536843/24626   1961508/6863   4023117/6863
+ fact1knt 6215039/1353692            N/A            N/A            N/A
+
+githubRepo https://github.com/codedot/lambda
+ stars 53
+ forks 3
+ subscribers 6
+ created 2015
+ updated 2019
+ description Macro Lambda Calculus
+ issues 3

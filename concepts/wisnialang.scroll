@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id wisnialang
+name WisniaLang
+appeared 2019
+tags pl
+website https://belijzajac.dev/wisnialang-compiler-project/
+description A compiler for an experimental programming language that produces tiny Linux binaries (ELF x86_64) without LLVM dependency!
+writtenIn cpp
+
+isOpenSource true
+
+example
+ (gdb) set disassembly-flavor intel
+ (gdb) layout asm
+ (gdb) layout reg
+ (gdb) b *0x4000b0
+ (gdb) r
+
+githubRepo https://github.com/belijzajac/WisniaLang
+ stars 20
+ forks 1
+ subscribers 2
+ created 2019
+ updated 2024
+ description A compiler for an experimental programming language that produces tiny Linux binaries (ELF x86_64) without LLVM dependency!
+ issues 9

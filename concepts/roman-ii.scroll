@@ -1,0 +1,44 @@
+../code/conceptPage.scroll
+
+id roman-ii
+name Roman II
+appeared 2021
+creators Gustav Louw
+tags pl
+website https://github.com/glouw/rr
+description Roman II is a dynamic programming language with a naive mark and sweep garbage collector, all written from the ground up in about 5000 lines of the GNU11 dialect of C.
+writtenIn c
+
+isOpenSource true
+
+example
+ Fib(n)
+ {
+     if(n == 0)
+     {
+         ret 0;
+     }
+     elif((n == 1) || (n == 2))
+     {
+         ret 1;
+     }
+     else
+     {
+         ret Fib(n - 1) + Fib(n - 2);
+     }
+ }
+ 
+ Main()
+ {
+     Print(Fib(25));
+     ret 0;
+ }
+
+githubRepo https://github.com/glouw/rr
+ stars 73
+ forks 2
+ subscribers 2
+ created 2021
+ updated 2022
+ description The Roman II Programming Language
+ issues 0

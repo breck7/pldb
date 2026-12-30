@@ -1,0 +1,46 @@
+../code/conceptPage.scroll
+
+id fbgc
+name fbgc
+appeared 2018
+tags pl
+website https://fbgencer.github.io/fbgc/
+description Small Language and Calculator in C
+writtenIn c
+
+isOpenSource true
+
+example
+ if(a == 5 & y == 7)
+   print('This is an if structure')
+ end
+ 
+ if(x == 5)
+   print('Inside if : ',x)
+ elif(x == 6)
+   print('Inside elif  :',x)
+ else
+   print('Inside else: ',x)
+ end
+ 
+ i = 0
+ while(i<5)
+   print(i)
+ end
+ 
+ Paranthesis can be dropped as well.
+ 
+ if i == 5
+   print('i is five')
+ end
+ 
+ if x == 5 ; print("x is 5"); else print('x is not 5') ; end
+
+githubRepo https://github.com/fbgencer/fbgc
+ stars 9
+ forks 0
+ subscribers 0
+ created 2018
+ updated 2020
+ description Small Programming Language in C
+ issues 0

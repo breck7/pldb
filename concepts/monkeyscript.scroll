@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id monkeyscript
+name MonkeyScript
+appeared 2025
+tags pl
+website https://github.com/ownedalaa/MonkeyScript
+description A lightweight, interpreted programming language written in C#.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ def x = 5;
+ def y = 10;
+ def sum = x + y;
+ print(sum);
+
+githubRepo https://github.com/ownedalaa/MonkeyScript
+ stars 7
+ forks 0
+ subscribers 0
+ created 2025
+ updated 2026
+ description A lightweight interpreted programming language written in C#
+ issues 0

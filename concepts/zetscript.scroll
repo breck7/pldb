@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id zetscript
+name ZetScript
+appeared 2016
+creators Jordi Espada
+tags pl
+website http://zetscript.org
+description ZetScript is a programming language with an API that allows bind C++ code in script side.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ var i=10; //integer
+ var f=0.5; // float
+ var s="a string"; // string
+ var b=true; // boolean
+ 
+ var array=[1,0.5, "a string", true]; // array
+ 
+ var object={ // object
+   i: 10,
+   f: 0.5,
+   s: "a string",
+   b: true,
+   v: [1,0.5, "a string", true]
+ };
+
+githubRepo https://github.com/jespa007/zetscript
+ stars 40
+ forks 9
+ subscribers 6
+ created 2016
+ updated 2024
+ description ZetScript is a programming language with an API that allows bind C++ code in script side.
+ issues 29

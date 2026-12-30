@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id karyscript
+name KaryScript
+appeared 2017
+creators Pouya Kary ✨
+tags pl
+website https://github.com/pouyakary/KaryScript
+description KaryScript is an experimental language to test the possibilities of a more readable textual language. It compiles to ES6 and can be considered a much better ECMAScript
+writtenIn typescript
+
+isOpenSource true
+
+example
+ @p1 = "something"
+ @p2 = 342
+ @p3 = (foo)->(bar)
+ @p4 = 43
+ @p5 = on
+ @p6 = off
+ @p7 = something/something-else
+ 
+ (foo @p1 @p2 @p3 @p4 @p5 @p6 @p7)
+
+githubRepo https://github.com/pouyakary/KaryScript
+ stars 21
+ forks 1
+ subscribers 1
+ created 2017
+ updated 2018
+ description KaryScript is an experimental language to test the possibilities of a more readable textual language. It compiles to ES6 and can be considered a much better ECMAScript
+ issues 6

@@ -1,0 +1,40 @@
+../code/conceptPage.scroll
+
+id goaldi
+name goaldi
+appeared 2014
+creators Todd Proebsting
+tags pl
+website https://github.com/proebsting/goaldi
+description Goaldi is a new general-purpose programming language that combines the goal-directed evaluation model of the Icon language with modern features such as concurrency, objects, closures, and Unicode support.
+writtenIn go
+
+example
+ #  demos/Makefile -- demo area Makefile
+ #
+ #  The default action runs all the demos,
+ #  but inspecting and running them individually may be more useful.
+ 
+ GOALDI = ../goaldi
+ 
+ default:  run
+ 
+ #  build and link without running (useful as an automated test)
+ link:
+   for F in *.gd; do (set -x; $(GOALDI) -l $$F); done
+ 
+ #  run all the demos (output is nondeterministic)
+ run:
+   for F in *.gd; do (set -x; $(GOALDI) $$F); done
+ 
+ #  clean up
+ clean:
+   # nothing to do
+
+githubRepo https://github.com/proebsting/goaldi
+ stars 36
+ forks 4
+ subscribers 4
+ created 2014
+ updated 2025
+ issues 2

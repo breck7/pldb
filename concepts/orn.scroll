@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id orn
+name Orn
+appeared 2025
+creators Pablo Sabater Jiménez
+tags pl
+website https://github.com/pabloosabaterr/orn-rework
+description Orn is a modern low-level programming language with clear error messages and fast builds.
+writtenIn c
+
+isOpenSource true
+
+example
+ fn fibonacci(n: int) -> int {
+     if (n <= 1) {
+         return n;
+     };
+ 
+     return fibonacci(n-1) + fibonacci(n-2);
+ }
+ 
+ const result: int = fibonacci(10);
+ print(result);
+
+githubRepo https://github.com/pabloosabaterr/Orn
+ stars 23
+ forks 6
+ subscribers 1
+ created 2025
+ updated 2026
+ description OUTDATED. go to orn-rework
+ issues 6

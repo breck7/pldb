@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id raven
+name Raven
+appeared 2025
+tags pl
+website https://raven.ufazien.com
+description Raven is a statically typed, compiled programming language that emits native binaries through a Cranelift backend.
+writtenIn rust
+
+isOpenSource true
+
+example
+ class User {
+     name: str
+     age: int
+ }
+ 
+ fun main() {
+     let users = [User("ada", 36), User("alan", 41), User("grace", 85)]
+     let names = [u.name for u in users if u.age > 40]
+     let ages = {u.name: u.age for u in users}
+     for (i, name) in enumerate(sorted(names)) {
+         print("${i + 1}. ${name:<6} ${ages[name]:>3}")
+     }
+ }
+
+githubRepo https://github.com/martian56/raven
+ stars 118
+ forks 34
+ subscribers 2
+ created 2025
+ updated 2026
+ description Raven is a new systems and application programming language designed to combine the performance and control of C++, the safety and modern features of Rust, the readability of Python, the structure of Java, and the simplicity of Go.
+ issues 9

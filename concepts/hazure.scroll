@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id hazure
+name Hazure
+appeared 2022
+tags pl
+website https://github.com/azur1s/hazure
+description A ML-Inspired programming language that transpiles to Typescript.
+writtenIn rust
+
+example
+ let factorial = fun (n Int) Int ->
+     if n > 1
+         then n * factorial(n - 1)
+         else 1
+ ;
+ 
+ factorial(5);
+
+githubRepo https://github.com/azur1s/holymer
+ stars 42
+ forks 0
+ subscribers 1
+ created 2022
+ updated 2025
+ description (WIP) A programming language
+ issues 0

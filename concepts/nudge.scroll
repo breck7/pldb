@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id nudge
+name Nudge
+appeared 2026
+tags pl
+website https://github.com/NekomyaDev/nudge
+description A typed, replayable, budget-aware programming language for LLM agents. Compiles to Python & TypeScript. Features typed LLM calls with schema validation, deterministic replay, budget contracts, effect system, and native parallelism. [AI]
+writtenIn rust
+
+isOpenSource true
+
+example
+ type Finding = { claim: string, source: Url, confidence: float @range(0, 1) }
+ 
+ fn analyze(q: string, hits: [SearchResult]) -> [Finding] uses LLM {
+     llm"""Extract verifiable findings about {q} from: {hits}"""
+     with { schema: [Finding], model: "anthropic:sonnet-4.6",
+            budget: 0.03 USD, retry: 2 with repair }
+ }
+ 
+ test "stays within budget on recorded trace" {
+     let t = replay("traces/demo.jsonl")
+     assert t.cost_usd < 0.25          // zero tokens burned in CI
+ }
+
+githubRepo https://github.com/NekomyaDev/nudge
+ stars 20
+ forks 12
+ subscribers 3
+ created 2026
+ updated 2026
+ description A typed, replayable, budget-aware programming language for LLM agents. Compiles to Python & TypeScript.
+ issues 0

@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id well
+name Well
+appeared 2022
+tags pl
+website https://www.minervaware.net
+description Well lang is somewhat functional kinda stack based language. This language includes your normal things like variables, mathamatics, loops, etc. It compiles directly to assembly (NASM).
+writtenIn c
+
+isOpenSource true
+
+example
+ ~constants {
+     ~string:text = "Hello World!"
+ }
+ 
+ ~int:main {
+     move~ text, r1
+     call~ printf
+     return~ 0
+ }
+
+githubRepo https://github.com/MinervaWare/well
+ stars 67
+ forks 1
+ subscribers 3
+ created 2022
+ updated 2026
+ description One instruction set, every CPU!
+ issues 0

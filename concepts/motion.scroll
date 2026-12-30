@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id motion
+name Motion
+appeared 2023
+tags pl
+website https://github.com/MotionLang/motion
+description Motion is a clean, dynamically typed programming language, created in C with no dependencies.
+writtenIn c
+
+isOpenSource true
+
+example
+ func fib(n) {
+     if (n < 2) { return n; }
+         return fib(n- 2) + fib(n -1);
+ }
+ 
+ var start = clock();
+ print fib(33);
+ print clock() - start;
+
+githubRepo https://github.com/MotionLang/motion
+ stars 9
+ forks 1
+ subscribers 1
+ created 2023
+ updated 2024
+ description Motion is a clean, dynamically typed programming language.
+ issues 3

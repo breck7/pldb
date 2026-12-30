@@ -1,0 +1,46 @@
+../code/conceptPage.scroll
+
+id numfu
+name NumFu
+appeared 2025
+tags pl
+website https://rphle.github.io/numfu/
+description A pure, interpreted, functional programming language.
+writtenIn python
+
+isOpenSource true
+
+example
+ import sqrt from "math"
+ 
+ // Mathematical computing with arbitrary precision
+ let golden = {depth ->
+   let recur =
+     {d -> if d <= 0 then 1 else 1 + 1 / recur(d - 1)}
+   in recur(depth)
+ } in golden(10) // ≈ 1.618
+ 
+ // Function composition & piping
+ let add1 = {x -> x + 1},
+     double = {x -> x * 2}
+ in 5 |> (add1 >> double) // 12
+ 
+ // Partial Application
+ {a, b, c -> a+b+c}(_, 5, _)
+ // {a,c -> a+5+c}
+ 
+ // Assertions
+ sqrt(49) ---> $ == 7
+ 
+ // Built-in testing with assertions
+ let square = {x -> x * x} in
+   square(7) ---> $ == 49  // ✓ passes
+
+githubRepo https://github.com/rphle/numfu
+ stars 11
+ forks 0
+ subscribers 1
+ created 2025
+ updated 2026
+ description Functional programming language designed for readable & expressive code, extensibility, and mathematical computing with arbitrary precision arithmetic.
+ issues 6

@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id aspl
+name ASPL
+appeared 2024
+tags pl
+website https://github.com/aspl-lang/aspl
+description ASPL is a modern programming language featuring beautiful simplicity, seamless cross-compilation, advanced mobile support, powerful C-interoperability, and so much more.
+writtenIn c
+
+isOpenSource true
+
+example
+ var favoriteFood = input("What's your favorite food?") // prints "What's your favorite food" and waits until the user types something into the console
+ if(favoriteFood == "Spaghetti"){ // checks whether the users input matches a certain string, here: "Spaghetti"; if it doesn't, the code between the braces will be skipped
+     print("Hm, yummy, that's my favorite food too!")
+ }else{ // the following code is executed only if the condition in the if statement evaluated to false, here: the input was not "Spaghetti"
+     print("Sounds great!")
+ }
+
+githubRepo https://github.com/aspl-lang/aspl
+ stars 32
+ forks 7
+ subscribers 0
+ created 2024
+ updated 2026
+ description ASPL is a modern, general-purpose programming language with a focus on simplicity, portability, and safety
+ issues 17

@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id elle
+name Elle
+appeared 2024
+tags pl
+website https://github.com/acquitelol/elle
+description Elle is a procedural programming language built in Rust which compiles to the QBE backend. It focuses on simplicity and ease of use.
+writtenIn rust
+
+isOpenSource true
+
+example
+ use std/prelude;
+ 
+ fn main() {
+     $println("Hello world!");
+ }
+
+githubRepo https://github.com/acquitelol/elle
+ stars 122
+ forks 6
+ subscribers 4
+ created 2024
+ updated 2026
+ description A procedural programming language built in Rust which compiles to QBE
+ issues 1

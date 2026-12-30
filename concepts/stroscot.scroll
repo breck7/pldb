@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id stroscot
+name Stroscot
+appeared 2018
+tags pl
+website https://mathnerd314.github.io/stroscot/
+description Stroscot is an imperative programming language designed for modern processors.
+writtenIn haskell
+
+isOpenSource true
+
+example
+ digraph tree {
+     rankdir=TB;
+     node [shape=box, fontname=Helvetica, fontsize=10];
+     edge [fontname=Helvetica, fontsize=9];
+     build [label="build_tree()\nnew Node(1) root\nnew Node(2) left\nnew Node(3) right\nnew Node(4) ll\nnew Node(5) lr\nreturn root"];
+     use [label="main: inorder(t)\nprints 4 2 5 1 3\n(last use of every node)"];
+     frontier [label="FRONTIER: no use remains", style=filled, fillcolor="#ffcccc"];
+     free [label="free_tree(t) post-order\nfree Node(4), Node(5), Node(2),\nNode(3), Node(1)"];
+     build -> use;
+     use -> frontier;
+     frontier -> free;
+ }
+
+githubRepo https://github.com/Mathnerd314/stroscot
+ stars 13
+ forks 0
+ subscribers 3
+ created 2018
+ updated 2026
+ description The Stroscot Programming Language
+ issues 33

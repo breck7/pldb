@@ -1,0 +1,41 @@
+../code/conceptPage.scroll
+
+id dachs
+name Dachs
+appeared 2014
+tags pl
+website https://github.com/rhysd/Dachs
+description Dachs is a general-purpose programming language designed to be enjoyable, statically-typed and dog-friendly. Dachs is intended to be used for efficient applications and tools development, not for system programming.
+writtenIn cpp
+
+example
+ func fib(n)
+     case n
+     when 0, 1
+         ret 1
+     else
+         ret fib(n-1) + fib(n-2)
+     end
+ end
+ 
+ func fib'(n)
+     ret if n <= 1 then
+         1
+     else
+         fib(n-1) + fib(n-2)
+     end
+ end
+ 
+ func main()
+     println(fib(10))
+     10.fib'.println # UFCS
+ end
+
+githubRepo https://github.com/rhysd/Dachs
+ stars 92
+ forks 4
+ subscribers 9
+ created 2014
+ updated 2019
+ description Dachs; A Doggy :dog: Programming Language
+ issues 1

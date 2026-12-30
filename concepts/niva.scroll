@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id niva
+name Niva
+appeared 2022
+tags pl
+website https://gavr123456789.github.io/niva-site
+description Smalltalk like programming language
+writtenIn scala
+
+example
+ 1 + 2 // binary - 2 args
+ 42 factorial // unary - 1 args(receiver)
+ "foo-bar" split: "-" // keywoard - n args
+
+githubRepo https://github.com/gavr123456789/Niva
+ stars 102
+ forks 4
+ subscribers 6
+ created 2022
+ updated 2026
+ description Smalltalk like programming language
+ issues 162

@@ -1,0 +1,45 @@
+../code/conceptPage.scroll
+
+id pihta
+name Pihta
+appeared 2023
+tags pl
+website https://github.com/Domaman202/Project-Pihta
+description a compiled programming language whose purpose is to give the programmer complete control over the environment of his work.
+
+example
+ package ru.DmN.test
+ 
+ import ru.DmN.pht.jvm.console.JvmCommands
+ import ru.DmN.pht.utils.Platforms
+ import ru.DmN.siberia.console.BaseCommands
+ import ru.DmN.siberia.console.BaseConsole
+ import ru.DmN.siberia.console.BuildCommands
+ import ru.DmN.test.console.TestCommands
+ 
+ object ConsoleImpl : BaseConsole() {
+     @JvmStatic
+     fun main(args: Array<String>) {
+         run(args)
+     }
+ 
+     init {
+         commands += BaseCommands.ALL_COMMANDS
+         commands += BuildCommands.ALL_COMMANDS
+         commands += JvmCommands.ALL_COMMANDS
+         commands += TestCommands.ALL_COMMANDS
+ 
+         Platforms
+     }
+ }
+ 
+ // -p jvm -m test -mc -mr
+ // -tup -tuu
+
+githubRepo https://github.com/Domaman202/Project-Pihta
+ stars 23
+ forks 1
+ subscribers 1
+ created 2023
+ updated 2025
+ issues 0

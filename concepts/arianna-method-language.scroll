@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id arianna-method-language
+name Arianna Method Language
+appeared 2026
+creators Arianna Method
+tags pl
+website https://ariannamethod.com
+description A machine learning language for transformers, implemented in C. [AI]
+writtenIn c
+
+isOpenSource true
+
+example
+ IMPORT "janus/calendar.aml"
+ birth = janus_gregorian(2026, 2, 13)
+ view = janus_subject(birth, janus_gregorian(2026, 10, 4))
+ PRINT record_get(view, "birthquake")
+
+githubRepo https://github.com/ariannamethod/ariannamethod.ai
+ stars 20
+ forks 6
+ subscribers 2
+ created 2026
+ updated 2026
+ description Arianna Method Programming Language
+ issues 0

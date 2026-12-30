@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id bite
+name Bite
+appeared 2022
+creators Maximilian Winter
+tags pl
+website https://github.com/Maximilian-Winter/Bite-Programming-Language
+description Bite is a dynamically typed, object oriented programming language.
+writtenIn csharp
+
+example
+ // Get the static class System.Console
+ var Console = NetLanguageInterface("Console");
+ 
+ // Use the static class and call the method WriteLine.
+ Console.WriteLine("Hello World!");
+
+githubRepo https://github.com/Maximilian-Winter/Bite-Programming-Language
+ stars 50
+ forks 2
+ subscribers 4
+ created 2022
+ updated 2026
+ description Bite is a dynamically typed programming language. Embedded in C#
+ issues 3

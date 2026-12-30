@@ -1,0 +1,44 @@
+../code/conceptPage.scroll
+
+id bracmat
+name Bracmat
+appeared 2012
+creators Bart Jongejan
+tags pl
+website https://github.com/BartJongejan/Bracmat
+description Programming language for symbolic computation with unusual combination of pattern matching features: Tree patterns, associative patterns and expressions embedded in patterns.
+writtenIn c
+
+isOpenSource true
+
+example
+ $!
+ $! CONFIGURE MMS FILE
+ $!
+ $   FLAGS = "NDEBUG"
+ $!   INCS1 = "/INCL=(DKA100:[USERS.FAUSAP.ILISP1060SRC.XML],"
+ $!  INCS2 = " DKA100:[USERS.FAUSAP.ILISP1060SRC.BIGNUM])"
+ $!  INCS = INCS1 + INCS2
+ $   CF1 = "/DEFINE=(''FLAGS')/FLOAT=IEEE_FLOAT"
+ $        CF2 = "/L_DOUBLE_SIZE=128"
+ $  CF = CF1 + CF2
+ $!  SW = CF + INCS
+ $  SW = CF
+ $   WRITE SYS$OUTPUT "FEATURES USED: " + FLAGS
+ $   WRITE SYS$OUTPUT "FLAG USED: " + CF
+ $!   WRITE SYS$OUTPUT "INCLUDE DIRS: " + INCS
+ $  WRITE SYS$OUTPUT "SWITCHES: " + SW
+ $   MMS/GENERATE/SWITCHES=COMPILE="''SW'" -
+       /TARGET=BRACMAT.EXE BRACMAT.C,XML.C,JSON.C
+ $!
+ $! END OF FILE
+ $!
+
+githubRepo https://github.com/BartJongejan/Bracmat
+ stars 52
+ forks 4
+ subscribers 5
+ created 2012
+ updated 2026
+ description Pattern matching language for transforming complex tree-structured data (strings, XML, JSON, algebraic expressions). Built-in symbolic algebra, backtracking, and exact arithmetic. Portable C99.
+ issues 1

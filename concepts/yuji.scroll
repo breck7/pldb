@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id yuji
+name Yuji
+appeared 2025
+tags pl
+website https://github.com/0xM4LL0C/yuji
+description tiny scripting language in C
+writtenIn c
+
+isOpenSource true
+
+example
+ use "std/io"
+ use "std/core"
+ 
+ fn factorial(n) {
+     if n <= 1 {
+         1
+     } else {
+         n * factorial(n - 1)
+     }
+ }
+ 
+ let result = factorial(5)
+ println(format("5! = {}", result))
+
+githubRepo https://github.com/0xM4LL0C/yuji
+ stars 21
+ forks 0
+ subscribers 0
+ created 2025
+ updated 2026
+ description tiny scripting language in C
+ issues 2

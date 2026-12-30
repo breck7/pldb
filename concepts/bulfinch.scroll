@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id bulfinch
+name Bulfinch
+appeared 2011
+creators Bob Nystrom
+tags pl
+website https://github.com/munificent/bulfinch
+description Just a little toy language to learn about register-based VMs.
+writtenIn java
+
+example
+ # expect: hi
+ 
+ fn main() {
+   "hi"
+ }
+
+githubRepo https://github.com/munificent/bulfinch
+ stars 22
+ forks 4
+ subscribers 1
+ created 2011
+ updated 2012
+ description Just a little toy language to learn about register-based VMs.
+ issues 0

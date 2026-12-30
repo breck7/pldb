@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id lens
+name LENS
+appeared 2012
+creators Andrei Kurosh
+tags pl
+website https://github.com/impworks/lens
+description LENS stands for "Language for Embeddable .NET Scripting".
+writtenIn csharp
+
+isOpenSource true
+
+example
+ let a = 1
+ let b = 2
+ print "the result is: {0}" (a + b)
+
+githubRepo https://github.com/impworks/lens
+ stars 95
+ forks 11
+ subscribers 9
+ created 2012
+ updated 2026
+ description Language for Embeddable .NET Scripting
+ issues 9

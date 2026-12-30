@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id klaxon
+name Klaxon
+appeared 2021
+creators Jack Clarke
+tags pl
+website https://github.com/Jackojc/klaxon
+description Minimalist RPN language that compiles to x86-64 assembly
+writtenIn cpp
+
+isOpenSource true
+
+example
+ macro MMAP 9
+ macro MUNMAP 11
+ macro WRITE 1
+ 
+ macro mmap   { MMAP   @6 syscall }
+ macro munmap { MUNMAP @2 syscall }
+ macro write  { WRITE  @4 syscall }
+ 
+ # print(buf, count)
+ macro print { { @1 [] } 1 write }
+ 
+ # malloc(len)
+ macro malloc {
+   0 { 1 2 - } 34 3 { @4 [] } 0 mmap
+ }
+ 
+ # free(addr, len)
+ macro free { swap munmap }
+ 
+ macro pack_bytes {
+   0 | 8 << | 8 << | 8 << |
+   8 << | 8 << | 8 << | 8 << |
+ }
+ 
+ def main {
+   {word 3 *} malloc  # allocate 2 words (16 bytes)
+ 
+   # write string into allocated memory
+
+githubRepo https://github.com/Jackojc/klaxon
+ stars 18
+ forks 1
+ subscribers 2
+ created 2021
+ updated 2022
+ description Minimalist RPN language that compiles to x86-64 assembly (with more backends to come).
+ issues 0

@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id aergia
+name Aergia
+appeared 2026
+creators Nayif Ehan
+tags pl
+website http://las-r.dev/aergia/
+description Aergia is a programming language designed with the aim of having incredibly minimal, esolang-style syntax while still being readable enough to be considered a usable programming language.
+writtenIn python
+
+isOpenSource true
+
+example
+ = greet {name;
+     > ++"Hello, " name "!"
+ }
+ 
+ = lang "Aergia"
+ @greet lang;
+
+githubRepo https://github.com/las-r/aergia
+ stars 7
+ forks 1
+ subscribers 2
+ created 2026
+ updated 2026
+ description A lightweight interpreted programming language with minimalist syntax.
+ issues 0

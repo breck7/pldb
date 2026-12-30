@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id beryl
+name Beryl
+appeared 2023
+tags pl
+website https://github.com/KarlAndr1/beryl
+description Beryl is a small, interpreted, embeddable scripting language with value semantics and first class functions.
+writtenIn c
+
+isOpenSource true
+
+example
+ let fib = function n do
+   if (n == 0) or? (n == 1) do
+     n
+   end else do
+     (fib n - 1) + (fib n - 2)
+   end
+ end
+
+githubRepo https://github.com/KarlAndr1/beryl
+ stars 33
+ forks 1
+ subscribers 1
+ created 2023
+ updated 2023
+ description The Beryl Scripting Language
+ issues 0

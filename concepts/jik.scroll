@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id jik
+name Jik
+appeared 2026
+tags pl
+website https://jik-lang.org
+description A readable, statically typed language that compiles to C and manages memory with regions.
+writtenIn c
+
+isOpenSource true
+
+example
+ func default_actions(r: Region) -> Vec[String]:
+     return ["Open", "Save", "Quit"][r]
+ end
+ 
+ func main():
+     actions := default_actions(_)
+     println("first action: ", actions[0])
+ end
+
+githubRepo https://github.com/jik-lang/jik
+ stars 22
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description Compiler for the Jik programming language.
+ issues 1

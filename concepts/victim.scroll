@@ -1,0 +1,44 @@
+../code/conceptPage.scroll
+
+id victim
+name Victim
+appeared 2022
+creators Alperen Serkan Aksöz
+tags pl
+website https://github.com/Sekomer/Victim
+description Victim is dynamically typed interpreted scripting language written in Haskell. The name is inspired by source code of malloc.
+writtenIn haskell
+
+isOpenSource true
+
+example
+ -- single line conditional statements doesnt require braces
+ var cond := true;
+ if (cond) print( "yeey" );
+ 
+ 
+ -- multi line conditional statements require braces
+ var a  := 2;
+ var b  := 3;
+ var op := "add";
+ 
+ if ( op == "add" )
+ {
+     var res := a + b;
+     print(res);
+ }
+ else if ( op == "mul" )
+ {
+     var res := a * b;
+     print(res);
+ }
+ else    print( "unknown operation!" );
+
+githubRepo https://github.com/sekomer/Victim
+ stars 43
+ forks 0
+ subscribers 4
+ created 2022
+ updated 2023
+ description Victim programming language written in Haskell
+ issues 0

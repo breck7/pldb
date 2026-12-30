@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id polyglot
+name Polyglot
+appeared 2022
+creators Olle Härstedt
+tags pl
+website https://github.com/olleharstedt/pholyglot
+description Experiment with PHP+C polyglot snippets and a transpiler written in OCaml.
+writtenIn ocaml
+
+example
+ function add(int $x, int $t): int {
+     return $x + $y;
+ }
+ 
+ function add_points(Point $p1, Point $p2) {
+     return new Point($x->x
+ }
+
+githubRepo https://github.com/olleharstedt/pholyglot
+ stars 23
+ forks 0
+ subscribers 1
+ created 2022
+ updated 2024
+ description Experiment with PHP+C polyglot snippets and a transpiler written in OCaml
+ issues 0

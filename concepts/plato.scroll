@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id plato
+name Plato
+appeared 2020
+creators Christopher Diggins
+tags pl
+website https://cdiggins.github.io/plato/
+description Plato is an efficient and (hopefully!) fun programming language inspired by JavaScript, TypeScript, C#, and Haskell.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ library FirstLaw {
+     DoubleValue(x: Integer): Integer => x * 2;
+     Law_DoubleValue(): Boolean => DoubleValue(21) == 42;
+ }
+
+githubRepo https://github.com/cdiggins/plato
+ stars 107
+ forks 8
+ subscribers 6
+ created 2020
+ updated 2026
+ description A simple and efficient cross-platform programming language.
+ issues 0

@@ -1,0 +1,46 @@
+../code/conceptPage.scroll
+
+id aver
+name Aver
+appeared 2026
+creators Szymon Teżewski
+tags pl
+website https://averlang.dev
+description A minimal, statically typed functional language for auditable AI-written code. No if/else, no loops, no mutable state — just match, recursion, and explicit effects. Verify blocks and architectural decisions are first-class syntax. Compiles to Rust, exports proofs to Lean 4.
+writtenIn rust
+
+isOpenSource true
+
+example
+ module Payments
+     intent =
+         "Processes transactions with an explicit audit trail."
+     exposes [charge]
+ 
+ decision UseResultNotExceptions
+     date = "2024-01-15"
+     reason =
+         "Invisible exceptions lose money at runtime."
+         "Callers must handle failure — Result forces that at the call site."
+     chosen = "Result"
+     rejected = ["Exceptions", "Nullable"]
+     impacts = [charge]
+ 
+ fn charge(account: String, amount: Int) -> Result<String, String>
+     ? "Charges account. Returns txn ID or a human-readable error."
+     match amount
+         0 -> Result.Err("Cannot charge zero")
+         _ -> Result.Ok("txn-{account}-{amount}")
+ 
+ verify charge
+     charge("alice", 100) => Result.Ok("txn-alice-100")
+     charge("bob",   0)   => Result.Err("Cannot charge zero")
+
+githubRepo https://github.com/jasisz/aver
+ stars 81
+ forks 3
+ subscribers 2
+ created 2026
+ updated 2026
+ description Aver is a programming language for auditable AI-written code
+ issues 6

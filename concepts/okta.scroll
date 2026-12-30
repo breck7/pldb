@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id okta
+name Okta
+appeared 2021
+tags pl
+website https://git.sr.ht/~mikelma/oktac
+description Okta is a new open source, general-purpose programming language that, although it's still in its childhood, aims to provide a simple platform to create low level, efficient software.
+writtenIn rust
+
+isOpenSource true
+
+example
+ fun factorial(n: i32): i32 {
+     if n == 1 {
+         ret n;
+     } else {
+         ret n*factorial(n-1);
+     }
+ }
+ 
+ fun main(): i32 {
+     ret factorial(5);
+ }
+
+githubRepo https://github.com/mikelma/oktac
+ stars 27
+ forks 2
+ subscribers 1
+ created 2021
+ updated 2022
+ description okta programming language compiler. THIS IS A MIRROR OF THE ORIGINAL REPO HOSTED IN SOURCEHUT.
+ issues 0

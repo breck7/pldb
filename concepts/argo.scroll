@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id argo
+name Argo
+appeared 2015
+creators Victor Nazarov
+tags pl
+website https://github.com/sviperll/argo
+description Pragmatic functional programming language.
+writtenIn c
+
+example
+     interface Applicative extends Functor {
+         apply :: <a b> self (a -> b) -> self a -> self b;
+         pure :: <a> a -> self a;
+         then :: <a b> self a -> self b -> self b;
+ 
+         then a b = apply (map (const id) a) b
+     }
+ 
+     interface Monad {
+         return :: <a> a -> self a;
+         bind :: <a b> self a -> (a -> self b) -> self b;
+         then :: <a b> self a -> self b -> self b;
+ 
+         then a b = bind a (\_ -> b)
+     }
+
+githubRepo https://github.com/sviperll/argo
+ stars 11
+ forks 0
+ subscribers 3
+ created 2015
+ updated 2016
+ description Pragmatic functional programming language
+ issues 0

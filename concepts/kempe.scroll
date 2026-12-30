@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id kempe
+name Kempe
+appeared 2020
+creators Vanessa McHale
+tags pl
+website https://github.com/vmchale/kempe
+description Kempe is a stack-based language and toy compiler for x86_64 and aarch64. It requires the nasm assembler when targeting x86_64.
+writtenIn haskell
+
+isOpenSource true
+
+example
+ cabal install kempe
+
+githubRepo https://github.com/vmchale/kempe
+ stars 58
+ forks 3
+ subscribers 2
+ created 2020
+ updated 2024
+ description Kempe is a compiled stack-based language
+ issues 0

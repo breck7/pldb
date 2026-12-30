@@ -1,0 +1,44 @@
+../code/conceptPage.scroll
+
+id bhl
+name Bhl
+appeared 2016
+tags pl
+website https://github.com/bitdotgames/bhl
+description BeHavior Language is a strictly typed programming language specifically tailored for gameplay logic scripting.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ coro func Unit() {
+   Trace("Unit starts...")
+   int state = 0
+   int target_id = 0
+ 
+   paral {
+     yield RandomStateChanger(ref state)
+     while(true) {
+       paral {
+         yield StateChanged(ref state)
+         yield Selector(
+           [
+             coro func bool() { return yield AttackTarget(ref target_id) },
+             coro func bool() { return yield FindTarget(ref target_id) },
+             coro func bool() { return yield Idle() }
+           ]
+         )
+       }
+       yield()
+     }
+   }
+ }
+
+githubRepo https://github.com/bitdotgames/BHL
+ stars 42
+ forks 12
+ subscribers 5
+ created 2020
+ updated 2026
+ description BHL is a strictly typed programming language based on C# specifically tailored for gameplay logic scripting.
+ issues 0

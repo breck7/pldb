@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id fuzion
+name Fuzion
+appeared 2020
+tags pl
+website https://fuzion-lang.dev
+description A language with a focus on safety and performance. It unifies concepts found in other programming languages to improve productivity and shall provide tools for performance and correctness.
+writtenIn java
+
+isOpenSource true
+
+example
+ ex_gcd is
+ 
+   # return common divisors of a and b
+   #
+   common_divisors_of(a, b i64) =>
+     max := max a.abs b.abs
+     (1..max).flat_map i->
+       if (a % i = 0) && (b % i = 0)
+         [-i, i]
+       else
+         []
+ 
+ 
+   # find the greatest common divisor of a and b
+   #
+   gcd(a, b i64)
+     pre
+       safety: (a != 0 || b != 0)
+     post
+       safety: a % result = 0
+       safety: b % result = 0
+       pedantic: (common_divisors_of a b).reduce bool true (acc,cur -> acc && (result % cur = 0))
+   =>
+     if b = 0 then a else gcd b (a % b)
+ 
+ 
+   say <| gcd 8 12
+   say <| gcd -8 12
+   say <| gcd 28 0
+
+githubRepo https://github.com/tokiwa-software/fuzion
+ stars 68
+ forks 15
+ subscribers 1
+ created 2020
+ updated 2026
+ description The Fuzion Language Implementation
+ issues 584

@@ -1,0 +1,65 @@
+../code/conceptPage.scroll
+
+id xylo
+name Xylo
+appeared 2025
+creators Jacob Gaffke
+tags pl
+website https://xylo-lang.gitbook.io/docs/
+description Xylo is a functional programming language for procedural art. It is written in Rust with no_std support, so it can be used to generate art almost anywhere.
+writtenIn rust
+
+isOpenSource true
+
+example
+ root =
+     l 0 FILL : ss 400 bouquet
+ 
+ quality = 750
+ 
+ bouquet =
+     r 36 (ss 1.3 flower5)
+     : r 15 flower6
+ 
+ flower6 =
+     demiflower6
+     : flip 90 demiflower6
+ 
+ flower5 =
+     demiflower5
+     : flip 90 demiflower5
+ 
+ demiflower6 =
+     collect (
+         for i in 0..12
+             r (i * 30) (petal6 quality))
+ 
+ demiflower5 =
+     collect (
+         for i in 0..5
+             r (i * 72) (petal5 quality))
+ 
+ petal5 i =
+     if i == 0
+         EMPTY
+     else
+         s 1 0.0001 SQUARE
+         : ss 0.005 (tx -0.5 (l 0 CIRCLE))
+         : tx 0.5 (r 144.04 (ss 0.998 (tx 0.5 (lshift (1 / quality * 0.6) (petal5 (i - 1))))))
+ 
+ petal6 i =
+     if i == 0
+         EMPTY
+     else
+         s 1 0.0001 SQUARE
+         : tx -0.5 (ss 0.01 (l 0 CIRCLE))
+         : tx 0.5 (r 120.21 (ss 0.996 (tx 0.5 (lshift (1 / quality) (petal6 (i - 1))))))
+
+githubRepo https://github.com/giraffekey/xylo
+ stars 85
+ forks 2
+ subscribers 2
+ created 2025
+ updated 2026
+ description A functional programming language for procedural art
+ issues 26

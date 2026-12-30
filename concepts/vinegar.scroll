@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id vinegar
+name Vinegar
+appeared 2021
+tags pl
+website https://catseye.tc/node/Vinegar
+description Vinegar is a semi-concatenative language where every operation can fail.
+writtenIn python
+
+isOpenSource true
+
+example
+ fact = dup int[0] gt! (dup int[1] eq! | pop dup int[1] sub fact mul);
+ main = int[5] fact;
+
+githubRepo https://github.com/catseye/Vinegar
+ stars 15
+ forks 1
+ subscribers 2
+ created 2021
+ updated 2023
+ description MIRROR of https://codeberg.org/catseye/Vinegar : A semi-concatenative language where every operation can fail
+ issues 0

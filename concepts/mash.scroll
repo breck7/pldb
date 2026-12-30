@@ -1,0 +1,49 @@
+../code/conceptPage.scroll
+
+id mash
+name Mash
+appeared 2018
+creators Pavel Chernov
+tags pl
+website https://github.com/RoPi0n/mash-lang
+description Untyped, lightweight, crossplatform OOP language.
+writtenIn pascal
+
+example
+ uses classes.list
+ uses crt
+ 
+ 
+ class Creature:
+   var name
+ 
+   init(name):
+     $name ?= name
+   end
+ 
+   proc say(msg):
+     println($name, ": ", msg)
+   end
+ 
+   proc voice():
+     $say("hrhrhrhrhhr")
+   end
+ end
+ 
+ class Cow(Creature):
+   proc voice():
+     $say("Moooo...")
+   end
+ end
+ 
+ class Cat(Creature):
+   init():
+
+githubRepo https://github.com/RoPi0n/mash-lang
+ stars 94
+ forks 4
+ subscribers 12
+ created 2018
+ updated 2020
+ description Untyped, lightweight, crossplatform OOP language.
+ issues 3

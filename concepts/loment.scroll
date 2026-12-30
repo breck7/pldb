@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id loment
+name Loment
+appeared 2026
+tags pl
+website https://loment-lang.github.io/loment-site/
+description Loment is a systems programming language that compiles to native x86-64 (Linux ELF, Windows PE, or a freestanding object for bare metal) with no runtime and no libc by default, and its compiler driver is written in the language itself. [AI, System].
+writtenIn rust
+
+isOpenSource true
+
+example
+ module hello
+ 
+ fn main() {
+     print("hello from Loment\n");
+ }
+
+githubRepo https://github.com/Loment-Lang/Loment
+ stars 7
+ forks 7
+ subscribers 1
+ created 2026
+ updated 2026
+ description Loment - The Programming Language
+ issues 1047

@@ -1,0 +1,55 @@
+../code/conceptPage.scroll
+
+id ribbon
+name Ribbon
+appeared 2020
+creators Aviv Cohn
+tags pl
+website https://github.com/AvivC/RibbonLang
+description Ribbon is a dynamic interpreted programming language. It's inspired by the likes of Python, Javascript and a little bit of Lua.
+writtenIn c
+
+isOpenSource true
+
+example
+ Numbers = class {
+     @init = {
+         self.n = 0
+     }
+ 
+     next = {
+         n = self.n
+         self.n += 1
+         return n
+     }
+ }
+ 
+ fizzbuzz = { | max |
+   numbers = Numbers()
+ 
+   n = numbers.next()
+   while n < max {
+     if n % 3 == 0 and n % 5 == 0{
+       print("fizzbuzz")
+     } elsif n % 3 == 0 {
+       print("fizz")
+     } elsif n % 5 == 0 {
+       print("buzz")
+     } else {
+       print(n)
+     }
+ 
+     n = numbers.next()
+   }
+ }
+ 
+ fizzbuzz(20)
+
+githubRepo https://github.com/AvivC/RibbonLang
+ stars 11
+ forks 0
+ subscribers 1
+ created 2020
+ updated 2022
+ description The Ribbon programming language
+ issues 1

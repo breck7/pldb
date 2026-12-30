@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id katascript
+name KataScript
+appeared 2020
+creators Garrett Skelton
+tags pl
+website https://github.com/brwhale/KataScript
+description KataScript is a simple scripting language with familiar syntax, designed to be easily embedded in C++ applications (In-Browser Demo).
+writtenIn cpp
+
+isOpenSource true
+
+example
+ func add1(a) {
+   return a + 1;
+ }
+
+githubRepo https://github.com/brwhale/KataScript
+ stars 104
+ forks 11
+ subscribers 4
+ created 2020
+ updated 2025
+ description A simple scripting language
+ issues 7

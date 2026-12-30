@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id alexscript
+name AlexScript
+appeared 2025
+tags pl
+website https://www.alexscript.pl
+description AlexScript is an interpreted scripting language with a fully Polish syntax, written from scratch in Ruby:
+writtenIn ruby
+
+isOpenSource true
+
+example
+ asynchroniczna funkcja pobierz(id) {
+     czekaj uspij(100)
+     zwroc "data #{id}"
+ }
+ 
+ asynchroniczna funkcja main() {
+     niech a = uruchom_rownolegle(fn() { czekaj pobierz(1) })
+     niech b = uruchom_rownolegle(fn() { czekaj pobierz(2) })
+     niech c = uruchom_rownolegle(fn() { czekaj pobierz(3) })
+ 
+     # All three run in parallel — total ~100ms, not 300ms.
+     pokazl czekaj a
+     pokazl czekaj b
+     pokazl czekaj c
+ }
+ 
+ uruchom(main)
+
+githubRepo https://github.com/N3BCKN/alexscript
+ stars 18
+ forks 0
+ subscribers 2
+ created 2025
+ updated 2026
+ issues 0

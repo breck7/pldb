@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id advsys
+name AdvSys
+appeared 2017
+creators David Betz
+tags pl
+website https://github.com/dbetz/advsys
+description AdvSys - A Language for Writing Text Adventure Games
+writtenIn c
+
+isOpenSource true
+
+example
+ CC?=propeller-elf-gcc
+ 
+ CFLAGS=-Wall -Os
+ 
+ ifeq ($(CC),cc)
+ EXT=
+ endif
+ 
+ ifeq ($(CC),propeller-elf-gcc)
+ CFLAGS += -mcmm
+ EXT=.elf
+ endif
+ 
+ COBJS=\
+ advcom.o \
+ advavl.o \
+ advcio.o \
+ advexp.o \
+ advfcn.o \
+ advscn.o
+ 
+ IOBJS=\
+ advexe.o \
+ advdbs.o \
+ adviio.o \
+ advint.o \
+ advmsg.o \
+ advprs.o \
+
+githubRepo https://github.com/dbetz/advsys
+ stars 35
+ forks 4
+ subscribers 1
+ created 2017
+ updated 2017
+ description AdvSys - A Language for Writing Text Adventure Games
+ issues 0

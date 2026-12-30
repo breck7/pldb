@@ -1,0 +1,42 @@
+../code/conceptPage.scroll
+
+id openxion
+name OpenXION
+appeared 2014
+tags pl
+website https://github.com/kreativekorp/openxion
+description XION is an xTalk language similar to the ones used by HyperCard, SuperCard, and Runtime Revolution. OpenXION (OH-pen-EK-shun) is the reference implementation of the XION scripting language, an open standard.
+writtenIn java
+
+example
+ #!/usr/bin/xion
+ 
+ function factor theNumber
+   put empty into theFactors
+   repeat with theDivisor = 2 to the sqrt of theNumber
+     repeat while theNumber mod theDivisor is zero
+       put theDivisor & "*" after theFactors
+       divide theNumber by theDivisor
+     end repeat
+     if theNumber is one then exit repeat
+   end repeat
+   if theNumber is not one
+   then put theNumber after theFactors
+   else delete last char of theFactors
+   return theFactors
+ end factor
+ 
+ repeat
+   ask "Number to factor:"
+   if it is empty or the result is "Cancel" then exit repeat
+   else put factor(it)
+ end repeat
+
+githubRepo https://github.com/kreativekorp/openxion
+ stars 77
+ forks 64
+ subscribers 8
+ created 2014
+ updated 2026
+ description OpenXION - Reference Implementation of the XION Scripting Language
+ issues 2

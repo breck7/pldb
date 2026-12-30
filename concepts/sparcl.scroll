@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id sparcl
+name sparcl
+appeared 2020
+creators Kazutaka Matsuda
+tags pl
+website https://github.com/kztk-m/sparcl
+description Sparcl: A Language for Partially-Invertible Computation. This is an implementation of a system presented in the paper: Kazutaka Matsuda and Meng Wang: Sparcl: A Language for Partially-Invertible Computation, ICFP 2020.
+writtenIn haskell
+
+example
+ sig app : p <= q => (a # p -> b) # r -> a # q -> b
+ def app f x = f x
+
+githubRepo https://github.com/kztk-m/sparcl
+ stars 22
+ forks 4
+ subscribers 1
+ created 2020
+ updated 2026
+ description Copied from https://bitbucket.org/kztk/partially-reversible-lang-impl/
+ issues 1

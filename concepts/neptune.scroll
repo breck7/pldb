@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id neptune
+name Neptune
+appeared 2021
+creators Srinivasa Mahesh
+tags pl
+website https://github.com/Srinivasa314/neptune-lang
+description A fast, a dynamically typed, concurrent and embeddable scripting language.
+writtenIn rust
+
+isOpenSource true
+
+example
+ function fib(n)
+     if n < 2 then
+         return n
+     end
+     return fib(n-1)+fib(n-2)
+ end
+ 
+ local time = os.clock()
+ print(fib(33))
+ print((os.clock()-time)*1000)
+
+githubRepo https://github.com/Srinivasa314/neptune-lang
+ stars 44
+ forks 0
+ subscribers 3
+ created 2021
+ updated 2022
+ description A fast, concurrent and embeddable scripting language
+ issues 1

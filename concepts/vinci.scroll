@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id vinci
+name Vinci
+appeared 2021
+creators Andrzej Swatowski
+tags pl
+website https://github.com/swtwsk/vinci-lang
+description A proof-of-concept compiler targeting SPIR-V for a toy ML functional shading language.
+writtenIn haskell
+
+isOpenSource true
+
+example
+ let ceil_div x =
+   let rec x i =
+     if x < 0.2
+     then (if 1.0 < i then 1.0 else i)
+     else rec (x - 0.2) (i + 0.1)
+   in rec x 0.0
+ ;;
+ 
+ let frag (_ : Uniforms) (ins : FragIns) =
+   let gray = ceil_div ins.fragColor.x in
+   FragOuts {
+     outColor = (gray, gray, gray, 1.0)
+   }
+ ;;
+
+githubRepo https://github.com/swtwsk/vinci-lang
+ stars 16
+ forks 0
+ subscribers 1
+ created 2021
+ updated 2021
+ description A proof-of-concept compiler targeting SPIR-V for a toy ML functional shading language
+ issues 0

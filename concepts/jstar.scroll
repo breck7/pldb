@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id jstar
+name J*
+appeared 2018
+creators Fabrizio Pietrucci
+tags pl
+website https://bamless.github.io/jstar/demo
+description J* is a dynamic embeddable scripting language designed to be as easy as possible to embed into another program.
+writtenIn c
+
+isOpenSource true
+
+example
+ J*>> var helloWorld = 'Hello, World!'
+ J*>> print(helloWorld)
+ Hello, World!
+ J*>> _
+
+githubRepo https://github.com/bamless/jstar
+ stars 128
+ forks 11
+ subscribers 5
+ created 2018
+ updated 2026
+ description A lightweight embeddable scripting language
+ issues 2

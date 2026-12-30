@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id prowl
+name Prowl
+appeared 2022
+tags pl
+website https://github.com/UberPyro/prowl
+description The Prowl Language is a statically-typed stack-based programming language that draws from a wide range of inspirations, mainly functional, logic, and stack-based languages.
+writtenIn ocaml
+
+example
+ let fib-step m n = m + n & m ->
+ let fib n = 1 0 fib-step{n - 1} _ | 0 ->
+ to-int fib
+
+githubRepo https://github.com/UberPyro/prowl
+ stars 42
+ forks 1
+ subscribers 3
+ created 2022
+ updated 2023
+ description WIP stack language that uses regex for control flow
+ issues 0

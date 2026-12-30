@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id kobol
+name kobol
+appeared 2026
+tags pl
+website https://kobol-lang.org/
+description Kobol is a JVM-hosted programming language that preserves what makes COBOL enduringly valuable — English-like readability, first-class decimal arithmetic, data-first structure, and suitability for long-lived business programs — while bringing that same clarity to ordinary JVM...
+writtenIn kotlin
+
+isOpenSource true
+
+example
+ -- hello.kbl
+ LET name = "World"
+ DISPLAY "Hello, {name}!"
+
+githubRepo https://github.com/kobol-lang/kobol
+ stars 11
+ forks 1
+ subscribers 0
+ created 2026
+ updated 2026
+ description Kobol - A Modern COBOL-Inspired Language for the JVM
+ issues 0

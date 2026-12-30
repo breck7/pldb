@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id pinafore
+name Pinafore
+appeared 2017
+creators Ashley Yakeley
+tags pl
+website https://pinafore.info/
+description Pinafore is a language that allows you to structure information and create user interfaces for it. Currently it's at the "proof of concept" stage. You can build it from source and run it.
+writtenIn haskell
+
+isOpenSource true
+
+example
+ #!/usr/bin/env pinafore1
+ with Env.
+ do {
+     outputLn $ "scriptName: " <>.Text scriptName;
+     for_ arguments $ fn arg => outputLn $ "argument: " <>.Text arg;
+ }
+
+githubRepo https://github.com/AshleyYakeley/Truth
+ stars 34
+ forks 0
+ subscribers 1
+ created 2017
+ updated 2026
+ description Changes and Pinafore projects.
+ issues 71

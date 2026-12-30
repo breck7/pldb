@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id magnet
+name Magnet
+appeared 2012
+creators Marcel Klehr
+tags pl
+website https://github.com/marcelklehr/magnet
+description Magnet is an object-oriented programming language, that is prototype-based to the point of real types being absent in favor of duck types.
+writtenIn javascript
+
+example
+ 'Hello':split.each({char :: puts char})
+
+githubRepo https://github.com/marcelklehr/magnet
+ stars 7
+ forks 0
+ subscribers 1
+ created 2012
+ updated 2012
+ description An experiment: A duck-typed, object-oriented, syntax-driven (and potentially awesome) programming language.
+ issues 10
