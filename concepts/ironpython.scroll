@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id ironpython
+name IronPython
+appeared 2014
+tags pl
+website https://ironpython.net/
+description IronPython is an open-source implementation of the Python programming language which is tightly integrated with .NET. IronPython can use .NET and Python libraries, and other .NET languages can use Python code just as easily.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ import clr
+ clr.AddReference("System.Windows.Forms")
+ from System.Windows.Forms import MessageBox, MessageBoxButtons
+ 
+ MessageBox.Show("Hello World!", "Greetings", MessageBoxButtons.OKCancel)
+
+githubRepo https://github.com/IronLanguages/ironpython3
+ stars 2768
+ forks 322
+ subscribers 130
+ created 2014
+ updated 2026
+ description Implementation of Python 3.x for .NET Framework that is built on top of the Dynamic Language Runtime.
+ issues 250

@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id letlang
+name Letlang
+appeared 2020
+creators David Delassus
+tags pl
+website https://letlang.dev
+description Functional language with a powerful type system.
+writtenIn rust
+
+isOpenSource true
+
+example
+ module hello::main;
+ 
+ from std::io import { println };
+ 
+ let pub main: func[() -> @ok] {
+   () -> {
+     println("hello world");
+   },
+ };
+
+githubRepo https://github.com/linkdd/letlang
+ stars 176
+ forks 1
+ subscribers 3
+ created 2020
+ updated 2024
+ description Functional language with a powerful type system.
+ issues 1

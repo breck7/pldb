@@ -1,0 +1,40 @@
+../code/conceptPage.scroll
+
+id ironahk
+name IronAHK
+appeared 2010
+tags pl
+website https://autohotkey.com/board/topic/50354-ironahk-alpha-cross-platform-net-rewrite-of-autohotkey/
+description IronAHK is a rewrite of AutoHotkey, a powerful and easy to use scripting language for automation on the desktop.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ ﻿i = 500000
+ a = 3
+ 
+ Process, Priority, , R
+ b = %a%
+ 
+ s0 := A_TickCount
+ 
+ Loop, %i%
+ {
+   a++
+   a--
+ }
+ 
+ s1 := A_TickCount
+ 
+ result := a == b ? "pass" : "fail"
+ FileAppend, % s1 - s0 . " (" . result . ")", *
+
+githubRepo https://github.com/Paris/IronAHK
+ stars 414
+ forks 74
+ subscribers 1
+ created 2010
+ updated 2018
+ description Cross platform .NET rewrite of the popular AutoHotkey scripting language for desktop automation.
+ issues 23

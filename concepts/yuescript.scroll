@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id yuescript
+name Yuescript
+appeared 2017
+tags pl
+website https://yuescript.org
+description Yuescript is a Moonscript dialect.
+writtenIn lua
+
+isOpenSource true
+
+example
+ require("yue")("main") -- require `main.yue`
+ 
+ local yue = require("yue")
+ local codes, err, globals = yue.to_lua([[
+ f = -> print "hello world"
+ f!
+ ]],{
+   implicit_return_root = true,
+   reserve_line_number = true,
+   lint_global = true
+ })
+
+githubRepo https://github.com/IppClub/YueScript
+ stars 625
+ forks 45
+ subscribers 13
+ created 2017
+ updated 2026
+ description A delightful language that compiles to Lua
+ issues 62

@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id hgsl
+name HGSL
+appeared 2022
+tags pl
+website https://github.com/saharan/HGSL
+description A shading language that can be compiled into GLSL ES 3.0.
+writtenIn haxe
+
+isOpenSource true
+
+example
+ import hgsl.Global.*;
+ import hgsl.Types;
+ import hgsl.ShaderMain;
+ 
+ class Shader extends ShaderMain {
+   function vertex():Void { // vertex shader entrypoint
+   }
+ 
+   function fragment():Void { // fragment shader entrypoint
+   }
+ }
+
+githubRepo https://github.com/saharan/HGSL
+ stars 156
+ forks 2
+ subscribers 7
+ created 2022
+ updated 2023
+ description A shading language that can be compiled into GLSL ES 3.0
+ issues 4

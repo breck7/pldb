@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id magmide
+name Magmide
+appeared 2020
+tags pl
+website https://github.com/magmide/magmide
+description A dependently-typed language intended to make provably correct code possible for working software engineers.
+
+example
+          represents and
+            implements
+   +------------+------------+
+   |            |            |
+   |            |            |
+   v            |            |
+ Logic          +---------> Host
+   |                         ^
+   |                         |
+   |                         |
+   +-------------------------+
+         logically defines
+           and verifies
+
+githubRepo https://github.com/magmide/magmide
+ stars 877
+ forks 16
+ subscribers 50
+ created 2020
+ updated 2026
+ description A dependently-typed proof language intended to make provably correct bare metal code possible for working software engineers.
+ issues 0

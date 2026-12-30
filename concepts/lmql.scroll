@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id lmql
+name LMQL
+appeared 2022
+tags pl
+website https://lmql.ai
+description LMQL is a programming language for large language models (LLMs) based on a superset of Python.
+writtenIn python
+
+isOpenSource true
+
+example
+ "Greet LMQL:[GREETINGS]\n" where stops_at(GREETINGS, ".") and not "\n" in GREETINGS
+ 
+ if "Hi there" in GREETINGS:
+     "Can you reformulate your greeting in the speech of \
+      victorian-era English: [VIC_GREETINGS]\n" where stops_at(VIC_GREETINGS, ".")
+ 
+ "Analyse what part of this response makes it typically victorian:\n"
+ 
+ for i in range(4):
+     "-[THOUGHT]\n" where stops_at(THOUGHT, ".")
+ 
+ "To summarize:[SUMMARY]"
+
+githubRepo https://github.com/eth-sri/lmql
+ stars 4235
+ forks 225
+ subscribers 19
+ created 2022
+ updated 2025
+ description A language for constraint-guided and efficient LLM programming.
+ issues 123

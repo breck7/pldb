@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id derw
+name Derw
+appeared 2021
+tags pl
+website https://github.com/eeue56/derw
+description An Elm-inspired language that transpiles to TypeScript.
+writtenIn typescript
+
+isOpenSource true
+
+example
+ generateTypeAlias: TypeAlias -> string
+ generateTypeAlias syntax =
+     let
+         properties: string
+         properties =
+             List.map generateProperty syntax.properties
+                 |> (\y -> y.join ",\n    ")
+ 
+         typeDef: string
+         typeDef =
+             generateType syntax.type
+     in
+         if syntax.properties.length == 0 then
+             `type alias ${typeDef} = {\n}`
+         else
+             `type alias ${typeDef} = {\n    ${properties}\n}`
+
+githubRepo https://github.com/eeue56/derw
+ stars 381
+ forks 9
+ subscribers 11
+ created 2021
+ updated 2025
+ description An Elm-inspired language that transpiles to TypeScript
+ issues 2

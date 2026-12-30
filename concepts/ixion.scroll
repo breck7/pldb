@@ -1,0 +1,40 @@
+../code/conceptPage.scroll
+
+id ixion
+name Ixion
+appeared 2024
+tags pl
+website https://github.com/IxionLang/Ixion
+description Ixion is a compiled programming language for the jvm platform, combining modern OOP and FP. Written in pure java.
+writtenIn kotlin
+
+isOpenSource true
+
+example
+ use <std>
+ 
+ type Tree[T] = enum {
+   Leaf(value: T),
+   Node(left: Tree[T], right: Tree[T]),
+ }
+ 
+ def mapTree[A, B](tree: Tree[A], f: (A) => B): Tree[B] {
+   return case tree {
+     Tree::Leaf(value) => Tree::Leaf(f(value)),
+     Tree::Node(left, right) => Tree::Node(mapTree(left, f), mapTree(right, f)),
+   }
+ }
+ 
+ def main() {
+   let tree = Tree::Node(Tree::Leaf(-1), Tree::Leaf(7))
+   std::println(mapTree(tree, lambda (n) { return n > 0 }))
+ }
+
+githubRepo https://github.com/ixionlang/ixion
+ stars 354
+ forks 17
+ subscribers 9
+ created 2024
+ updated 2026
+ description A modern functional compiled programming language for the JVM platform. website: https://ixionlang.ru/
+ issues 4

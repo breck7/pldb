@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id shiika
+name Shiika
+appeared 2017
+tags pl
+website https://github.com/shiika-lang/shiika
+description Shiika is a statically-typed programming language that makes me most productive.
+writtenIn rust
+
+isOpenSource true
+
+example
+ class A
+   def fib(n: Int) -> Int
+     if n < 3
+       1
+     else
+       fib(n-1) + fib(n-2)
+     end
+   end
+ end
+ p A.new.fib(34)
+
+githubRepo https://github.com/shiika-lang/shiika
+ stars 240
+ forks 16
+ subscribers 5
+ created 2017
+ updated 2026
+ description A statically-typed programming language
+ issues 61

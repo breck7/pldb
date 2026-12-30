@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id lox
+name Lox
+appeared 2017
+creators Bob Nystrom
+tags pl
+website http://www.craftinginterpreters.com/
+description jlox & clox implementations of educational Lox language from great book "Crafting Interpreters".
+
+example
+ fun fib(n) {
+   if (n < 2) return n;
+   return fib(n - 2) + fib(n - 1);
+ }
+ 
+ var start = clock();
+ print fib(35) == 9227465;
+ print clock() - start;
+
+githubRepo https://github.com/munificent/craftinginterpreters
+ stars 11257
+ forks 1322
+ subscribers 167
+ created 2017
+ updated 2026
+ description Repository for the book "Crafting Interpreters"
+ issues 149

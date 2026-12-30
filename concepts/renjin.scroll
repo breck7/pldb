@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id renjin
+name Renjin
+appeared 2012
+tags pl
+website https://www.renjin.org
+description JVM-based interpreter for the R language for the statistical analysis.
+writtenIn r
+
+isOpenSource true
+
+example
+ <dependencies>
+   <dependency>
+     <groupId>org.renjin</groupId>
+     <artifactId>renjin-script-engine</artifactId>
+     <version>RELEASE</version>
+   </dependency>
+ </dependencies>
+ <repositories>
+   <repository>
+     <id>bedatadriven</id>
+     <name>bedatadriven public repo</name>
+     <url>https://nexus.bedatadriven.com/content/groups/public/</url>
+   </repository>
+ </repositories>
+
+githubRepo https://github.com/bedatadriven/renjin
+ stars 518
+ forks 82
+ subscribers 33
+ created 2012
+ updated 2023
+ description JVM-based interpreter for the R language for the statistical analysis.
+ issues 101

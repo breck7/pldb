@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id sharpts
+name SharpTS
+appeared 2026
+creators Nick Nassiri
+tags pl
+website https://sharpts.dev
+description SharpTS is an implementation of a TypeScript which runs in the .net virtual machine.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ interface Greeting {
+   name: string;
+ }
+ 
+ const greeting: Greeting = { name: "SharpTS" };
+ console.log(`Hello, ${greeting.name}!`);
+
+githubRepo https://github.com/nickna/SharpTS
+ stars 177
+ forks 10
+ subscribers 0
+ created 2026
+ updated 2026
+ description Compile TypeScript to .NET IL; Use .NET classes in Typescript
+ issues 175

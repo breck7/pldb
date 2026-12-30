@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id cppfront
+name Cppfront
+appeared 2021
+creators Herb Sutter
+tags pl
+website https://github.com/hsutter/cppfront
+description Cppfront is an experimental compiler from a potential C++ 'syntax 2' (Cpp2) to today's 'syntax 1' (Cpp1), to learn some things, prove out some concepts, and share some ideas.
+writtenIn cpp
+
+example
+ //  Step 1: rename .cpp to .cpp2
+ 
+ #include <iostream>
+ #include <string>
+ 
+ #pragma auto_inline(on)
+ 
+ //  Here's a sample Syntax 1 "Hello world"...
+ 
+ auto main() -> int
+ {
+     auto s = std::string{"world\n"};
+     std::cout << "Hello " << s;
+ }
+
+githubRepo https://github.com/hsutter/cppfront
+ stars 6024
+ forks 274
+ subscribers 108
+ created 2021
+ updated 2026
+ description A personal experimental C++ Syntax 2 -> Syntax 1 compiler
+ issues 204

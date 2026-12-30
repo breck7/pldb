@@ -1,0 +1,47 @@
+../code/conceptPage.scroll
+
+id figaro
+name Figaro
+appeared 2013
+tags pl
+website https://github.com/charles-river-analytics/figaro
+description Figaro is a probabilistic programming language that supports development of very rich probabilistic models and provides reasoning algorithms that can be applied to models to draw useful conclusions from evidence.
+
+example
+ /*
+  * Test.scala
+  * Test runner for com.cra.figaro.test.example.
+  *
+  * Created By:      Avi Pfeffer (apfeffer@cra.com)
+  * Creation Date:   Jan 1, 2009
+  *
+  * Copyright 2017 Avrom J. Pfeffer and Charles River Analytics, Inc.
+  * See http://www.cra.com or email figaro@cra.com for information.
+  *
+  * See http://www.github.com/p2t2/figaro for a copy of the software license.
+  */
+ 
+ package com.cra.figaro.test.example
+ 
+ private object Test {
+   def main(args: Array[String]) = {
+     (new OpenUniverseTest).execute()
+     (new BayesianNetworkTest).execute()
+     (new SimpleMovieTest).execute()
+     (new MutableMovieTest).execute()
+     (new SmokersTest).execute()
+     (new FirmsTest).execute()
+     (new MultiValuedTest).execute()
+     (new SingleDecisionTest).execute()
+     (new MultiDecisionTest).execute()
+ 
+   }
+
+githubRepo https://github.com/charles-river-analytics/figaro
+ stars 759
+ forks 147
+ subscribers 82
+ created 2013
+ updated 2022
+ description Figaro Programming Language and Core Libraries
+ issues 122

@@ -1,0 +1,41 @@
+../code/conceptPage.scroll
+
+id cat9
+name Cat9
+appeared 2022
+creators Bjorn Stahl
+tags pl
+website https://github.com/letoram/cat9
+description Cat9 is a user shell script for LASH - a command-line shell that discriminates against terminal emulators, written in Lua.
+writtenIn lua
+
+isOpenSource true
+
+example
+ return
+ {
+   mail = {
+     client = {"/usr/bin/himalaya", "-o", "json"},
+     page_size = 512,
+     show_from = 20,
+     read = {bc = tui.colors.text, fc = tui.colors.text},
+     unread = {bc = tui.colors.text, fc = tui.colors.label},
+     important = {bc = tui.colors.text, fc = tui.colors.alert},
+     error = {bc = tui.colors.text, fc = tui.colors.alert},
+     action = {bc = tui.colors.text, fc = tui.colors.ref_green},
+     strong_action = {bc = tui.colors.ref_red, fc = tui.colors.text},
+     header_label = {fc = tui.colors.label, bc = tui.colors.label},
+     header_data = {fc = tui.colors.ref_green, bc = tui.colors.text},
+     body = {fc = tui.colors.text, bc = tui.colors.text},
+     new_mode = "join-r"
+   }
+ }
+
+githubRepo https://github.com/letoram/cat9
+ stars 530
+ forks 19
+ subscribers 12
+ created 2022
+ updated 2025
+ description A User shell for LASH
+ issues 3

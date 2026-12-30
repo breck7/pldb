@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id lispe
+name LispE
+appeared 2020
+tags pl
+website https://github.com/naver/lispe
+description A _Lisp_ implementation with _Data Structure_, _Arithmetic Type_, _Array Instructions_, _Pattern Matching_ and many many different instructions and libraries. _LispE_ is a mix of functional and array languages.
+writtenIn c
+
+example
+ (cons 'a '(b c)) ; (a b c)
+ (cdr '(a b c d e)) ; '(b c d e)
+ (car '(a b c d e)) ; 'a
+ 
+ (+ 10 20 (* 3 4)) ; 42
+ 
+ (list 'a 'b 'c 'd 'e) ; (a b c d e)
+ 
+ ; It also provides some built-in types to handle numbers
+ 
+ (setq l1 (integers 1 2 3))
+ (setq l2 (integers 4 5 6))
+ 
+ ; We can then add these lists together
+ (+ l1 l2) ; 5 7 9
+ 
+ ; or strings
+ 
+ (setq s1 (strings "a" "b" "c"))
+ (setq s2 (strings "d" "e" "f"))
+ 
+ ; We can then add these lists together
+ (+ s1 s2) ; ("ad" "be" "cf")
+ 
+ ; Lists are treated as vectors
+ 
+ (@ s1 1) ; "b"
+ (@ l1 2) ; 3
+ 
+ ; You can loop in a list
+ (loop i s1 (println i))
+
+githubRepo https://github.com/naver/lispe
+ stars 611
+ forks 19
+ subscribers 8
+ created 2020
+ updated 2026
+ description An implementation of a full fledged Lisp interpreter with Data Structure, Pattern Programming and High level Functions with Lazy Evaluation à la Haskell.
+ issues 1

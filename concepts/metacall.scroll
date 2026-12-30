@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id metacall
+name MetaCall
+appeared 2018
+tags pl
+website https://metacall.io
+description MetaCall is an extensible, embeddable, and interoperable cross-platform polyglot runtime. It supports NodeJS, Vanilla JavaScript, TypeScript, Python, Ruby, C#, Java, WASM, Go, C, C++, Rust, D, Cobol and more.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ def sum(a, b):
+   return a + b
+
+githubRepo https://github.com/metacall/core
+ stars 1846
+ forks 310
+ subscribers 15
+ created 2018
+ updated 2026
+ description MetaCall: The ultimate polyglot programming experience.
+ issues 133

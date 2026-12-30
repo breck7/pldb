@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id silice
+name Silice
+appeared 2019
+tags pl
+website https://github.com/sylefeb/Silice
+description A language for hardcoding algorithms into FPGA hardware
+writtenIn cpp
+
+example
+ 1  algorithm main(output uint8 led) {
+ 2    uint28 counter = 0;      // a 28 bits unsigned integer
+ 3    led := counter[20,8];    // LEDs updated every clock with the 8 most significant bits
+ 4    while (1) {              // forever
+ 5      counter = counter + 1; // increment counter
+ 6    }
+ 7  }
+
+githubRepo https://github.com/sylefeb/Silice
+ stars 1435
+ forks 114
+ subscribers 41
+ created 2019
+ updated 2026
+ description Silice is an easy-to-learn, powerful hardware description language, that simplifies designing hardware algorithms with parallelism and pipelines.
+ issues 70

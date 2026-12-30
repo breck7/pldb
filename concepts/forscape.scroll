@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id forscape
+name Forscape
+appeared 2021
+creators John Till
+tags pl
+website https://github.com/JohnDTill/Forscape
+description Scientific computing language.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ alg cursedFactorial(n){
+     alg recursive(){
+         next = cursedFactorial(n-1)
+         return n*next()
+     }
+     alg stop() return 1
+     if(n > 1) return recursive
+     else return stop
+ }
+ 
+ curse = cursedFactorial(5)
+ print(curse())
+
+githubRepo https://github.com/JohnDTill/Forscape
+ stars 200
+ forks 6
+ subscribers 5
+ created 2021
+ updated 2025
+ description Scientific computing language
+ issues 1

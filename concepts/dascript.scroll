@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id dascript
+name daScript
+appeared 2018
+tags pl
+website https://daslang.io
+description high-performance statically strong typed scripting language.
+
+isOpenSource true
+
+example
+ cmake -Bbuild -DCMAKE_BUILD_TYPE=Release
+ cmake --build build --target daslang --config Release
+
+githubRepo https://github.com/GaijinEntertainment/daScript
+ stars 1230
+ forks 133
+ subscribers 24
+ created 2018
+ updated 2026
+ description daslang - high-performance statically strong typed scripting language
+ issues 82

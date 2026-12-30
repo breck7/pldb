@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id feral
+name Feral
+appeared 2020
+tags pl
+website https://feral-lang.github.io/Book
+description Feral is a dynamically typed, imperative, interpreted language which revolves (to most extent) around the idea of minimalism.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ let Struct = struct(member = 5);
+ let instance = Struct(); # default instantiation
+ instance.member = 10;
+
+githubRepo https://github.com/Feral-Lang/Feral
+ stars 150
+ forks 10
+ subscribers 4
+ created 2020
+ updated 2026
+ description Feral programming language reference implementation
+ issues 0

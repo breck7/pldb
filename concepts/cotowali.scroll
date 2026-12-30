@@ -1,0 +1,59 @@
+../code/conceptPage.scroll
+
+id cotowali
+name Cotowali
+appeared 2021
+tags pl
+website https://github.com/cotowali/cotowali
+description A statically typed scripting language that transpile into POSIX sh
+writtenIn v
+
+isOpenSource true
+
+example
+ fn fib(n: int): int {
+   if n < 2 {
+     return n
+   }
+   return fib(n - 1) + fib(n - 2)
+ }
+ 
+ fn int |> twice() |> int {
+    var n = 0
+    read(&n)
+    return n * 2
+ }
+ 
+ assert(fib(6) == 8)
+ assert((fib(6) |> twice()) == 16)
+ 
+ fn ...int |> sum() |> int {
+   var v: int
+   var res = 0
+   while read(&v) {
+     res += v
+   }
+   return res
+ }
+ 
+ fn ...int |> twice_each() |> ...int {
+   var n: int
+   while read(&n) {
+     yield n * 2
+   }
+ }
+ 
+ assert((seq(3) |> sum()) == 6)
+ assert((seq(3) |> twice_each() |> sum()) == 12)
+ 
+ // Call command by `@command` syntax with pipeline operator
+ assert(((1, 2) |> @awk('{print $1 + $2}')) == '3')
+
+githubRepo https://github.com/cotowali/cotowali
+ stars 616
+ forks 10
+ subscribers 1
+ created 2021
+ updated 2025
+ description A statically typed scripting language that transpile into POSIX sh
+ issues 0

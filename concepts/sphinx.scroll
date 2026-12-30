@@ -1,0 +1,49 @@
+../code/conceptPage.scroll
+
+id sphinx
+name Sphinx
+appeared 2022
+tags pl
+website https://github.com/mwerezak/sphinx-lang
+description Sphinx is a dynamically typed programming language that is inspired by Lua and Python, and implemented entirely in Rust!
+writtenIn rust
+
+isOpenSource true
+
+example
+ var f = nil
+ var g = nil
+ 
+ begin
+     var value = "local"
+     fun f_()
+         print(repr(value))
+         nonlocal value = "after f"
+         print(repr(value))
+     end
+     f = f_
+ 
+     fun g_()
+         print(repr(value))
+         nonlocal value = "after g"
+         print(repr(value))
+     end
+     g = g_
+ end
+ 
+ f()
+ # expect: local
+ # expect: after f
+ 
+ g()
+ # expect: after f
+ # expect: after g
+
+githubRepo https://github.com/mwerezak/sphinx-lang
+ stars 289
+ forks 12
+ subscribers 4
+ created 2022
+ updated 2024
+ description An intepreter for a simple dynamic language written in Rust
+ issues 0

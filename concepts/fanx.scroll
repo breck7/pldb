@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id fanx
+name Fanx
+appeared 2018
+tags pl
+website https://github.com/fanx-dev/fanx
+description Fanx is a full-stack programming language base on Fantom. It is an object oriented and static typing language with elegant libraries.
+writtenIn fantom
+
+isOpenSource true
+
+example
+ // Hello from Fanx!
+ class HelloWorld
+ {
+   static fun main()
+   {
+     echo("Hello, World!")
+   }
+ }
+
+githubRepo https://github.com/fanx-dev/fanx
+ stars 166
+ forks 10
+ subscribers 8
+ created 2018
+ updated 2024
+ description A full-stack programming language
+ issues 2

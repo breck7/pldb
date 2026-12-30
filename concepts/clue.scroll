@@ -1,0 +1,54 @@
+../code/conceptPage.scroll
+
+id clue
+name Clue
+appeared 2021
+tags pl
+website https://crates.io/crates/clue
+description Clue is a programming language that compiles into Lua code with a syntax similar to languages like C or Rust.
+writtenIn rust
+
+isOpenSource true
+
+example
+ @ifos linux {
+   @define GREETING "Hello, Linux user "
+ } @else_ifos macos {
+   @define GREETING "Hello, MacOS user "
+ } @else {
+   @define GREETING "Hello, Windows user "
+ }
+ 
+ @macro GREET(target) { $GREETING .. $target .. "!" }
+ 
+ print($GREET!("Maiori"))
+ 
+ local fn add(x = 0, y = 0) {
+     return x + y
+ }
+ 
+ global n = 1
+ 
+ while n < 10 {
+     n += add($, $)
+     match n {
+         3 => {
+             continue
+         }
+         4 if x => {
+             break
+         }
+         default => {
+             print(n < 3 ? n : -n)
+         }
+     }
+ }
+
+githubRepo https://github.com/ClueLang/Clue
+ stars 379
+ forks 11
+ subscribers 5
+ created 2021
+ updated 2025
+ description C/Rust like programming language that compiles into Lua code
+ issues 19

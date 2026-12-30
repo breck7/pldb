@@ -1,0 +1,47 @@
+../code/conceptPage.scroll
+
+id objeck
+name Objeck
+appeared 2014
+creators Randy Hollines
+tags pl
+website https://objeck.org
+description Objeck is an object-oriented programming language with functional features. Objeck emphasizes, expression, simplicity, portability, and scalability. The programming environment consists of a compiler, virtual machine, and command line debugger with IDE plugins.
+writtenIn cpp
+
+example
+ use API.MCP, Data.JSON;
+ 
+ class Tools {
+   #~
+   Greet a person.
+   @tool
+   @readonly
+   @param name who to greet
+   ~#
+   function : Greet(name : String) ~ String {
+     return "Hello, {$name}";
+   }
+ 
+   function : Main(args : String[]) ~ Nil {
+     server := McpService->New("greeter", "1.0.0");
+     Tools->McpTools(server);
+ 
+     client := McpClient->InProcess(server);
+     client->Initialize("demo", "1.0");
+     each(tool in client->ListTools()) {
+       "{$tool->GetName()}: {$tool->GetDescription()}"->PrintLine();
+       tool->GetInputSchema()->ToString()->PrintLine();
+     };
+     client->CallTool("greet", "{\"name\":\"Ada\"}")->GetText()->PrintLine();
+   }
+ }
+
+githubRepo https://github.com/objeck/objeck-lang
+ stars 168
+ forks 13
+ subscribers 3
+ created 2014
+ updated 2026
+ description Object-oriented and functional language with a JIT-compiled VM for AMD64 and ARM64, built-in ML, NLP, computer-vision and LLM libraries, and a browser playground. Small, cross-platform and fast.
+ issues 11

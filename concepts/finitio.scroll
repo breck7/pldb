@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id finitio
+name Finitio
+appeared 2014
+tags pl
+website https://www.finitio.io
+description Finitio is a data language. For now, it is limited to a data definition language (DDL). Think "JSON/XML schema", but a slightly different way, that puts the emphasis on precision. Finitio comes with a dedicated type system for defining data and a theory, called information...
+
+example
+ <script setup lang="ts">
+ /** A single full-width panel, for outputs that have no counterpart. */
+ withDefaults(
+   defineProps<{
+     title?: string
+     badge?: string
+     tone?: 'neutral' | 'valid' | 'invalid'
+   }>(),
+   { title: 'output', badge: undefined, tone: 'neutral' },
+ )
+ </script>
+ 
+ <template>
+   <div class="not-prose my-8">
+     <CodeCard :title="title" :badge="badge" :tone="tone">
+       <slot />
+     </CodeCard>
+   </div>
+ </template>
+
+githubRepo https://github.com/enspirit/finitio
+ stars 396
+ forks 11
+ subscribers 16
+ created 2014
+ updated 2026
+ description Finitio is a language for validating, coercing and documenting data.
+ issues 18

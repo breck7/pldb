@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id quirrel
+name Quirrel
+appeared 2019
+tags pl
+website http://quirrel.io
+description Quirrel - Gaijin Entertainment dynamic script language (former Squirrel).
+writtenIn cpp
+
+isOpenSource true
+
+example
+ from "debug" import doc
+ 
+ function greet() {
+   @@"Prints a friendly greeting."
+   println("hi")
+ }
+ 
+ println("doc(greet) =", doc(greet))
+
+githubRepo https://github.com/GaijinEntertainment/quirrel
+ stars 232
+ forks 48
+ subscribers 12
+ created 2019
+ updated 2026
+ description Quirrel - Gaijin Entertainment dynamic script language
+ issues 7

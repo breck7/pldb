@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id leo
+name Leo
+appeared 2020
+tags pl
+website https://leo-lang.org/
+description Leo is a functional, statically-typed programming language built for writing private applications.
+writtenIn rust
+
+isOpenSource true
+
+example
+ # Download the source code
+ git clone https://github.com/ProvableHQ/leo
+ cd leo
+ 
+ # Install 'leo' and bundled plugins
+ cargo install --path crates/leo
+ cargo install --path crates/fmt
+
+githubRepo https://github.com/aleo-labs-protocol/leo
+ stars 4833
+ forks 724
+ subscribers 37
+ created 2020
+ updated 2026
+ description 🦁 The Leo Programming Language. A Programming Language for Formally Verified, Zero-Knowledge Applications
+ issues 182

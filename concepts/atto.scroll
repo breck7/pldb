@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id atto
+name atto
+appeared 2019
+creators Joshua Barretto
+tags pl
+website https://github.com/zesterer/atto
+description self-hosted functional programming language
+writtenIn rust
+
+example
+ fn f n is
+   if = n 0
+     1
+   * n f - n 1
+
+githubRepo https://github.com/zesterer/atto
+ stars 164
+ forks 6
+ subscribers 8
+ created 2019
+ updated 2019
+ description An insanely simple self-hosted functional programming language
+ issues 5

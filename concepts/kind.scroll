@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id kind
+name Kind
+appeared 2018
+tags pl
+website https://higherorderco.com
+description A minimal, efficient and practical programming language that aims to rethink functional programming from the scratch, and make it right.
+writtenIn haskell
+
+isOpenSource true
+
+example
+ packages: .
+ 
+ -- Enable -O2 optimization for all packages
+ package *
+   optimization: 2
+
+githubRepo https://github.com/HigherOrderCO/Kind
+ stars 3768
+ forks 151
+ subscribers 73
+ created 2018
+ updated 2025
+ description A modern proof language
+ issues 7

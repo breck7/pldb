@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id neva
+name Neva
+appeared 2021
+tags pl
+website https://nevalang.org
+description Next-generation programming language that solves programmers' problems
+writtenIn go
+
+isOpenSource true
+
+example
+ import {
+   fmt
+   runtime
+ }
+ 
+ def Main(start any) (stop any) {
+   println fmt.Println
+   panic runtime.Panic
+   ---
+   :start -> 'Hello, World!' -> println:data
+   println:res -> :stop
+   println:err -> panic
+ }
+
+githubRepo https://github.com/nevalang/neva
+ stars 1090
+ forks 42
+ subscribers 8
+ created 2021
+ updated 2026
+ description Dataflow programming language where you write a program as a message-passing graph and everything runs in parallel by default.
+ issues 149

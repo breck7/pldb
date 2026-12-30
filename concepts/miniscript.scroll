@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id miniscript
+name MiniScript
+appeared 2019
+tags pl
+website https://github.com/JoeStrout/miniscript
+description MiniScript is modern, elegant, easy to learn, and easy to embed in your own C#, C++ or Kotlin projects.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ // Countdown
+ // This is the tiniest Mini Micro demo.
+ // It shows basic looping, plus use of range, print, and wait.
+ 
+ for i in range(10,1)
+   print i + "..."
+   wait
+ end for
+ print "BLASTOFF!"
+
+githubRepo https://github.com/JoeStrout/miniscript
+ stars 389
+ forks 76
+ subscribers 26
+ created 2019
+ updated 2026
+ description source code of both C# and C++ implementations of the MiniScript scripting language
+ issues 53

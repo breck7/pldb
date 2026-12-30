@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id vox
+name Vox
+appeared 2017
+creators Andrey Penechko
+tags pl
+website https://github.com/MrSmith33/vox
+description Vox is a multiparadigm programming language inspired by D (60%), Jai (30%), and Zig (10%). Vox language compiler. AOT / JIT / Linker. Zero dependencies.
+writtenIn d
+
+isOpenSource true
+
+example
+ i32 fib(i32 number) {
+     if (number < 1) return 0;
+     if (number < 3) return 1;
+     return fib(number-1) + fib(number-2);
+ }
+ 
+ struct Point {
+     i32 x;
+     i32 y;
+ }
+ 
+ T min[T](T a, T b) {
+     if (a < b) return a;
+     return b;
+ }
+
+githubRepo https://github.com/MrSmith33/vox
+ stars 377
+ forks 18
+ subscribers 9
+ created 2017
+ updated 2025
+ description Vox language compiler. AOT / JIT / Linker. Zero dependencies
+ issues 1

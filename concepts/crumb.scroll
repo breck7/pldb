@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id crumb
+name Crumb
+appeared 2023
+creators Liam Ilan
+tags pl
+website https://github.com/liam-ilan/crumb
+description Crumb is a high level, functional, interpreted, dynamically typed, general-purpose programming language, with a terse syntax, and a verbose standard library.
+writtenIn c
+
+example
+ f = {
+   (print "Funky!")
+ }
+ 
+ (f) // prints "Funky"
+
+githubRepo https://github.com/liam-ilan/crumb
+ stars 441
+ forks 10
+ subscribers 5
+ created 2023
+ updated 2025
+ description The Crumb Programming Language
+ issues 1

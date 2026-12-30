@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id frawk
+name frawk
+appeared 2019
+creators Eli Rosenthal
+tags pl
+website https://github.com/ezrosent/frawk
+description an efficient awk-like language
+writtenIn rust
+
+isOpenSource true
+
+example
+ extern crate lalrpop;
+ 
+ fn main() {
+     lalrpop::Configuration::new()
+         .set_in_dir("src/parsing")
+         .process()
+         .unwrap();
+ }
+
+githubRepo https://github.com/ezrosent/frawk
+ stars 1316
+ forks 45
+ subscribers 15
+ created 2019
+ updated 2025
+ description an efficient awk-like language
+ issues 35

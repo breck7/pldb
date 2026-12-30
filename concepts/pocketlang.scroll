@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id pocketlang
+name Pocketlang
+appeared 2021
+creators Thakee Nathees
+tags pl
+website https://thakeenathees.github.io/pocketlang/
+description A lightweight, fast embeddable scripting language.
+writtenIn c
+
+isOpenSource true
+
+example
+ gcc -o pocket cli/*.c src/core/*.c src/libs/*.c -Isrc/include -lm -ldl
+
+githubRepo https://github.com/ThakeeNathees/pocketlang
+ stars 1553
+ forks 85
+ subscribers 19
+ created 2021
+ updated 2026
+ description A lightweight, fast embeddable scripting language.
+ issues 61

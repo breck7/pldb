@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id edward2
+name Edward2
+appeared 2019
+tags pl
+website https://github.com/google/edward2
+description Edward2 is a simple probabilistic programming language. It provides core utilities in deep learning ecosystems so that one can write models as probabilistic programs and manipulate a model's computation for flexible training and inference.
+
+isOpenSource true
+
+example
+ def logistic_regression(features):
+   """Bayesian logistic regression p(y | x) = int p(y | x, w, b) p(w, b) dwdb."""
+   coeffs = ed.Normal(loc=tf.zeros(features.shape[1]), scale=1., name="coeffs")
+   intercept = ed.Normal(loc=0., scale=1., name="intercept")
+   outcomes = ed.Bernoulli(
+       logits=tf.tensordot(features, coeffs, [[1], [0]]) + intercept,
+       name="outcomes")
+   return outcomes
+ 
+ num_features = 10
+ features = tf.random.normal([100, num_features])
+ outcomes = logistic_regression(features)
+ # <ed.RandomVariable 'outcomes/' shape=(100,) dtype=int32 numpy=
+ # array([1, 0, ... 0, 1], dtype=int32)>
+
+githubRepo https://github.com/google/edward2
+ stars 719
+ forks 78
+ subscribers 17
+ created 2019
+ updated 2026
+ description A simple probabilistic programming language.
+ issues 76

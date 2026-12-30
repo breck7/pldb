@@ -1,0 +1,49 @@
+../code/conceptPage.scroll
+
+id z-sharp
+name Z#
+appeared 2021
+tags pl
+website https://github.com/sam-astro/Z-Sharp
+description Z-Sharp is a custom programming language I made because I don't like c++ very much (Z-Sharp's interpreter is written in c++ though).
+writtenIn cpp
+
+isOpenSource true
+
+example
+ func Main()
+ {
+     int screenWidth = 500
+     int screenHeight = 500
+     ZS.Graphics.Init("Title of window", screenWidth, screenHeight)
+     // After graphics are initialized, the main function will not finish.
+     // Instead, Start() will be called a single time, then Update() every frame after that.
+ }
+ 
+ // Runs once at start of graphics initialization
+ func Start()
+ {
+     // Vec2 are initialized using function 'NVec2(x, y)'
+     Vec2 position = NVec2(250, 250)
+     Vec2 scale = NVec2(20, 20)
+     float rotation = 0
+ 
+     // Sprite object, stores (and loads from file) the texture, location, scale, and rotation
+     global Sprite exampleSprite = ZS.Graphics.Sprite("./square.png", position, scale, rotation)
+ }
+ 
+ // Executes each frame
+ func Update(deltaTime)
+ {
+     // Draws the image created in Start(). This is usually at the end of update.
+     ZS.Graphics.Draw(exampleSprite)
+ }
+
+githubRepo https://github.com/sam-astro/Z-Sharp
+ stars 747
+ forks 80
+ subscribers 14
+ created 2021
+ updated 2024
+ description Custom programming interpreter for ZSharp (Z#), a custom game programming language I made
+ issues 3

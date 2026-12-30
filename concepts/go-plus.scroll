@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id go-plus
+name Go+
+appeared 2015
+tags pl
+website https://xgo.dev
+description The Go+ programming language is designed for engineering, STEM education, and data science.
+writtenIn go
+
+isOpenSource true
+
+example
+ module YourModulePath
+ 
+ go 1.21 // llgo 1.0
+ 
+ require github.com/goplus/lib v0.7.0
+
+githubRepo https://github.com/goplus/xgo
+ stars 9505
+ forks 567
+ subscribers 162
+ created 2015
+ updated 2026
+ description XGo is a programming language that reads like plain English.
+ issues 49

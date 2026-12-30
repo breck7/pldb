@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id cowgol
+name Cowgol
+appeared 2017
+creators David Given
+tags pl
+website https://github.com/davidgiven/cowgol
+description A self-hosted Ada-inspired programming language for very small systems.
+writtenIn c
+
+isOpenSource true
+
+example
+ include "cowgol.coh";
+ 
+ print("Hello, world!\n");
+
+githubRepo https://github.com/davidgiven/cowgol
+ stars 278
+ forks 28
+ subscribers 9
+ created 2017
+ updated 2026
+ description A self-hosted Ada-inspired programming language for very small systems.
+ issues 25

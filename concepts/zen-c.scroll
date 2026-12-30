@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id zen-c
+name Zen C
+appeared 2026
+tags pl
+website https://zuhaitz-dev.github.io/zenc-lang/
+description Zen C is a modern systems programming language that compiles to human-readable GNU C/C11.
+writtenIn c
+
+isOpenSource true
+
+example
+ test "descriptive name" {
+     let a = 3;
+     assert(a > 0, "a should be positive");
+ }
+
+githubRepo https://github.com/Zuhaitz-dev/zenc-lang
+ stars 4315
+ forks 227
+ subscribers 40
+ created 2026
+ updated 2026
+ description Write like a high-level language, run like C.
+ issues 7

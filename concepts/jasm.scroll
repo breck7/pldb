@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id jasm
+name Jasm
+appeared 2022
+creators Ross Bamford
+tags pl
+website https://github.com/roscopeco/jasm
+description A JVM assembler for the modern age.
+writtenIn java
+
+isOpenSource true
+
+example
+ public class com/example/HelloWorld {
+     public static main([java/lang/String)V {
+         getstatic java/lang/System.out java/io/PrintStream
+         ldc "Hello, World"
+         invokevirtual java/io/PrintStream.println(java/lang/String)V
+         return
+     }
+ }
+
+githubRepo https://github.com/roscopeco/jasm
+ stars 474
+ forks 14
+ subscribers 7
+ created 2022
+ updated 2025
+ description A JVM assembler for the modern age
+ issues 6

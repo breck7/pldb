@@ -1,0 +1,43 @@
+../code/conceptPage.scroll
+
+id brython
+name Brython
+appeared 2014
+tags pl
+website https://github.com/brython-dev/brython
+description A Python 3 implementation for client-side web programming.
+writtenIn python
+
+isOpenSource true
+
+example
+ <html>
+ 
+     <head>
+         <script src="/path/to/brython.js"></script>
+     </head>
+ 
+     <body>
+ 
+         <script type="text/python">
+         from browser import bind, document, alert
+ 
+         @bind(document['mybutton'], 'click')
+         def echo(event):
+             alert(document["zone"].value)
+         </script>
+ 
+         <input id="zone"><button id="mybutton">click !</button>
+ 
+     </body>
+ 
+ </html>
+
+githubRepo https://github.com/brython-dev/brython
+ stars 6606
+ forks 538
+ subscribers 126
+ created 2014
+ updated 2026
+ description Brython (Browser Python) is an implementation of Python 3 running in the browser
+ issues 89

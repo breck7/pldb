@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id mbeddr
+name Mbeddr
+appeared 2012
+tags pl
+website https://github.com/mbeddr/mbeddr.core
+description mbeddr is a set of integrated and extensible languages for embedded software engineering, plus an IDE.
+
+isOpenSource true
+
+example
+ <?xml version="1.0" encoding="UTF-8"?>
+ <model ref="r:a302dcae-25f1-4bbc-b966-62be4a84499f(demo.expr.actions)">
+   <persistence version="9" />
+   <languages>
+     <use id="aee9cad2-acd4-4608-aef2-0004f6a1cdbd" name="jetbrains.mps.lang.actions" version="4" />
+   </languages>
+   <imports />
+   <registry />
+ </model>
+
+githubRepo https://github.com/mbeddr/mbeddr.core
+ stars 234
+ forks 83
+ subscribers 40
+ created 2012
+ updated 2026
+ description The mbeddr core. An extensible C
+ issues 15

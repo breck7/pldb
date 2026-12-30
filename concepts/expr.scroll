@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id expr
+name Expr
+appeared 2018
+tags pl
+website https://expr-lang.org
+description Expression language and expression evaluation for Go.
+writtenIn go
+
+isOpenSource true
+
+example
+ package main
+ 
+ import (
+   "fmt"
+   "github.com/expr-lang/expr"
+ )
+ 
+ func main() {
+   env := map[string]interface{}{
+     "greet":   "Hello, %v!",
+     "names":   []string{"world", "you"},
+     "sprintf": fmt.Sprintf,
+   }
+ 
+   code := `sprintf(greet, names[0])`
+ 
+   program, err := expr.Compile(code, expr.Env(env))
+   if err != nil {
+     panic(err)
+   }
+ 
+   output, err := expr.Run(program, env)
+   if err != nil {
+     panic(err)
+   }
+ 
+   fmt.Println(output)
+ }
+
+githubRepo https://github.com/expr-lang/expr
+ stars 8120
+ forks 571
+ subscribers 68
+ created 2018
+ updated 2026
+ description Expression language and expression evaluation for Go
+ issues 97

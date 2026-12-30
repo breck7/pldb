@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id magpie
+name Magpie
+appeared 2009
+creators Bob Nystrom
+tags pl
+website http://magpie-lang.org
+description Magpie is a small dynamically-typed programming language built around patterns, classes, and multimethods. It has a prototype interpreter that runs on the JVM and an in-progress bytecode VM written in C++.
+writtenIn python
+
+example
+ // Here's a couple of different ways to define the Fibonacci sequence in Magpie.
+ 
+ // Basic recursive solution.
+ def fibr(n is Int)
+     if n < 2 then n else fibr(n - 2) + fibr(n - 1)
+ end
+ 
+ print("If-then")
+ for i in 0..10 do print(fibr(i))
+ 
+ // Using pattern-matching.
+ def fibp(n is Int) match n
+     case 0 then 0
+     case 1 then 1
+     else fibp(n - 2) + fibp(n - 1)
+ end
+ 
+ print("Pattern matching")
+ for i in 0..10 do print(fibp(i))
+ 
+ // An iterative solution.
+ def fibi(n is Int)
+     if n <= 1 then return n
+     var a, b = 0, 1
+     for i in 2..n do a, b = b, a + b
+     b
+ end
+
+githubRepo https://github.com/munificent/magpie
+ stars 383
+ forks 36
+ subscribers 16
+ created 2009
+ updated 2026
+ description The Magpie programming language
+ issues 11

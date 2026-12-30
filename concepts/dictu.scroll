@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id dictu
+name Dictu
+appeared 2018
+tags pl
+website https://dictu-lang.com
+description Dictu is a high-level dynamically typed, multi-paradigm, interpreted programming language.
+writtenIn c
+
+isOpenSource true
+
+example
+ import System;
+ 
+ const guess = 10;
+ 
+ while {
+     const userInput = input("Input your guess: ").toNumber().unwrap();
+     if (userInput == guess) {
+         print("Well done!");
+         break;
+     } else if (userInput < guess) {
+         print("Too low!");
+     } else {
+         print("Too high!");
+     }
+ 
+     System.sleep(1);
+ }
+
+githubRepo https://github.com/dictu-lang/Dictu
+ stars 279
+ forks 52
+ subscribers 11
+ created 2018
+ updated 2026
+ description Dictu is a high-level dynamically typed, multi-paradigm, interpreted programming language.
+ issues 51

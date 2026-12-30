@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id nullc
+name NullC
+appeared 2015
+creators Vjačeslavs Jegorovs
+tags pl
+website https://github.com/WheretIB/nullc
+description Fast C-like programming language with advanced features.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ import arrayview;
+ import stringutil;
+ import parser;
+ import expressioncontext;
+ import std.string;
+ 
+ class CompilerContext
+ {
+   void CompilerContext(int optimizationLevel, ArrayView<InplaceStr> activeImports)
+   {
+         parseCtx = ParseContext(optimizationLevel, activeImports);
+ 
+         exprCtx = ExpressionContext(optimizationLevel);
+ 
+         //instRegVmFinalizeCtx = (exprCtx);
+ 
+         this.optimizationLevel = optimizationLevel;
+   }
+ 
+   char[] code;
+ 
+   string moduleRoot;
+ 
+   StringRef errorPos;
+   string ref errorBuf;
+ 
+   //OutputContext outputCtx;
+
+githubRepo https://github.com/WheretIB/nullc
+ stars 168
+ forks 13
+ subscribers 14
+ created 2015
+ updated 2022
+ description Fast C-like programming language with advanced features
+ issues 12

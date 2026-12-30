@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id cubiml
+name Cubiml
+appeared 2020
+creators Robert Grosse
+tags pl
+website https://github.com/Storyyeller/cubiml-demo
+description Cubiml is a simple ML-like programming language with subtyping and full type inference. You can try it out online in your browser here.
+writtenIn rust
+
+isOpenSource true
+
+example
+ function sum(a, b) {
+     return a + b;
+ }
+ 
+ sum(7, 8)
+
+githubRepo https://github.com/Storyyeller/cubiml-demo
+ stars 193
+ forks 9
+ subscribers 7
+ created 2020
+ updated 2026
+ description A simple ML-like programming language with subtyping and full type inference.
+ issues 3

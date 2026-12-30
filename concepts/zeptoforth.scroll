@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id zeptoforth
+name zeptoforth
+appeared 2019
+tags pl
+website https://github.com/tabemann/zeptoforth
+description zeptoforth is a Cortex-M Forth, currently targeted at RP2040 boards such as the Raspberry Pi Pico, the Raspberry Pi Pico W, the Arduino Nano RP2040 Connect, the Cytron Maker Nano RP2040, the SeeedStudio XIAO RP2040, and the WIO RP2040 (which it has been tested with) using 25Q...
+writtenIn forth
+
+isOpenSource true
+
+example
+ begin-module ch1116-hello
+ 
+   oo import
+   bitmap import
+   ch1116 import
+   font import
+   simple-font import
+
+githubRepo https://github.com/tabemann/zeptoforth
+ stars 371
+ forks 49
+ subscribers 22
+ created 2019
+ updated 2026
+ description A not-so-small Forth for Cortex-M
+ issues 45

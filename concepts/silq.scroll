@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id silq
+name Silq
+appeared 2019
+tags pl
+website https://silq-lang.org
+description Silq is a new high-level programming language for quantum computing with a strong static type system
+writtenIn d
+
+isOpenSource true
+
+example
+ def coercedIndex(x:𝔹^5,const n:!ℕ)qfree{ // (`b` is `1` for `n≥2`, not `n`: `x[b]` may be `x[1]`)
+   assert(2≤n);
+   b:=dup(n) coerce !𝔹;
+   if x[b] { x[1]:=X(x[1]); } /// error
+   return x;
+ }
+ def coercedCondition(x:𝔹^5,const n:!ℕ)qfree{ // (the condition holds for `n≠0`, not only for `n=1`: `x[n]` may be `x[2]`)
+   if (dup(n) coerce !𝔹)==1 { if x[n] { x[2]:=X(x[2]); } } /// error
+   return x;
+ }
+ def coercedInteger(x:𝔹^5,const z:!ℤ)qfree{ // (`b` is `1` for `z≤-1`)
+   assert(z≤-1);
+   b:=dup(z) coerce !𝔹;
+   if x[b] { x[1]:=X(x[1]); } /// error
+   return x;
+ }
+
+githubRepo https://github.com/silq-lang/silq
+ stars 661
+ forks 56
+ subscribers 52
+ created 2019
+ updated 2026
+ description Silq quantum programming language type checker, compiler, and experimental interpreter.
+ issues 11

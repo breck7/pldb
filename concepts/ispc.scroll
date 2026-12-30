@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id ispc
+name ISPC
+appeared 2011
+tags pl
+website https://github.com/ispc/ispc
+description Intel Implicit SPMD Program Compiler is a compiler for a variant of the C programming language, with extensions for single program, multiple data programming.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ /*
+   Copyright (c) 2010-2023, Intel Corporation
+ 
+   SPDX-License-Identifier: BSD-3-Clause
+ */
+ 
+ static inline int mandel(float c_re, float c_im, int count) {
+     float z_re = c_re, z_im = c_im;
+     int i;
+     for (i = 0; i < count; ++i) {
+         if (z_re * z_re + z_im * z_im > 4.)
+             break;
+ 
+         float new_re = z_re*z_re - z_im*z_im;
+         float new_im = 2.f * z_re * z_im;
+         unmasked {
+             z_re = c_re + new_re;
+             z_im = c_im + new_im;
+         }
+     }
+ 
+     return i;
+ }
+ 
+ export void mandelbrot_ispc(uniform float x0, uniform float y0,
+                             uniform float x1, uniform float y1,
+                             uniform int width, uniform int height,
+                             uniform int maxIterations,
+
+githubRepo https://github.com/ispc/ispc
+ stars 3008
+ forks 371
+ subscribers 84
+ created 2011
+ updated 2026
+ description Intel® Implicit SPMD Program Compiler
+ issues 261

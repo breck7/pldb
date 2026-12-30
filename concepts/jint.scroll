@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id jint
+name jint
+appeared 2014
+creators Sébastien Ros
+tags pl
+website http://sebastienros.github.io/jint/
+description Jint is a Javascript interpreter for .NET which can run on any modern .NET platform as it supports.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ var engine = new Engine()
+     .SetValue("log", new Action<string>(Console.WriteLine))
+     .Execute("""
+         function greet(name) {
+             const message = `Hello, ${name}!`;
+             log(message);
+             return message;
+         }
+         """);
+ 
+ var greeting = engine.Invoke("greet", "Ada").AsString();
+
+githubRepo https://github.com/sebastienros/jint
+ stars 4772
+ forks 622
+ subscribers 129
+ created 2014
+ updated 2026
+ description Javascript Interpreter for .NET
+ issues 7

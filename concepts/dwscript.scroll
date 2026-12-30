@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id dwscript
+name DWScript
+appeared 2015
+tags pl
+website https://github.com/EricGrange/DWScript
+description DWScript is an object-oriented scripting engine for Delphi based on the Delphi language, with extensions borrowed from other Pascal languages (FreePascal, Prism, etc.). It introduces a few Pascal language extensions of its own as well.
+writtenIn pascal
+
+example
+ <html>
+ <head>
+ <title>Hello World</title>
+ </head>
+ <body><?pas
+ PrintLn('Hello World');
+ ?></body>
+ </html>
+
+githubRepo https://github.com/EricGrange/DWScript
+ stars 212
+ forks 61
+ subscribers 27
+ created 2015
+ updated 2026
+ description Delphi Web Script general purpose scripting engine
+ issues 14

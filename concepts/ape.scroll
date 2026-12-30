@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id ape
+name Ape
+appeared 2020
+creators Krzysztof Gabis
+tags pl
+website https://github.com/kgabis/ape
+description Ape is an easy to use programming language and library written in C. It's an offspring of Monkey language, but it evolved to be more procedural with variables, loops, operator overloading, modules, and more.
+writtenIn c
+
+example
+ fn contains_item(to_find, items) {
+     for (item in items) {
+         if (item == to_find) {
+             return true
+         }
+     }
+     return false
+ }
+ 
+ const cities = ["Warszawa", "Rabka", "Szczecin"]
+ const city = "Warszawa"
+ if (contains_item(city, cities)) {
+     println(`found ${city}!`)
+ }
+
+githubRepo https://github.com/kgabis/ape
+ stars 274
+ forks 20
+ subscribers 17
+ created 2020
+ updated 2023
+ description Ape Programming Language
+ issues 3

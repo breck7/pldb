@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id ravi
+name Ravi
+appeared 2015
+creators Dibyendu Majumdar
+tags pl
+website http://ravilang.github.io/
+description Ravi is a dialect of Lua with limited optional static typing and features a JIT compiler powered by MIR as well as support for AOT compilation to native code.
+writtenIn c
+
+example
+ ==== chunk 1
+ define Proc%1
+ L0 (entry)
+   RET {1 Kint(0), 'hello' Ks(0), 5.6E0 Kflt(0), true} {L1}
+ L1 (exit)
+ 
+ ==== 1 chunks compiled
+
+githubRepo https://github.com/dibyendumajumdar/ravi
+ stars 1265
+ forks 68
+ subscribers 43
+ created 2015
+ updated 2026
+ description Ravi is a dialect of Lua, featuring limited optional static typing, JIT and AOT compilers
+ issues 70

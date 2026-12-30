@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id peachpie
+name Peachpie
+appeared 2016
+tags pl
+website https://www.peachpie.io
+description PeachPie is a modern PHP compiler based on the Microsoft Roslyn compiler platform and drawing from our popular Phalanger project. It allows PHP to be executed within the .NET framework, thereby opening the door for PHP developers into the world of .NET - and vice versa.
+writtenIn csharp
+
+isOpenSource true
+
+example
+ <?php
+ 
+ echo "Hello from PeachPie\n";
+ exit(0);
+
+githubRepo https://github.com/peachpiecompiler/peachpie
+ stars 2489
+ forks 213
+ subscribers 104
+ created 2016
+ updated 2026
+ description PeachPie - the PHP compiler and runtime for .NET and .NET Core
+ issues 192

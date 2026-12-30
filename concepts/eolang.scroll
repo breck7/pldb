@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id eolang
+name Eolang
+appeared 2016
+tags pl
+website https://www.eolang.org
+description EO (stands for Elegant Objects or ISO 639-1 code of Esperanto) is an object-oriented programming language based on 𝜑-calculus.
+writtenIn java
+
+isOpenSource true
+
+example
+ [args] > app
+   malloc.for > @
+     2
+     [^ x] >>
+       while > @
+         ^.x.as-number.lt 6 > [^ i] >>
+         seq * > [^ i] >>
+           stdout
+             "%d x %1$d = %d\n".printf
+               *
+                 ^.x.as-number
+                 ^.x.as-number.times ^.x.as-number
+           ^.x.put
+             ^.x.as-number.plus 1
+
+githubRepo https://github.com/objectionary/eo
+ stars 1505
+ forks 277
+ subscribers 38
+ created 2016
+ updated 2026
+ description EOLANG, an Experimental Pure Object-Oriented Programming Language Based on 𝜑-Calculus
+ issues 128

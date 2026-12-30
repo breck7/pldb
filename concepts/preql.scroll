@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id preql
+name Preql
+appeared 2018
+creators Erez Shinan
+tags pl
+website https://github.com/erezsh/Preql
+description Preql is an interpreted, relational programming language, that specializes in database queries and compiles to SQL.
+writtenIn python
+
+example
+ -- Continent {..., density: population / area} order{ ^density }
+ WITH subq_1(id, name, area, population, density) AS (
+     SELECT id, name, area, population, (CAST(population AS float) / area) AS density
+     FROM Continent
+     ORDER BY density DESC)
+ SELECT * FROM subq_1
+
+githubRepo https://github.com/erezsh/Preql
+ stars 630
+ forks 13
+ subscribers 10
+ created 2018
+ updated 2022
+ description An interpreted relational query language that compiles to SQL.
+ issues 18

@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id kphp
+name KPHP
+appeared 2020
+tags pl
+website https://vkcom.github.io/kphp/
+description KPHP takes your PHP source code and converts it to a C++ equivalent, then compiles the generated C++ code and runs it within an embedded HTTP server. You could call KPHP a transpiler, but we call it a compiler.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ <?php declare(strict_types=1);
+ 
+ function test(int $x): int {
+   return $x;
+ }
+ 
+ test(777);
+
+githubRepo https://github.com/VKCOM/kphp
+ stars 1528
+ forks 118
+ subscribers 50
+ created 2020
+ updated 2026
+ description KPHP — a PHP compiler
+ issues 258

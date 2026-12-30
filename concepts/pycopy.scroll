@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id pycopy
+name Pycopy
+appeared 2013
+creators Paul Sokolovsky
+tags pl
+website http://pycopy.readthedocs.io
+description Pycopy - a minimalist and memory-efficient Python dialect. Good for desktop, cloud, constrained systems, microcontrollers, and just everything.
+writtenIn c
+
+isOpenSource true
+
+example
+ MPTOP = ../..
+ CFLAGS = -std=c99 -I. -I$(MPTOP) -DNO_QSTR
+ LDFLAGS = -L.
+ 
+ hello-embed: hello-embed.o -lmicropython
+ 
+ -lmicropython:
+   $(MAKE) -f $(MPTOP)/examples/embedding/Makefile.upylib MPTOP=$(MPTOP)
+ 
+ clean:
+   rm -rf build/ *.o libmicropython.a
+
+githubRepo https://github.com/pfalcon/pycopy
+ stars 824
+ forks 78
+ subscribers 28
+ created 2013
+ updated 2024
+ description Pycopy - a minimalist and memory-efficient Python dialect. Good for desktop, cloud, constrained systems, microcontrollers, and just everything.
+ issues 28

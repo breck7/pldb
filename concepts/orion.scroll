@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id orion
+name Orion
+appeared 2021
+tags pl
+website https://github.com/wafelack/orion
+description Orion is a high level, purely functional Lisp dialect.
+writtenIn rust
+
+isOpenSource true
+
+example
+ (def factorial (λ (n)
+     (match n
+     (0 1)
+     (_ (* n (factorial (- n 1)))))))
+
+githubRepo https://github.com/Wafelack/orion
+ stars 236
+ forks 7
+ subscribers 2
+ created 2021
+ updated 2022
+ description Orion is a high level, purely functional programming language with a LISP based syntax.
+ issues 7

@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id pinecone
+name Pinecone
+appeared 2016
+creators Sophie Winter
+tags pl
+website http://pinecone-lang.herokuapp.com/
+description Pinecone is a brand new, easy to learn, general purpose, multi-paradigm, high performance programming language created by Sophie Winter.
+writtenIn cpp
+
+isOpenSource true
+
+example
+ # FizzBuzz
+ 
+ # call the function defined below
+ fizzBuzz: 1, 20
+ 
+ # define the FizzBuzz function
+ fizzBuzz :: {start: Int, end: Int}: (
+ 
+   # loop i from start to end
+   i: in.start | i <= in.end | i: i+1 @ (
+ 
+     # use conditionals to print the right thing
+ 
+     i % 3 = 0 && i % 5 = 0 ?
+       print: "FizzBuzz"
+     |
+     i % 3 = 0 ?
+       print: "Fizz"
+     |
+     i % 5 = 0 ?
+       print: "Buzz"
+     |
+       print: i
+   )
+ )
+
+githubRepo https://github.com/wmww/Pinecone
+ stars 894
+ forks 118
+ subscribers 1
+ created 2016
+ updated 2023
+ description An unmaintained programming language
+ issues 0

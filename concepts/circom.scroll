@@ -1,0 +1,43 @@
+../code/conceptPage.scroll
+
+id circom
+name Circom
+appeared 2021
+tags pl
+website https://iden3.io/circom
+description Circom is a circuit programming language and a compiler that allows programmers to design and create their own arithmetic circuits for ZK proofs.
+
+isOpenSource true
+
+example
+ CC=g++
+ CFLAGS=-std=c++11 -O3 -I.
+ DEPS_HPP = circom.hpp calcwit.hpp fr.hpp
+ DEPS_O = main.o calcwit.o fr.o fr_asm.o
+ 
+ ifeq ($(shell uname),Darwin)
+   NASM=nasm -fmacho64 --prefix _
+ endif
+ ifeq ($(shell uname),Linux)
+   NASM=nasm -felf64
+ endif
+ 
+ all: {{run_name}}
+ 
+ %.o: %.cpp $(DEPS_HPP)
+   $(CC) -c $< $(CFLAGS)
+ 
+ fr_asm.o: fr.asm
+   $(NASM) fr.asm -o fr_asm.o
+ 
+ {{run_name}}: $(DEPS_O) {{run_name}}.o
+   $(CC) -o {{run_name}} *.o -lgmp {{#if has_parallelism}}-pthread{{/if}}
+
+githubRepo https://github.com/iden3/circom
+ stars 1713
+ forks 379
+ subscribers 21
+ created 2021
+ updated 2026
+ description zkSnark circuit compiler
+ issues 152

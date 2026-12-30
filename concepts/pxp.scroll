@@ -1,0 +1,49 @@
+../code/conceptPage.scroll
+
+id pxp
+name PXP
+appeared 2023
+creators Ryan Chandler
+tags pl
+website https://ryangjchandler.co.uk/posts/saying-goodbye-to-pxp
+description A superset of PHP with extended syntax and runtime capabilities.
+writtenIn rust
+
+example
+ [
+     Statement {
+         id: 3,
+         kind: EchoOpeningTag(
+             EchoOpeningTagStatement {
+                 id: 2,
+                 span: Span {
+                     start: 0,
+                     end: 3,
+                 },
+             },
+         ),
+         span: Span {
+             start: 0,
+             end: 3,
+         },
+         comments: CommentGroup {
+             id: 1,
+             comments: [],
+         },
+     },
+     Statement {
+         id: 6,
+         kind: ClosingTag(
+             ClosingTagStatement {
+                 id: 5,
+                 span: Span {
+                     start: 5,
+
+githubRepo https://github.com/ryangjchandler/pxp
+ stars 799
+ forks 7
+ subscribers 0
+ created 2023
+ updated 2026
+ description An early-stage transpiler for modern PHP development.
+ issues 1

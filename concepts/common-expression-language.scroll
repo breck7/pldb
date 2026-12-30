@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id common-expression-language
+name Common Expression Language
+appeared 2017
+tags pl
+website https://cel.dev
+description The Common Expression Language (CEL) implements common semantics for expression evaluation, enabling different applications to more easily interoperate.
+writtenIn python
+
+isOpenSource true
+
+example
+ // Condition
+ account.balance >= transaction.withdrawal
+     || (account.overdraftProtection
+     && account.overdraftLimit >= transaction.withdrawal  - account.balance)
+ 
+ // Object construction
+ common.GeoPoint{ latitude: 10.0, longitude: -5.5 }
+
+githubRepo https://github.com/cel-expr/cel-spec
+ stars 4104
+ forks 313
+ subscribers 49
+ created 2017
+ updated 2026
+ description Common Expression Language -- specification and binary representation
+ issues 86
