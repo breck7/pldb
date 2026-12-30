@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id caledon
+name Caledon
+appeared 2012
+creators Matthew Mirman
+tags pl
+website https://github.com/mmirman/caledon
+description Dependently typed, polymorphic, higher order logic programming language.
+
+example
+ defn testInf : type -> type
+    | testInfImp  = [A : type][F : type -> _] testInf (F A)
+ 
+ defn testInf2 : [a : type] a -> type
+    | testInfImp2  = [A : type][F : type -> _] testInf2 A (F A)
+ 
+ defn testInf3 : [a : type] ((a -> a) -> a) -> type
+    | testInfImp3  = [A : type][F : _ -> _] testInf3 A F
+ 
+ defn testInf4 : [a : type] ((a -> a) -> a) -> type
+    | testInfImp4  = [A : type][F] testInf4 A F
+ 
+ defn testInf5 : [a : type] a -> type
+    | testInfImp5  = [A : type][F : (A -> A) -> A ] testInf5 A (F (\ b : A . b ) )
+    | testInfImp5s  = [A : type][F : (A -> A) -> _ ] testInf5 A (F (\ b : A . b ) )
+
+githubRepo https://github.com/mmirman/caledon
+ stars 175
+ forks 9
+ subscribers 13
+ created 2012
+ description higher order dependently typed logic programing
+ issues 2

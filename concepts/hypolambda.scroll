@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id hypolambda
+name HypoLambda
+appeared 2015
+creators Hernán Foffani
+tags pl
+website https://github.com/hfoffani/hypolambda
+description HypoLambda is a very compact functional programming language for .NET. Its syntax is based on Python, but whitespaces are ignored, and everything is an expression. The language runtime is embeddable and compiles to portable pcode.
+
+example
+ f = lambda x:
+         (x*f(x-1)) if x > 1 else 1;
+     f(4)
+
+githubRepo https://github.com/hfoffani/hypolambda
+ stars 0
+ forks 0
+ subscribers 1
+ created 2015
+ updated 2019
+ description A very compact functional programming language for .NET.
+ issues 17

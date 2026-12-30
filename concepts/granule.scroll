@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id granule
+name Granule
+appeared 2017
+creators Dominic Orchard
+tags pl
+website https://granule-project.github.io
+description Statically typed functional language with graded modal types for fine-grained program reasoning via types.
+
+isOpenSource true
+
+example
+ -- This is a stripped down version of `intro.md.gr` without all the explanation.
+ -- But this is useful for experimenting with in `grepl`, e.g.
+ 
+ -- $ grepl
+ -- > :l examples/intro.gr
+ 
+ -- grepl is a REPL a bit like ghci, so you can run code and inspect types, e.g.
+ -- > :t id
+ -- id : forall a : Type. a -> a
+ -- > not True
+ -- False
+ 
+ -- Simple ADTs
+ 
+ data Bool = False | True
+ 
+ not : Bool -> Bool
+ not False = True;
+ not True = False
+ 
+ -- Linear combinators
+ 
+ id : forall {a : Type} . a -> a
+ id x = x
+ 
+ flip : forall {a b c : Type} . (a -> b -> c) -> b -> a -> c
+ flip f y x = f x y
+ 
+ -- Ill-typed non-linearity
+ -- drop : forall {a : Type} . a -> ()
+
+githubRepo https://github.com/granule-project/granule
+ stars 755
+ forks 52
+ subscribers 28
+ created 2017
+ description A statically-typed linear functional language with graded modal types for fine-grained program reasoning - granule-project/granule
+ issues 41

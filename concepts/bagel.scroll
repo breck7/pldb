@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id bagel
+name Bagel
+appeared 2021
+creators Brandon Smith
+tags pl
+website https://github.com/brundonsmith/bagel
+description Statically typed, reactive language with pure and impure functions.
+
+isOpenSource true
+
+example
+ from '../../lib/wrappers/core' import { logp }
+ 
+ @memo()
+ export func fibonacci(n: number): number =>
+     if (n <= 1) {
+         n
+     } else {
+         fibonacci(n - 1) + fibonacci(n - 2)
+     }
+ 
+ // const first10 = 0..10 |> map(fibonacci) |> arrayFrom
+ 
+ 
+ proc main() {
+     logp(fibonacci(10));
+ }
+
+githubRepo https://github.com/brundonsmith/bagel
+ stars 91
+ forks 2
+ subscribers 3
+ created 2021
+ description A reactive and strongly-typed, but also pragmatic, new programming language. Compiles to JavaScript, designed to be comfy for people used to the JavaScript/TypeScript language and ecosystem. - brundonsmith/bagel
+ issues 0

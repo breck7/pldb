@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id hugorm
+name Hugorm
+appeared 2020
+creators Niels N. Horn
+tags pl
+website https://github.com/nilq/hugorm
+description Mission-critical scripting language.
+
+isOpenSource true
+
+example
+ fun move-player(p, dx, dy):
+     p.x += dx
+     p.y += dy
+ 
+ let player = {
+   x: 100
+   y: 200
+ }
+ 
+ move-player(player, 10, 10)
+ 
+ print(player.x ++ ", " ++ player.y)
+
+githubRepo https://github.com/nilq/hugorm
+ stars 33
+ forks 2
+ subscribers 2
+ created 2020
+ description 🐍 A Python-like scripting language
+ issues 1

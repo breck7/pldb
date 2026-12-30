@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id luf
+name Luf
+appeared 2020
+creators Luuk de Gram
+tags pl
+website https://github.com/Luukdegram/luf
+description Statically typed, embeddable, scripting language written in Zig.
+
+isOpenSource true
+
+example
+ const list = []int{1,2,3}
+ mut sum = 0
+ for element, index: list {
+     sum += element + index
+ }
+ 
+ for i: 20..50 {
+     sum += i
+ }
+ 
+ mut i = 0
+ while i<10 {
+     sum += i
+     i+=1
+ }
+ 
+ //this allows example to print last value
+ sum
+
+githubRepo https://github.com/Luukdegram/luf
+ stars 45
+ forks 4
+ subscribers 2
+ created 2020
+ description Statically typed, embeddable, scripting language written in Zig. - Luukdegram/luf
+ issues 8

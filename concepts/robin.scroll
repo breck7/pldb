@@ -1,0 +1,14 @@
+../code/conceptPage.scroll
+
+id robin
+name Robin
+appeared 2011
+tags pl lisp
+website https://catseye.tc/article/Languages.md#robin
+description Robin is a functional programming language with eager evaluation, latent typing, and a homoiconic syntax, based on a radically simple core semantics in which both functions and macros are defined.
+
+example
+ (require multiply)
+ (define fact (fun (self n)
+   (multiply n (if (gt? n 1) (self self (subtract n 1)) 1))))
+ (display (fact fact 5))

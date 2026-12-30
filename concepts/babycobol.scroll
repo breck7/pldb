@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id babycobol
+name BabyCobol
+appeared 2020
+tags pl
+website https://slebok.github.io/baby/
+description BabyCobol is a project in language design aimed at creating a language that is small enough to be quickly implementable within any framework that can support its features, yet complex enough to cover typical problems of legacy language processing.
+
+example
+        IDENTIFICATION DIVISION.
+        PROGRAM-ID. GAP01.
+        PROCEDURE DIVISION.
+        MAIN.
+         DISPLAY ':' WITH NO ADVANCING.
+         PERFORM A THROUGH B.
+         DISPLAY ';' WITH NO ADVANCING.
+        AGAIN.
+         ALTER PATH TO PROCEED TO B.
+         PERFORM A THROUGH B.
+         DISPLAY '!'.
+        FINISH.
+         STOP RUN.
+        A.
+         DISPLAY 'A' WITH NO ADVANCING.
+        PATH.
+
+githubRepo https://github.com/slebok/baby
+ stars 2
+ forks 0
+ subscribers 0
+ created 2020
+ updated 2024
+ description BabyCOBOL
+ issues 1

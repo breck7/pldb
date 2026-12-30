@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id polyml
+name Poly/ML
+appeared 2015
+tags pl
+website http://www.polyml.org
+description The Poly/ML implementation of Standard ML.
+
+isOpenSource true
+implementationOf standard-ml
+
+example
+ (* Various tests.  Some of these are included elsewhere in this directory. *)
+ signature S =
+ sig
+     type s
+     type t
+     sharing type s = t
+ end;
+ 
+ signature S =
+ sig
+     type s
+     datatype t = C
+     sharing type s = t
+ end;
+ 
+ signature S =
+ sig
+     structure T:
+     sig
+         datatype t = X of int
+     end
+     datatype s = Y of bool;
+     sharing type s = T.t
+ end;
+ 
+ (* The following is legal in ML97 but not in ML90. *)
+ functor F(
+     structure S:
+     sig
+         eqtype s
+
+githubRepo https://github.com/polyml/polyml
+ stars 580
+ forks 67
+ subscribers 38
+ created 2015
+ description Poly/ML
+ issues 47

@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id monkey-in-go
+name Monkey in Go
+appeared 2019
+creators Bradford Lamson-Scribner
+tags pl
+website https://github.com/bradford-hamilton/monkey-lang
+description An implementation of the Monkey programming language designed in Thorsten Ball's books, written in Go.
+
+isOpenSource true
+implementationOf monkey-lang
+
+example
+ let fibonacci = func(x) {
+   if (x == 0) {
+     0
+   } else {
+     if (x == 1) {
+       return 1;
+     } else {
+       fibonacci(x - 1) + fibonacci(x - 2);
+     }
+   }
+ };
+ 
+ fibonacci(35);
+
+githubRepo https://github.com/bradford-hamilton/monkey-lang
+ stars 55
+ forks 9
+ subscribers 4
+ created 2019
+ description Currently extending the Monkey programming language designed in the books "Writing An Interpreter In Go" and "Writing a Compiler in Go" - bradford-hamilton/monkey-lang
+ issues 0

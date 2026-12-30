@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id pyxell
+name Pyxell
+appeared 2018
+creators Adam Sołtysik
+tags pl
+website https://github.com/adamsol/Pyxell
+description Multi-paradigm, statically typed programming language, compiled to machine code via C++.
+
+isOpenSource true
+
+example
+ func f(x: Int = 9): Void def
+     print x
+ 
+ f()
+ f(42)
+
+githubRepo https://github.com/adamsol/Pyxell
+ stars 59
+ forks 6
+ subscribers 3
+ created 2018
+ description Multi-paradigm programming language compiled to C++, written in Python. - adamsol/Pyxell
+ issues 5

@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id coalton
+name Coalton
+appeared 2021
+tags pl
+website https://coalton-lang.github.io/
+description Coalton is an efficient, statically typed functional programming language that supercharges Common Lisp.
+
+isOpenSource true
+
+example
+ (defpackage #:differentiation
+   (:use #:coalton #:coalton-prelude)
+   (:local-nicknames (#:sym #:coalton/symbol))
+   (:export #:Expr #:EConst #:EVar #:E+ #:E*)
+   (:export #:diff #:t #:d/dt))
+ 
+ (in-package #:differentiation)
+ 
+ (named-readtables:in-readtable coalton:coalton)
+ 
+ (coalton-toplevel
+   ;; Define a new parametric algebraic data type for simple
+   ;; mathematical expressions.
+   (define-type (Expr :t)
+     "A symbolic expression of basic arithmetic."
+     (EConst :t)
+     (EVar   sym:Symbol)
+     (E+     (Expr :t) (Expr :t))
+     (E*     (Expr :t) (Expr :t)))
+ 
+   ;; The classic `diff` function, in Coalton.
+   (declare diff (Num :t => sym:Symbol * Expr :t -> Expr :t))
+   (define (diff x f)
+     "Compute the derivative of `f` with respect to `x`."
+     (match f
+       ((EConst _)                       ; c' = 0
+        (EConst 0))
+       ((EVar s)                         ; x' = 1
+        (if (== s x) (EConst 1) (EConst 0)))
+       ((E+ a b)                         ; (a+b)' = a' + b'
+
+githubRepo https://github.com/coalton-lang/coalton
+ stars 1820
+ forks 113
+ subscribers 33
+ created 2021
+ description Coalton is an efficient, statically typed functional programming language that supercharges Common Lisp. - coalton-lang/coalton
+ issues 144

@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id ditto-lang
+name Ditto
+appeared 2022
+creators Jordan Mackie
+tags pl
+website https://github.com/ditto-lang/ditto
+description A small functional, statically typed, and pure language that targets other languages.
+
+isOpenSource true
+
+example
+ module Test exports (..);
+ 
+ 
+ identity = fn (a: a) -> a;
+ 
+ is_just = fn (mb: Maybe(a)): Bool ->
+     match mb with
+     | Just(_) -> true
+     | _ -> false
+     end;
+ 
+ main = do {
+     five <- read_five;
+     let another_five: Int =
+         five
+         |> identity;
+     return unit
+ };
+
+githubRepo https://github.com/ditto-lang/ditto
+ stars 65
+ forks 1
+ subscribers 0
+ created 2022
+ description 👌 A smol functional language that targets other languages - ditto-lang/ditto
+ issues 71

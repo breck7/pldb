@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id pendulum
+name Pendulum
+appeared 2015
+creators Rémy Besognet El Sibaïe
+tags pl
+website https://github.com/remyzorg/pendulum
+description Synchronous reactive language (OCaml extension) to program reactive systems on the Web.
+
+isOpenSource true
+
+example
+ let%sync counter ~animate =
+   element sp, mbtn;
+   input sec 1000;
+   let s = 0 in
+   every sec (emit s (!!s + 1))
+   || loop (present mbtn##onclick (emit s 0); pause)
+   || loop (present s (emit sp##.value (Js.s "%d" !!s)); pause)
+ 
+ 
+ 
+ 
+ let%sync timer =
+   element progress;
+   input sec 1000;
+   input s;
+   input max;
+ 
+   let seeking = () in
+   every sec (emit s (!!s + 1))
+   ||
+   each s (
+     present seeking nothing
+       (emit progress##.value (upd !!s))
+   )
+   ||
+   each progress##onmousedown begin
+     trap t begin
+       loop begin
+         emit seeking;
+         present progress##onmouseup
+
+githubRepo https://github.com/remyzorg/pendulum
+ stars 53
+ forks 1
+ subscribers 8
+ created 2015
+ description OCaml syntax extension dedicated to the programming of reactive systems on the Web. - remyzorg/pendulum
+ issues 4

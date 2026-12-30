@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id reactive-ml
+name Reactive ML
+appeared 2002
+tags pl
+website https://reactiveml.org/
+description Synchronous reactive language that combines the temporal expressiveness of synchronous languages with the power of functional programming.
+
+example
+ let rec process fibo n =
+   pause;
+   if n < 2 then
+     1
+   else
+     let n_1 = run (fibo (n-1))
+     and n_2 = run (fibo (n-2)) in
+     n_1 + n_2
+ 
+ let process main =
+    let n = run (fibo 30) in
+    print_int n;
+    print_newline()
+ ; Gc.print_stat stdout
+ 
+ let () = run main
+
+githubRepo https://github.com/reactiveml/rml
+ stars 20
+ forks 3
+ subscribers 4
+ created 2021
+ description ReactiveML: a programming language for implementing interactive systems. - reactiveml/rml
+ issues 2

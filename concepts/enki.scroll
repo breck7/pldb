@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id enki
+name Enki
+appeared 2019
+creators Reed Oei
+tags pl
+website https://github.com/ReedOei/Enki
+description A beginner-focused logic language intended for teaching programming to people with no programming experience.
+
+isOpenSource true
+
+example
+ do not use base.
+ 
+ fib N is F where
+     when N > 1 then
+         fib (N - 1) is F1, fib (N - 2) is F2, F = (F1 + F2);
+     default F = N.
+
+githubRepo https://github.com/ReedOei/Enki
+ stars 7
+ forks 1
+ subscribers 2
+ created 2019
+ description A beginner-focused logic programming language
+ issues 1

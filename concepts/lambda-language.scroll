@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id lambda-language
+name λanguage
+appeared 2026
+creators Seth Wheeler
+tags pl
+website https://github.com/Megapixel99/lambda-language
+description λanguage is a dynamically typed functional language with closures that compiles through CPS to JavaScript. The repository also contains lm, a small low-level language with the same minimal syntax but machine-level semantics and four independent backends.
+
+example
+ print("hello");
+ let (x = 2, y = 21) print(x * y);
+ let loop (n = 5) if n > 0 then { print(n); loop(n - 1) } else print("done");
+
+githubRepo https://github.com/Megapixel99/lambda-language
+ stars 0
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description A small language with four independent backends (C, WebAssembly, ARM64, a bytecode VM) that must agree byte for byte, and a compiler for it written in itself.
+ issues 0

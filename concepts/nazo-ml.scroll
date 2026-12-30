@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id nazo-ml
+name Nazo ML
+appeared 2017
+tags pl
+website https://github.com/cannorin/nml
+description Experimental implementation of temporal-logic-based Hindley-Milner type system.
+
+isOpenSource true
+
+example
+ let ackermann =
+   fixpoint ak of
+     0 -> S
+   | S m ->
+     let akk =
+       fixpoint akk of
+         0 -> fun f -> f 1
+       | S n -> fun f -> f (akk n f)
+     in
+     fun x -> akk x (ak m)
+ in
+ 
+ let-next x = readNat () in
+ let-next y = readNat () in
+ ackermann x y
+
+githubRepo https://github.com/cannorin/nml
+ stars 57
+ forks 0
+ subscribers 2
+ created 2017
+ description Nazo ML - my toy programming language
+ issues 0

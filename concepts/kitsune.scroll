@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id kitsune
+name Kitsune
+appeared 2009
+creators Sean Chapel
+tags pl
+website https://github.com/seoushi/Kitsune-Programming-Language
+description Kitsune is a simple prototype based programming language. It compiles to C++ for portability and aims to have a good standard library with a focus on games.
+
+example
+ "Hello World" print-line .
+ "Hello World" reverse print-line .
+ "world" ++ " of " ++ "hello" print-line .
+ 10 + 20 + 30 + 40 to-str print-line .
+ 10.5 + 20.5 + 30.5 + 40.5 to-str print-line .
+ 10 + 20.5 + 30.5 + 40.5 to-str print-line .
+ 10.5 + 20 + 30.5 + 40 to-str print-line .
+ 
+ def a = 50 .
+ def b = 20 .
+ a + 'b to-str print-line .
+ 
+ if 1 == 1 then
+   "hello there" print-line .
+ end
+
+githubRepo https://github.com/seoushi/Kitsune-Programming-Language
+ stars 3
+ forks 0
+ subscribers 1
+ created 2009
+ updated 2010
+ description A simple prototype based programming language
+ issues 0

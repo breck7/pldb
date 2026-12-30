@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id piccolo
+name Piccolo
+appeared 2018
+tags vm
+website https://github.com/kyren/piccolo
+aka Luster
+description An experimental stackless Lua VM implemented in pure Rust, formerly named Luster.
+
+isOpenSource true
+
+example
+ function foo (msg)
+     print('foo')
+     print(msg)
+     return 'yolo'
+ end
+ 
+ bar = 2 + 3
+
+githubRepo https://github.com/kyren/piccolo
+ stars 2169
+ forks 108
+ subscribers 43
+ created 2018
+ description An experimental stackless Lua VM implemented in pure Rust - kyren/piccolo
+ issues 12

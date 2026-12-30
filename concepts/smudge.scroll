@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id smudge
+name Smudge
+appeared 2017
+creators Nate Bragg and Nathan Michaels
+tags pl
+website https://github.com/smudgelang/smudge
+description Domain-specific language for state machines.
+
+example
+ // Copyright 2017 Bose Corporation.
+ // This software is released under the 3-Clause BSD License.
+ // The license can be viewed at https://github.com/smudgelang/smudge/blob/master/LICENSE
+ 
+ turnstile {
+   * power-on -(@lightLEDs)-> locked,
+ 
+     locked (@lockedEnter) [
+         coin -(@flashLEDs, coinInspector.validate)-> waiting-to-unlock,
+         person -(@soundAlarm)-,
+         tilt -(@soundAlarm)-,
+         _ -(@soundError)-
+     ] (@lockedExit),
+ 
+     waiting-to-unlock [
+         person -(@soundAlarm)-,
+         coin-valid --> unlocked,
+         coin-invalid --> locked,
+     ],
+ 
+     unlocked (@unlockedEnter) [
+         person -(@soundOkay)-> locked
+     ],
+ 
+     _ [
+         tilt -(@soundAlarm)-> locked
+     ]
+ }
+ 
+ coinInspector {
+
+githubRepo https://github.com/smudgelang/smudge
+ stars 130
+ forks 12
+ subscribers 14
+ created 2017
+ description A domain-specific language for state machines

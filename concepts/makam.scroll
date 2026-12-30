@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id makam
+name Makam
+appeared 2015
+creators Antonis Stampoulis
+tags pl
+website https://github.com/astampoulis/makam
+description Tool for rapid language prototyping.
+
+isOpenSource true
+
+example
+ %use utils.
+ 
+ peg : type -> type.
+ 
+ exactchar : string -> peg string.
+ 
+ any       : peg string.
+ concat    : peg A -> peg B -> peg (tuple A B).
+ choice    : peg A -> peg A -> peg A.
+ lookahd   : peg A -> peg A.
+ notp      : peg A -> peg unit.
+ epsilon   : peg unit.
+ failp     : peg A.
+ 
+ externalclass : (string -> prop) -> peg string.
+ semaction : peg A -> (A -> B -> prop) -> peg B.
+ 
+ pegdef : peg A -> peg A -> prop.
+ pegdefpretty : peg A -> peg A -> prop.
+ 
+ pegdefpretty_real : peg A -> peg A -> prop.
+ pegbuiltin : peg A -> prop.
+ 
+ xparse  : peg A -> list string -> option (tuple (list string) A) -> prop.
+ xpretty : peg A -> list string -> option (tuple (list string) A) -> prop.
+ 
+ parse : peg A -> string -> option (tuple string A) -> prop.
+ parse P S Res' :-
+   string.explode S Chars,
+   xparse P Chars Res,
+
+githubRepo https://github.com/astampoulis/makam
+ stars 208
+ forks 13
+ subscribers 9
+ created 2015
+ description The Makam Metalanguage
+ issues 18

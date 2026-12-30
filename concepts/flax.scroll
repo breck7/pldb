@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id flax
+name Flax
+appeared 2014
+tags pl
+website https://github.com/flax-lang/flax
+description General-purpose language with high level syntax and expressibility, in the vein of C++.
+
+isOpenSource true
+
+example
+ // recursiveFib.flx
+ // 2014 - 2015, zhiayang
+ 
+ export test_fib
+ 
+ fn doRecursiveFib(n: int, v: int, prev: int) -> int
+ {
+   if n == 0 { return prev }
+   if n == 1 { return v }
+ 
+   return doRecursiveFib(n - 1, v + prev, v)
+ }
+ 
+ public fn doRecursiveFib(n: int) -> int
+ {
+   return doRecursiveFib(n, 1, 0)
+ }
+
+githubRepo https://github.com/flax-lang/flax
+ stars 151
+ forks 10
+ subscribers 9
+ created 2014
+ description general purpose programming language, in the vein of C++ - flax-lang/flax
+ issues 11

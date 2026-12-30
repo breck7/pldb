@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id timl
+name TiML
+appeared 2017
+creators Peng Wang and Di Wang and Adam Chlipala
+tags pl
+website http://adam.chlipala.net/papers/TimlOOPSLA17/
+description TiML (Timed ML) is a functional language for practical complexity analysis with invariants.
+
+example
+ datatype list α : {ℕ} = Nil of list α {0}
+   | Cons {n : ℕ} of α * list α {n}
+ 
+ fun foldl [α β] {m n : ℕ} (f : α * β → β) acc (l : list α {n})
+     return β =
+   case l of
+     [] ⇒ acc
+     | x :: xs ⇒ foldl f (f (x, acc)) xs

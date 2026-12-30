@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id burro
+name Burro
+appeared 2018
+tags textMarkup
+website https://sr.ht/~reesmichael1/burro/
+description Burro is a digital typesetting language designed for text-heavy documents, aiming to be easy to type while retaining complete control over the output, a middle ground between Markdown and TeX. It is inspired by groff with the mom macro set.
+
+example
+ .margins[2in]
+ .pt_size[12]
+ .page_width[8.5in]
+ .page_height[11in]
+ .par_space[8pt]
+ .leading[3pt]
+ .family[Cardo]
+ .start
+ .align[center]
+ .family[default]
+ .letter_space[1.5pt]
+ .pt_size[18]
+ .smallcaps[Burro]
+ 
+ .family[-]
+ .letter_space[-]
+ .align[justify]
+ ; Lines beginning with a ; are commented out (have no effect on the output)

@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id cxy
+name Cxy
+appeared 2023
+tags pl
+website https://github.com/cxy-lang/cxy-stage0
+description C-xy (pronounced sexy) is a typed compiled programming language that is transpiled to C. It started as a compiler design learning project and personal hobby project.
+
+example
+ // Simple Producer-Consumer Example
+ // Demonstrates Mutex usage for protecting shared data
+ 
+ import { Mutex, yld, Channel } from "stdlib/coro.cxy"
+ import { Thread } from "stdlib/thread.cxy"
+ import { Vector } from "stdlib/vector.cxy"
+ 
+ // Thread-safe queue protected by Mutex
+ struct SharedQueue {
+     _data: Vector[i32]
+     _mutex: Mutex
+ 
+     func `init`() {
+         _data = Vector[i32]()
+         _mutex = Mutex()
+     }
+ 
+     // Add item to queue (thread-safe)
+     func push(value: i32) {
+         _mutex.lock()
+
+githubRepo https://github.com/cxy-lang/cxy-stage0
+ stars 3
+ forks 0
+ subscribers 1
+ created 2023
+ updated 2026
+ issues 12

@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id wlang
+name wlang
+appeared 2020
+creators Rasmus Andersson
+tags pl
+website https://github.com/rsms/wlang
+description Programming language in development.
+
+isOpenSource true
+
+example
+ # <
+ # <=
+ # <<
+ # <<=
+ # >
+ # >=
+ # >>
+ # >>=
+ 
+ fun main {
+   # a, b = 1, 2 + 1
+   # z = 20 as int8
+   # a = z as int16
+   # a = int16(20)
+   # b = int64(arg0)
+   # k = x / y * z # oops! Right-associate but should be left-associative
+ 
+   # a = 1 + 2                         # 1  left & right are untyped
+   # a = 2 + (1 as uint32)             # 2  left is untyped, right is typed
+   # a = (1 as uint32) + 2             # 3  left is typed, right is untyped
+   # a = (1 as uint32) + (2 as uint32) # 4  left & right are typed
+ 
+   # a = 4
+   # b = a
+   # y = b + 1
+ 
+   z = if true {
+     a = 4  # avoid block elimination while working on ir builder
+     y = a + 1
+   } else {
+
+githubRepo https://github.com/rsms/wlang
+ stars 47
+ forks 1
+ subscribers 1
+ created 2020
+ description Programming language in development

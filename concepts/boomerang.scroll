@@ -1,0 +1,47 @@
+../code/conceptPage.scroll
+
+id boomerang
+name Boomerang
+appeared 2016
+creators Nate Foster and Benjamin C. Pierce
+tags pl
+website https://github.com/boomerang-lang/boomerang
+description Boomerang is a programming language for writing bidirectional transforms using lenses.
+
+isOpenSource true
+
+example
+ module Demo =
+ (* Some useful regular expressions *)
+ let N : regexp= [a-zA-Z ]+
+ let E : regexp= [a-zA-Z@.]*
+ 
+ (* ----------------------------------------------------------------- *)
+ (* Basic lenses *)
+ 
+ (* A basic lens that extracts just the name from a Name/Email string *)
+ let del_email : lens =
+   del "Name:" .
+   copy N .
+   del (", Email:" . E)
+ 
+ (* Extract ALL the names from a LIST of Name/Emails *)
+ let del_emails = "" | del_email . ("\n" . del_email)*
+ 
+ (* Test the GET direction *)
+ test del_emails.get
+   (* GETting from... *)
+     "Name:Benjamin Pierce, Email:bcpierce@cis.upenn.edu
+     |Name:Steve Zdancewic, Email:stevez@cis.upenn.edu"
+ =
+   (* ... yields: *)
+   "Benjamin Pierce
+   |Steve Zdancewic"
+
+githubRepo https://github.com/boomerang-lang/boomerang
+ stars 84
+ forks 10
+ subscribers 9
+ created 2016
+ description The Boomerang Bidirectional Programming Language
+ issues 2

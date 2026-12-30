@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id bright-ml
+name Bright ML
+appeared 2020
+tags pl
+website https://github.com/elpinal/bright-ml
+description Statically-typed programming language based on "F-ing modules".
+
+isOpenSource true
+
+example
+ signature S = sig
+   type t 'a
+   type u 'a = t 'a
+ end where type t 'a = int
+ 
+ signature T = sig
+   type t 'a
+   type u = t
+ end where type u 'a = int
+ 
+ signature U = sig
+   type t 'a
+   type u 'a = t 'a
+ end where type u 'a = int
+
+githubRepo https://github.com/elpinal/bright-ml
+ stars 81
+ forks 1
+ subscribers 2
+ created 2020
+ description A statically-typed programming language based on "F-ing modules" - elpinal/bright-ml
+ issues 1

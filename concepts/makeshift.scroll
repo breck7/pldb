@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id makeshift
+name Makeshift
+appeared 2022
+tags pl
+website https://github.com/ikskuh/makeshift
+description Programming language that was designed to bootstrap the Ashet Home Computer.
+
+example
+ const string = "Hello, World!";
+ 
+ fn strlen(ptr) {
+   var len = 0;
+   while(ptr@(len)) {
+     len = len + 1;
+   }
+   return len;
+ }
+ 
+ fn main(argc, argv) {
+   return strlen("hi");
+ }
+
+githubRepo https://github.com/ikskuh/makeshift
+ stars 11
+ forks 1
+ subscribers 2
+ created 2022
+ description A dead-simple programming language
+ issues 0

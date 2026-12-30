@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id dace
+name DaCE
+appeared 2019
+tags pl
+website http://dace.is/fast
+description DaCe: Data-Centric Parallel Programming.
+lab ETH Zurich
+
+isOpenSource true
+
+example
+ import dace
+ import numpy as np
+ 
+ @dace
+ def myprogram(a):
+     for i in range(a.shape[0]):
+         a[i] += i
+     return np.sum(a)
+
+githubRepo https://github.com/spcl/dace
+ stars 610
+ forks 175
+ subscribers 16
+ created 2019
+ description DaCe - Data Centric Parallel Programming
+ issues 114

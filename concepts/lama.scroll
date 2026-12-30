@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id lama
+name Lama
+appeared 2020
+tags pl
+website https://github.com/PLTools/Lama
+description Programming language developed by JetBrains Research for educational purposes as an exemplary language to introduce the domain of programming languages, compilers and tools.
+lab JetBrains
+
+isOpenSource true
+
+example
+ var n, fib_1, fib_2, fib, i;
+ 
+ n := read ();
+ 
+ fib_1 := 1;
+ fib_2 := 1;
+ fib   := 1;
+ 
+ for i := 2, i < n, i := i+1
+ do
+       fib   := fib_1 + fib_2;
+       fib_2 := fib_1;
+       fib_1 := fib
+ od;
+ 
+ write (fib)
+
+githubRepo https://github.com/PLTools/Lama
+ stars 82
+ forks 55
+ subscribers 9
+ created 2020
+ description Teaching language LaMa for a compiler course
+ issues 12

@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id myst
+name Myst
+appeared 2017
+creators Jon Egeland
+tags pl
+website http://myst-lang.org
+description Structured, dynamic, general-purpose language.
+
+isOpenSource true
+
+example
+ x = 5
+ 
+ until x == 0
+   STDOUT.puts(x)
+   x = x - 1
+ end
+ 
+ while fib(x) < 10
+   STDOUT.puts(fib(x))
+   x = x + 1
+ end
+
+githubRepo https://github.com/myst-lang/myst
+ stars 123
+ forks 17
+ subscribers 17
+ created 2017
+ description A structured, dynamic, general-purpose language
+ issues 14

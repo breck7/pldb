@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id gerty
+name Gerty
+appeared 2020
+creators Dominic Orchard
+tags pl
+website https://github.com/granule-project/gerty
+description A minimal, dependently-typed programming language.
+
+example
+ idExplicit : (a : Type 0) -> (x : a) -> a
+ idExplicit = \(a : Type 0) -> \(x : a) -> x
+ 
+ id : (a : Type 0) -> (x : a) -> a
+ id = \a -> \x -> x
+
+githubRepo https://github.com/granule-project/gerty
+ stars 81
+ forks 8
+ subscribers 10
+ created 2020
+ description A small implementation of graded modal dependent type theory. A younger cousin to Granule. - granule-project/gerty
+ issues 2

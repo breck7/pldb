@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id accelerate
+name Accelerate
+appeared 2011
+tags pl
+website https://www.acceleratehs.org
+description Embedded language for high-performance array computations.
+
+example
+ dotp :: Acc (Vector Float) -> Acc (Vector Float) -> Acc (Scalar Float)
+ dotp xs ys = fold (+) 0 (zipWith (*) xs ys)
+
+githubRepo https://github.com/AccelerateHS/accelerate
+ stars 1028
+ forks 139
+ subscribers 42
+ created 2011
+ description Embedded language for high-performance array computations - AccelerateHS/accelerate
+ issues 75

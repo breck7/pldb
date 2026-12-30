@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id zebra-programming-language
+name Zebra Programming Language
+appeared 1989
+tags pl
+aka ZPL II
+aka Zebra ZPL
+description Zebra Programming Language (ZPL) is a page description language from Zebra Technologies, used primarily for labeling applications. The original language was superseded by ZPL II, which is not fully compatible with the older version. ZPL II is supported by some non-Zebra label printers.
+lab Zebra Technologies
+
+example
+ ^XA
+ ^CF0,30
+ ^FO300,30^FDHU  Label^FS
+ ^CF0,25
+ ^FO20,100^FDHU ID:         112345678000001107^FS
+ ^BY2.2,3,70
+ ^FO20,130^BCN,,N^FD112345678000001107^FS
+ ^FO20,230^FD60-Volt Cordless Electric Hedge Trimmer^FS
+ ^FO20,260^FD13^FS
+ ^XZ
+
+wikipedia https://en.wikipedia.org/wiki/Zebra_Programming_Language

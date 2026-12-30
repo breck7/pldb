@@ -1,0 +1,43 @@
+../code/conceptPage.scroll
+
+id kuljet
+name Kuljet
+appeared 2020
+creators Kevin Mahoney
+tags pl
+website https://kuljet.com/
+description Language for writing database-backed HTML applications.
+
+isOpenSource true
+
+example
+ ---
+ An extremely simple JSON API:
+ 
+ curl http://localhost:4000
+ {"allThings":[]}
+ 
+ curl http://localhost:4000 -X POST -d "name=blah"
+ {"createdThing":{"name":"blah"}}
+ 
+ curl http://localhost:4000
+ {"allThings":[{"name":"blah"}]}
+ ---
+ 
+ table things { name : text }
+ 
+ serve get / =
+   json { allThings = things -> { name } }
+ 
+ serve post / =
+   fun thing : { name : text } ->
+       insert things thing then
+       json { createdThing = thing }
+
+githubRepo https://github.com/KMahoney/kuljet
+ stars 27
+ forks 1
+ subscribers 1
+ created 2020
+ description The Kuljet language
+ issues 0

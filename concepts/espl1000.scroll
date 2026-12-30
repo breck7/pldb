@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id espl1000
+name ESPL1000
+appeared 2018
+tags pl
+website https://espl1000.org/
+aka SmallDragon
+description Simple, statically typed programming language that can be transpiled to C, formerly known as SmallDragon.
+
+isOpenSource true
+
+example
+ fn main()->int {
+ 
+   [int] arr = 0xc7;
+ 
+   arr[1] = 0xff;
+ 
+   return arr[1];
+ }
+
+githubRepo https://github.com/pointbazaar/espl1000
+ stars 33
+ forks 5
+ subscribers 2
+ created 2018
+ description [Work in Progress] Toy Compiler <3
+ issues 10

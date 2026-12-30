@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id gill
+name Gill
+appeared 2026
+tags pl
+website https://github.com/Iconictacoma/gill
+description Gill is a general-purpose, imperative, functional systems programming language that emphasizes memory safety, inspired by C3, Rust, and D.
+
+example
+ pub module examples::hello;
+ import stdlib::io;
+ 
+ fn sum(i32... numbers) i32;
+ 
+ fn main() nil {
+     i32 number = 10;
+     printn("Hello, Gill!");
+     printfn("Number: %d, active: %b", number, true);
+ }
+
+githubRepo https://github.com/Iconictacoma/gill
+ stars 1
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description The Gill Programming Language. Work in progress.
+ issues 0

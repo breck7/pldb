@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id facet
+name Facet
+appeared 2020
+creators Rob Rix
+tags pl
+website https://github.com/facet-lang/facet
+description A call-by-value functional language with algebraic effects, runners, quantitative type theory, and staging.
+
+isOpenSource true
+
+example
+ module Facet.Main : Module
+ { import Data.Unit }
+ 
+ main : Unit
+ { unit }
+
+githubRepo https://github.com/facet-lang/facet
+ stars 84
+ forks 1
+ subscribers 7
+ created 2020
+ description a functional programming language with algebraic effects and handlers - facet-lang/facet
+ issues 0

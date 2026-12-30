@@ -1,0 +1,12 @@
+../code/conceptPage.scroll
+
+id wak
+name Wak
+appeared 2023
+creators John Gebbie
+tags pl
+website https://sr.ht/~geb/wak/
+description Wak is a simple and terse stack-based text-processing language. Wak programs are primarily a sequence of functions which are executed on each line of input, with data passed between functions implicitly using a stack.
+
+example
+ r ",$" split 2 = if { , p } else { P }

@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id ditto
+name Ditto
+appeared 2015
+tags pl
+website https://github.com/ditto/ditto
+description A Super Kawaii Dependently Typed Programming Language.
+
+isOpenSource true
+
+example
+ data Nat : Type where
+ | zero : Nat
+ | suc (n : Nat) : Nat
+ end
+ 
+ mutual
+ 
+ data U : Type where
+ | Nat' : U
+ | Fun' : (A : U) (B (a : El A) : U) : U
+ end
+ 
+ def El (A : U) : Type where
+ | Nat' = Nat
+ | (Fun' A B) = (a : El A) : El (B a)
+ end
+ 
+ end
+
+githubRepo https://github.com/ditto/ditto
+ stars 179
+ forks 5
+ subscribers 14
+ created 2015
+ description A Super Kawaii Dependently Typed Programming Language - ditto/ditto
+ issues 0

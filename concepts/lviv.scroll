@@ -1,0 +1,49 @@
+../code/conceptPage.scroll
+
+id lviv
+name lviv
+appeared 2011
+creators Riad S. Wahby
+tags pl
+website https://github.com/kwantam/lviv
+description Stack-based RPN functional programming language. Written in Scheme.
+
+example
+ (*x dup *) (*x) lambda *square define
+ 5 square
+ ; expect 25 here
+ stk clear
+ 
+ ((1) (*x dup 1 - *fact *) *x 0 eq? if) (*x) lambda *fact define
+ 5 fact
+ ; expect 120 here
+ stk clear
+ 
+ ((swap drop) (dup 3 roll + *x 1 - *fibHlp) *x 0 eq? if) (*x) lambda *fibHlp define
+ ((0) (0 1 *x 1 - *fibHlp) *x 1 < if) (*x) lambda *fib define
+ 25 fib
+ ; expect 75025
+ stk clear
+ 
+ ( ((swap drop) (dup 3 roll + **x 1 - **fibHlp) **x 0 eq? if) (**x) lambda
+   **fibHlp define (0) (0 1 *x 1 - **fibHlp) *x 1 < if ) (*x) lambda
+ *fib define
+ 25 fib
+ ; expect 75025
+ stk clear
+ *fibHlp undef
+ 
+ ( (**n) () lambda (1 **n + **nref define) () lambda
+   *&n **nref define 1 **n define ) () lambda apply
+ *incA define *readA define
+ readA
+ ; expect 1
+ stk clear
+
+githubRepo https://github.com/kwantam/lviv
+ stars 58
+ forks 6
+ subscribers 6
+ created 2011
+ description stack-based RPN functional programming language
+ issues 0

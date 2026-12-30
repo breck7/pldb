@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id intercalscript
+name IntercalScript
+appeared 2019
+tags pl
+website https://github.com/Storyyeller/IntercalScript
+description Systems programming language for the web that combines a simple and consistent syntax with a static type system that completely eliminates runtime type errors.
+
+example
+ #import {w: wab} from "../imports/testlib1"
+ #import {w} from "../imports/testlib1"
+ #import {mod} from "../imports/testlib1"
+ let {a, b} = wab;
+ a(b(w.a(mod.w.b)));
+
+githubRepo https://github.com/Storyyeller/IntercalScript
+ stars 142
+ forks 7
+ subscribers 5
+ created 2019
+ description The IntercalScript programming language
+ issues 2

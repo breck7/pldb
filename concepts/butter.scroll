@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id butter
+name Butter
+appeared 2020
+tags pl
+website https://github.com/neverRare/butter
+description Aims to be a concise and friendly language for building efficient software.
+
+isOpenSource true
+
+example
+ -- reverses an array in place
+ reverse(mut arr) => {
+     len = arr^.len;
+     for i in [0 .< len // 2] {
+         mut elem = &arr^[i];
+         mut opposite = &arr^[len - i - 1];
+         elem^, opposite^ <- >opposite^, >elem^;
+     }
+ }
+
+githubRepo https://github.com/neverRare/butter
+ stars 0
+ forks 2
+ subscribers 1
+ created 2020
+ description A tasty language for building efficient software. Currently in hiatus - neverRare/butter
+ issues 2

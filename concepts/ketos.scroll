@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id ketos
+name Ketos
+appeared 2016
+tags pl
+website https://github.com/murarth/ketos
+description Lisp dialect scripting and extension language for Rust programs.
+
+isOpenSource true
+
+example
+ ;;; A collection of functions that operate on lists.
+ 
+ (export (
+          drop drop-while range repeat take take-while zip zip-with
+          all any count each filter find foldl foldr index map))
+ 
+ ;; Drop the first `n` elements from `li`, returning the remaining elements.
+ ;; If the list is shorter than `n` elements, `()` is returned.
+ (define (drop n li)
+   (let ((length (len li)))
+     (if (< n length)
+       (slice li n length))))
+ 
+ ;; Drop elements while a predicate is satisfied, returning the remaining elements.
+ (define (drop-while fn li)
+   (cond
+     ((null li)        ())
+     ((fn (first li))  (drop-while fn (tail li)))
+     (else             li)))
+ 
+ ;; Returns a list representing the range [`start`, `end`).
+ ;;
+ ;; If `start` is omitted, the range begins at `0`.
+ ;;
+ ;; `step` if given, is the interval between values. It must be non-zero.
+ (define (range a :optional b (step 1))
+   (cond
+     ((null b)   (range 0 a))
+     ((> step 0) (range-pos a b step ()))
+     ((< step 0) (range-neg a b step ()))
+
+githubRepo https://github.com/murarth/ketos
+ stars 770
+ forks 46
+ subscribers 20
+ created 2016
+ description Lisp dialect scripting and extension language for Rust programs - murarth/ketos
+ issues 14

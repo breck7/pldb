@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id lunex
+name Lunex
+appeared 2026
+tags pl
+website https://lunex-language.github.io/lunex/
+description Lunex is a fast, statically scoped scripting language for backend development, built in Go. It includes a built-in standard library with support for HTTP, file system access, cryptography, databases, WebSockets, and more.
+
+example
+ val io = @import("std.io")
+ 
+ fn main() {
+   io.log("Hello, World!")
+ 
+   val name = "Lunex"
+   io.log("Hello, " + name + "!")
+ 
+   val names = ["Alice", "Bob", "Charlie"]
+   each n in names {
+     io.log("Hello, " + n + "!")
+   }
+ }
+
+githubRepo https://github.com/Megamexlevi2/lunex-language
+ stars 3
+ forks 0
+ subscribers 1
+ created 2026
+ updated 2026
+ description A fast, expressive scripting language for the backend, built in Go.
+ issues 0

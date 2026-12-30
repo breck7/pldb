@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id less-wrong
+name Less Wrong
+appeared 2017
+creators Pavel Yakovlev
+tags pl
+website https://github.com/less-wrong/less-wrong
+description Simple CoC-based programming language.
+
+isOpenSource true
+
+example
+ > :let id = \(a : ◻) -> a
+ id :: ◻ -> ◻
+ id =  λ(a : ◻) -> a
+ > \(a : ◻) -> id a
+ _ :: ◻ -> ◻
+ _ =  λ(a : ◻) -> a
+ > \(a : *) -> id a
+ _ :: * -> ◻
+ _ =  λ(a : *) -> a
+ > \(a : *) -> \(x : a) -> id x
+ _ :: ∀(a : *) -> a -> ◻
+ _ =  λ(a : *) -> λ(x : a) -> x
+
+githubRepo https://github.com/less-wrong/less-wrong
+ stars 10
+ forks 2
+ subscribers 0
+ created 2017
+ description Simple CoC-based programming language
+ issues 0

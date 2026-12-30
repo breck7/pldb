@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id cylvre
+name Cylvre
+appeared 2021
+tags pl
+website https://cylvre-language.github.io/CylvreHome.html
+description Cylvre is a modern, strongly typed programming language with type inference for the JVM, focused on simplicity and productivity and coming with batteries included.
+
+example
+ func main (){
+     for x ( 0 to 100 )
+         println (x);
+ }
+
+githubRepo https://github.com/Cylvre-Language/Cylvre
+ stars 4
+ forks 0
+ subscribers 0
+ created 2021
+ updated 2021
+ description A programming language that focuses on simplicity and productivity and leverages the JVM ecosystem.
+ issues 2

@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id motorway
+name Motorway
+appeared 2022
+tags pl esolang
+website https://github.com/Ninesquared81/motorway-lang
+description Motorway is an esoteric programming language based around the British motorway network. A Motorway program is a description of a route along the British mainland motorway network.
+
+example
+ Initialize stack to [2,4,8,16,32,64] (<-top):
+     M6 M1 M45 M1 (M25) M40 M25 M40 (M42) M40 (M25) (M4) M48 (M4) (M25) M40
+     (M42) M40 (M25) (M4) M48 (M4) (M25) M40 (M25) (M4) M48 (M4) (M25) M26
+ 
+ Print "H":
+     (M25) (M1) M62 M60 M56 (M6) (M5) (M4) M48 (M4) (M25) (M1) M62 M60 M56
+     (M6) (M42) M40 (M25) (M1) M62 M60 M56 (M6) (M42) M40 (M25) (M1) M62 M60
+     M56 (M6) (M5) M49 M4
+
+githubRepo https://github.com/Ninesquared81/motorway-lang
+ stars 2
+ forks 0
+ subscribers 1
+ created 2022
+ updated 2022
+ description An esoteric programming language based on the British motorway network
+ issues 0

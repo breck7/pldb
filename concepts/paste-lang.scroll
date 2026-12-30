@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id paste-lang
+name Paste Lang
+appeared 2020
+creators Aaron Bies
+tags esolang
+website https://github.com/slerpyyy/paste-lang
+description An esoteric programming language built around macros.
+
+isOpenSource true
+
+example
+ (;f0 =' 0)
+ (;f1 =' 1)
+ 
+ (fib =' ;{
+     ;n =
+     (;f +' n) dup dup do !=
+     ;do ;{
+         (n -' 1) (n -' 2)
+         fib xch fib +
+         xch over xch =
+     } ?
+ })
+ 
+ (put fib 42)
+
+githubRepo https://github.com/slerpyyy/paste-lang
+ stars 42
+ forks 3
+ subscribers 2
+ created 2020
+ description An esoteric programming language build around macros - slerpyyy/paste-lang
+ issues 0

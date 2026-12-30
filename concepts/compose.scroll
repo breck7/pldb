@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id compose
+name Compose
+appeared 2017
+creators Michael Bayne
+tags pl
+website https://github.com/samskivert/compose
+description Experimental programming language. It aims to be teachable, scalable, modern, powerful & precise.
+
+example
+ fun fib (n :I32) = match n
+   case 0 = 0
+   case 1 = 1
+   case n = fib(n-2) + fib(n-1)
+
+githubRepo https://github.com/samskivert/compose
+ stars 19
+ forks 2
+ subscribers 11
+ created 2017
+ description An experimental programming language
+ issues 0

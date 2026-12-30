@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id boson
+name Boson
+appeared 2021
+creators Narasimha Prasanna HN
+tags pl
+website https://github.com/Narasimha1997/boson-lang
+description Hybrid programming language written in Rust.
+
+isOpenSource true
+
+example
+ func fib(N) {
+ 
+     if (N == 0) {
+         return 0;
+     }
+ 
+     if (N == 1) {
+         return 1;
+     }
+ 
+     return fib(N - 1) + fib(N - 2);
+ }
+ 
+ const st = unix_time();
+ const result = fib(10);
+ const et = unix_time();
+ 
+ println(result, et - st);
+
+githubRepo https://github.com/Narasimha1997/boson-lang
+ stars 125
+ forks 8
+ subscribers 2
+ created 2021
+ description A hybrid programming language written in Rust.
+ issues 2

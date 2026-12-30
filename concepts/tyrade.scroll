@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id tyrade
+name Tyrade
+appeared 2020
+creators Will Crichton
+tags pl
+website https://github.com/willcrichton/tyrade
+description Pure functional language for type-level programming in Rust.
+
+example
+ tyrade! {
+   // A type-level enum for Peano numerals, with "Z" (zero) and "S(n)" (successor).
+   enum TNum {
+     Z,
+     S(TNum)
+   }
+ 
+   // A function that adds two Peano numerals together.
+   fn TAdd<N1, N2>() {
+     match N1 {
+       Z => N2,
+       S(N3) => TAdd(N3, S(N2))
+     }
+   }
+ }
+ 
+ fn num_tests() {
+   // 1 + 1 == 2
+   assert_type_eq::<S<S<Z>>, TAdd<S<Z>, S<Z>>>();
+ }
+
+githubRepo https://github.com/willcrichton/tyrade
+ stars 344
+ forks 12
+ subscribers 9
+ created 2020
+ description A pure functional language for type-level programming in Rust - willcrichton/tyrade
+ issues 4

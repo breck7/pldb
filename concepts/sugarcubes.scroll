@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id sugarcubes
+name SugarCubes
+appeared 2014
+creators Jean-Ferdy Susini and Olivier Pons and Claude Lion
+tags pl
+website https://github.com/LordManta/SugarCubesJS
+description Synchronous (à la Boussinot) reactive language that allows to write reactive parallel/concurrent programs on top of sequential JavaScript.
+
+example
+ var main = SC.clock();
+ main.setStdOut(SC.writeInConsole);
+ var e = SC.evt("e");
+ var program1 = SC.repeat(3, SC.await(e), SC.write("event &e is generated !"));
+ var program2 = SC.repeat(4, SC.pause(5), SC.generate(e));
+ main.addProgram(program1);
+ main.addProgram(program2);
+
+githubRepo https://github.com/LordManta/SugarCubesJS
+ stars 8
+ forks 0
+ subscribers 3
+ created 2015
+ description A Javascript implementation of the Reactive Programming SugarCubes v5 framework - LordManta/SugarCubesJS
+ issues 0

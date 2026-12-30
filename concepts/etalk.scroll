@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id etalk
+name etalk
+appeared 2017
+creators David Betz
+tags pl
+website https://github.com/dbetz/etalk
+description etalk is a simple object-oriented language. The program starts in a function named MAIN.
+
+example
+ Function factorial(n)
+   If n = 0 Then
+     1;
+   Else
+     n * factorial(n - 1);
+   End If
+ End Function
+ 
+ Function main()
+   print(factorial(10),"
+ ");
+ End Function
+
+githubRepo https://github.com/dbetz/etalk
+ stars 3
+ forks 2
+ subscribers 1
+ created 2017
+ updated 2017
+ description A Simple Object-Oriented Language
+ issues 0

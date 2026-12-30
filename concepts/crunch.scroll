@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id crunch
+name Crunch
+appeared 2019
+creators Chase Wilson
+tags pl
+website https://github.com/Kixiron/crunch-lang
+description Strongly & statically typed systems level language focused on ease of use, portability and speed.
+
+example
+ 
+ fn main() -> i32
+     return fibonacci(10)
+ end
+ 
+ fn fibonacci(n: i32) -> i32
+     return match n
+         0 =>
+             0
+         end
+ 
+         1 =>
+             1
+         end
+ 
+         n =>
+             fibonacci(n - 1) + fibonacci(n - 2)
+         end
+     end
+ end
+
+githubRepo https://github.com/Kixiron/crunch-lang
+ stars 53
+ forks 2
+ subscribers 3
+ created 2019
+ description A strongly & statically typed systems level language focused on ease of use, portability and speed, built for the modern age. - Kixiron/crunch-lang
+ issues 1

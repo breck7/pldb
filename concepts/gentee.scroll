@@ -25,9 +25,7 @@ example
  #!/usr/local/bin/gentee
  # stdin = 1024\n384\n0
  
- // Copyright 2019 Alexey Krivonogov. All rights reserved.
- // Use of this source code is governed by a MIT license
- // that can be found in the LICENSE file.
+ // 2019 Alexey Krivonogov.
  
  func gcd( int left right ) int
  {

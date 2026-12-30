@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id cup
+name CUP
+appeared 2022
+creators Mustafa Quraish
+tags pl
+website https://github.com/mustafaquraish/cup
+description Simple, C-like programming language.
+
+isOpenSource true
+
+example
+ fn main(): int {
+     let a: int = 0;
+     let b: int = 1;
+     let N: int = 20;
+     let i: int ;
+     for (i = 0; i < 20; i = i+1) {
+         print(a);
+         let t: int = a;
+         a = b;
+         b = t + b;
+     }
+ }
+
+githubRepo https://github.com/mustafaquraish/cup
+ stars 298
+ forks 11
+ subscribers 1
+ created 2022
+ description simple, C-like compiled programming language
+ issues 5

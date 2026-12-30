@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id herschel
+name Herschel
+appeared 2011
+creators Gregor Klinke
+tags pl
+website http://www.eyestep.org/herschel.html
+description Herschel is a general-purpose multiparadigm programming language. It is strongly typed, offering type inference and parametric polymorphism, and is object oriented with multiple dispatch, multiple inheritance, and hygienic macros.
+
+example
+ def fib(n)
+   if (n < 2)
+     1
+   else
+     fib(n - 1) + fib(n - 2)
+ 
+ def app|main()
+   let n = 28
+   outln("Fib(%d): %d" % #[n, fib(n)])

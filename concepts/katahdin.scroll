@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id katahdin
+name Katahdin
+appeared 2007
+creators Chris Seaton
+tags pl
+website https://chrisseaton.com/katahdin/
+description Katahdin is a programming language where the syntax and semantics are mutable at runtime. It was the 2007 master's project of Chris Seaton at the University of Bristol.
+
+example
+ class ModExpression : Expression {
+     pattern {
+         option leftRecursive;
+         a:Expression "%" b:Expression
+     }
+ 
+     method Get() {
+         a = this.a.Get...();
+         b = this.a.Get...();
+         return a - (b * (a / b));
+     }
+ }
+
+githubRepo https://github.com/chrisseaton/katahdin
+ stars 171
+ forks 16
+ subscribers 8
+ created 2012
+ updated 2012
+ description A programming language where the syntax and semantics are mutable at runtime
+ issues 0

@@ -1,0 +1,22 @@
+../code/conceptPage.scroll
+
+id monkey-lang
+name Monkey
+appeared 2016
+creators Thorsten Ball
+tags pl
+website https://monkeylang.org
+description Monkey is the programming language built in Thorsten Ball's books "Writing An Interpreter In Go" and "Writing A Compiler In Go". There is no official implementation; readers implement it themselves.
+
+example
+ // Integers & arithmetic expressions...
+ let version = 1 + (50 / 2) - (8 * 3);
+ 
+ // ... and strings
+ let name = "The Monkey programming language";
+ 
+ // ... booleans
+ let isMonkeyFastNow = true;
+ 
+ // ... arrays & hash maps
+ let people = [{"name": "Anna", "age": 24}, {"name": "Bob", "age": 99}];

@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id lasca
+name Lasca
+appeared 2017
+creators Alexander Nemish
+tags pl
+website https://github.com/nau/lasca-compiler
+description LLVM-based statically or dynamically typed strict functional programming language. Simplified OCaml if you will.
+
+isOpenSource true
+
+example
+ #!/usr/bin/env lasca -e
+ def main() = println("Вітаю, Світе! Будь Lasca.")
+
+githubRepo https://github.com/nau/lasca-compiler
+ stars 133
+ forks 5
+ subscribers 18
+ created 2017
+ description Lasca is Scala shifted towards Haskell
+ issues 12

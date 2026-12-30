@@ -1,0 +1,44 @@
+../code/conceptPage.scroll
+
+id braid
+name Braid
+appeared 2018
+creators Josh Sharp
+tags pl
+website https://github.com/joshsharp/braid
+description Functional language with Reason-like syntax that compiles to Go.
+
+isOpenSource true
+
+example
+ module Main
+ 
+ let add = (a, b) {
+   a + b
+ }
+ 
+ let cheesy = (item, item2) {
+     item ++ " and " ++ item2 ++ " with cheese"
+ }
+ 
+ let main = {
+   // one
+   let a = 2.0
+   // two
+   let b = 3.0 +. -2.0
+   let c = a + b
+   let d = [5, 6]
+   let e = b
+   let f = ["things", "stuff"]
+   let _ = add(4, 5)
+   let pizza = cheesy("pizza", "bread")
+   //Mod.f()
+ }
+
+githubRepo https://github.com/joshsharp/braid
+ stars 139
+ forks 3
+ subscribers 1
+ created 2018
+ description A functional language with Reason-like syntax that compiles to Go. - joshsharp/braid
+ issues 0

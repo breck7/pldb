@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id mystical
+name Mystical
+appeared 2025
+creators Denis M. Moskowitz
+tags esolang
+website https://suberic.net/~dmm/projects/mystical/README.html
+description A mythical looking programming language: a way to write PostScript that looks like a magical circle.
+
+example
+ /GCD {
+     /b arg /a arg
+     {
+         b a gt {
+             /b a /a b def def
+         } {
+             /r a b mod def
+             r 0 eq {
+                 exit
+             } {
+                 /a b /b r def def
+             } ifelse
+         } ifelse
+     } loop
+     b
+ }  def
+
+githubRepo https://github.com/denismm/mystical_ps
+ stars 675
+ forks 20
+ subscribers 13
+ created 2025
+ description Contribute to denismm/mystical_ps development by creating an account on GitHub.
+ issues 3

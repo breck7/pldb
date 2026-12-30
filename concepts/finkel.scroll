@@ -1,0 +1,41 @@
+../code/conceptPage.scroll
+
+id finkel
+name Finkel
+appeared 2017
+tags pl
+website https://finkel.readthedocs.io/
+description Finkel is a statically typed, purely functional, non-strict-by-default dialect of the Lisp programming language. Or in other words, Haskell in S-expression.
+
+isOpenSource true
+
+example
+ ;;;; File: fib.hs
+ 
+ (:doc "Simple example module to show fibonacci number.
+ 
+ The compiled executable takes an integer argument from command line
+ input and print the fibonacci number of the argument.")
+ 
+ (defmodule Main
+   (import
+    (System.Environment [getArgs])))
+ 
+ (defn (:: main (IO ()))
+   "The main entry point function."
+   (>>= getArgs (. print fib read head)))
+ 
+ (defn (:: fib (-> Int Int))
+   "Naive fibonacci function."
+   [0] 0
+   [1] 1
+   [n] (+ (fib (- n 1))
+          (fib (- n 2))))
+
+githubRepo https://github.com/finkel-lang/finkel
+ stars 177
+ forks 2
+ subscribers 4
+ created 2020
+ description Haskell in S-expression
+ issues 2

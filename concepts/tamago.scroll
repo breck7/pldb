@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id tamago
+name Tamago
+appeared 2019
+creators Quildreen Motta
+tags pl
+website https://github.com/robotlolita/tamago
+description A safe, extensible, layered programming language that runs on top of JavaScript.
+
+isOpenSource true
+
+example
+ % language: tamago
+ namespace tamago::examples::fibonacci
+ 
+ use tamago::prelude exposing _ + _, _ - _;
+ 
+ define n fib =
+ begin
+   match n with
+   | 0 => 0;
+   | 1 => 1;
+   | n => (n - 1) fib + (n - 2) fib;
+   end
+ where
+   assert 0 fib ==> 0;
+   assert 1 fib ==> 1;
+   assert 2 fib ==> 1;
+   assert 3 fib ==> 2;
+   assert 4 fib ==> 3;
+   assert 5 fib ==> 5;
+   assert 6 fib ==> 8;
+   assert 7 fib ==> 13;
+   assert 8 fib ==> 21;
+   assert 9 fib ==> 34;
+   assert 10 fib ==> 55;
+ end
+ 
+ define main: _ = 9 fib;
+
+githubRepo https://github.com/robotlolita/tamago
+ stars 32
+ forks 1
+ subscribers 1
+ created 2019
+ description (superseded by: https://github.com/qteatime/crochet) A safe, extensible, layered programming language that runs on top of JavaScript - robotlolita/tamago
+ issues 0

@@ -1,0 +1,23 @@
+../code/conceptPage.scroll
+
+id play
+name Play
+appeared 2020
+creators Robin Heggelund Hansen
+tags pl
+website https://www.play-lang.dev/
+description A small, portable language, for making reliable applications. Play is statically typed, inspired by Forth, and compiles to WebAssembly.
+
+example
+ def: main
+ entry: true
+ : four-and-five # stack: 4 5
+   dup # stack: 4 5 5
+   -rotate # stack: 5 5 4
+   dup # stack: 5 5 4 4
+   -rotate # stack: 5 4 4 5
+   swap # stack: 5 4 5 4
+   + # 5 4 10
+   rotate # stack: 10 5 4
+   swap # stack: 10 4 5
+   -rotate # stack: 4 5 10

@@ -1,0 +1,15 @@
+../code/conceptPage.scroll
+
+id ilyc
+name ILYC
+appeared 2010
+tags pl
+website https://ilyc.sourceforge.net/en/index.htm
+description ILYC is an interpreted programming language with a simple and friendly syntax, suitable for beginners and hobbyists.
+lab AnhSoftware
+
+example
+ function void main() do
+ 	string msg = "Hello World!"
+ 	puts(msg)
+ done

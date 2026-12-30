@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id happy
+name Happy
+appeared 2012
+creators David Lurton
+tags pl
+website https://github.com/dlurton/Happy
+description Happy is a scripting language with syntactic sugar for code generation, a sophisticated embeddable template language based on Microsoft's DLR.
+
+example
+ use System;
+ 
+ def endl = "\r\n";
+ 
+ def gQuickDb = new(QuickConnection, "Data Source=(local);Initial Catalog=MyDatabase;Integrated Security=Yes");
+ def gTableCmd = gQuickDb.CreateCommand(
+     <|
+         SELECT
+             *
+         FROM sys.tables
+      |>);
+ 
+ def columnCmd = gQuickDb.CreateCommand(<|
+ SELECT
+   c.name as column_name,
+   types.name as [type_name],
+
+githubRepo https://github.com/dlurton/Happy
+ stars 3
+ forks 1
+ subscribers 1
+ created 2012
+ updated 2013
+ description A sophisticated embeddable template language based on Microsoft's DLR.
+ issues 0

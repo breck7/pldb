@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id hemlock
+name Hemlock
+appeared 2017
+tags pl
+website https://github.com/BranchTaken/Hemlock
+description Hemlock synthesizes the expressive type and module systems of ML-family languages, a unified parametric effects/mutability/type system, and the shared-nothing message-passing parallelism of Erlang.
+
+example
+ include Radix0
+ 
+ pp t formatter =
+     formatter |> Fmt.fmt
+         match t with
+           | Bin -> "Bin"
+           | Oct -> "Oct"
+           | Dec -> "Dec"
+           | Hex -> "Hex"
+ 
+ to_uns t = match t with
+   | Bin -> 2
+   | Oct -> 8
+   | Dec -> 10
+   | Hex -> 16
+
+githubRepo https://github.com/BranchTaken/Hemlock
+ stars 49
+ forks 7
+ subscribers 4
+ created 2017
+ description Programming language
+ issues 25

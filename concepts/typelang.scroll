@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id typelang
+name TypeLang
+appeared 2020
+creators Ronen Amiel
+tags pl
+website https://github.com/ronami/typelang
+description Tiny language interpreter implemented purely in TypeScript's type-system.
+
+isOpenSource true
+
+example
+  LISP                      JavaScript
+ 
+  (add 1 2)                 add(1, 2)
+  (subtract 5 2)            subtract(5, 2)
+  (add 3 (subtract 2 1))    add(3, subtract(2, 1))
+
+githubRepo https://github.com/ronami/typelang
+ stars 314
+ forks 3
+ subscribers 4
+ created 2020
+ description 🌳 A tiny language interpreter implemented purely in TypeScript's type-system - ronami/typelang
+ issues 3

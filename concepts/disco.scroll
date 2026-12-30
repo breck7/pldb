@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id disco
+name Disco
+appeared 2016
+tags pl
+website https://github.com/disco-lang/disco
+description Functional teaching language for use in a discrete mathematics course.
+
+example
+ -- | Normal: should be memoized.
+ !!! fib 100 == 354224848179261915075
+ fib : N -> N
+ fib 0 = 0
+ fib 1 = 1
+ fib x = fib (x .- 1) + fib (x .- 2)
+ 
+ -- | Multiple arrows: should be memoized.
+ !!! fibA 100 0 == 354224848179261915075
+ fibA : N -> N -> N
+ fibA 0 _ = 0
+ fibA 1 _ = 1
+ fibA x n = fibA (x .- 1) n + fibA (x .- 2) n
+ 
+ -- | Container types: can be memoized but may cause
+ --   performance issues depending on size of container.
+ !!! fibList 100 [1..100] == 354224848179261915075
+ fibList : N -> List(N) -> N
+ fibList 0 _ = 0
+ fibList 1 _ = 1
+ fibList x l = fibList (x .- 1) l + fibList (x .- 2) l
+ 
+ !!! fibSet 100 {1..100} == 354224848179261915075
+ fibSet : N -> Set(N) -> N
+ fibSet 0 _ = 0
+ fibSet 1 _ = 1
+ fibSet x s = fibSet (x .- 1) s + fibSet (x .- 2) s
+ 
+ !!! fibBag 100 ⟅1..100⟆ == 354224848179261915075
+ fibBag : N -> Bag(N) -> N
+
+githubRepo https://github.com/disco-lang/disco
+ stars 184
+ forks 26
+ subscribers 4
+ created 2016
+ description Functional teaching language for use in a discrete mathematics course - disco-lang/disco
+ issues 49

@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id copper
+name Copper
+appeared 2011
+creators Marc Kerbiquet
+tags pl
+website https://tibleiz.net/copper/index.html
+description Experimental programming language that can be used as a replacement to C and C++.
+
+example
+ class Point
+     attr x: Int
+     attr y: Int
+ 
+     def init(x: Int, y: Int)
+         self.x = x
+         self.y = y
+     end
+ 
+     def translate(dx: Int, dy: Int)
+         self.x += dx
+         self.y += dy
+     end
+ end
+ 
+ func main: Int
+     var pt: Point!
+     pt.init(3, 5)
+     pt.translate(1, 0)
+     println("x = \a, y = \a", pt.x, pt.y)
+     return 0
+ end
+ 
+ import "std"

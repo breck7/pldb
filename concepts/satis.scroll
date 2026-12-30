@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id satis
+name Satis
+appeared 2026
+tags pl
+website https://github.com/ymte/satis
+aka Metamine
+description Completely declarative programming language, formerly named Metamine.
+
+isOpenSource true
+
+example
+ uit = "fib(20) = " || tekst(x) || [10]
+ x = fib 20
+ fib = n → (fⁿ[0,1]) 0
+ f = [a,b] → [b,a+b]
+
+githubRepo https://github.com/ymte/satis
+ stars 2
+ forks 0
+ subscribers 0
+ created 2026
+ description A new declarative programming language

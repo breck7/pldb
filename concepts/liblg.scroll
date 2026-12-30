@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id liblg
+name liblg
+appeared 2020
+tags vm
+website https://github.com/codr7/liblg
+description Minimal stack-based VM.
+
+isOpenSource true
+
+example
+ push 20
+ call fib
+ drop 0 1
+ stop
+ 
+ fib:
+   push 0
+   push 1
+ 
+   loop:
+     swap
+     cp 1
+     add
+     dec 2
+     bgr 2 0 loop
+ 
+   swap
+   drop 2 2
+   ret
+
+githubRepo https://github.com/codr7/liblg
+ stars 181
+ forks 6
+ subscribers 5
+ created 2020
+ description A minimal stack-based VM
+ issues 1

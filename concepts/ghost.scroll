@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id ghost
+name Ghost
+appeared 2020
+creators Shea Lewis
+tags pl
+website https://ghostlang.org
+description Small, class-based scripting language.
+
+isOpenSource true
+
+example
+ // Fibonacci function using recursion.
+ function fib(number) {
+     if (number <= 1) {
+         return number;
+     }
+ 
+     return fib(number - 1) + fib(number - 2);
+ }
+ 
+ // Fibonacci function using dynamic programming.
+ function fibTwo(number) {
+     let f = [];
+     let i = 0;
+ 
+     f[0] = 0;
+     f[1] = 1;
+ 
+     for (let i = 2; i <= number; i = i + 1) {
+         f[i] = f[i - 1] + f[i - 2];
+     }
+ 
+     return f[number];
+ }
+ 
+ // Fibonacci function using a space optimized approach.
+ function fibThree(number) {
+     let a = 0;
+     let b = 1;
+     let c = 1;
+
+githubRepo https://github.com/ghost-language/ghost
+ stars 71
+ forks 3
+ subscribers 3
+ created 2020
+ description The Ghost Programming Language
+ issues 0

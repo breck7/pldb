@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id tersalang
+name Tersalang
+appeared 2026
+tags pl
+website https://github.com/kevindm-design/tersalang
+description Tersalang is a small word-based, AI-native programming language designed to be written by LLMs and scored by RL harnesses, with declared effects, runtime contracts, and stable JSON diagnostics.
+
+example
+ module hello
+ 
+ import std.console exposing print
+ 
+ public function main() returns Unit
+   uses Console
+ do
+   print("Hello, world!")
+ end
+
+githubRepo https://github.com/kevindm-design/tersalang
+ stars 0
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description Tersalang: an AI-native programming language for LLMs and RL agents
+ issues 4

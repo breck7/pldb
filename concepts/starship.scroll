@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id starship
+name StarShip
+appeared 2019
+creators Lars Augustin
+tags pl
+website https://github.com/larsaugustin/Starship
+description Interpreted, strongly typed, and functional programming language written in Swift.
+
+isOpenSource true
+
+example
+ -- prints out "hello world" ten times
+ hello :: -> Bool
+     "hello world"
+     return True
+ end
+ 
+ let _ = for 10 hello
+
+githubRepo https://github.com/larsaugustin/Starship
+ stars 29
+ forks 0
+ subscribers 2
+ created 2019
+ description An interpreted, strongly typed, and functional programming language written in Swift - larsaugustin/Starship
+ issues 1

@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id fika
+name Fika
+appeared 2020
+tags pl
+website https://github.com/fika-lang/fika
+description Statically typed functional programming language for the web.
+
+isOpenSource true
+
+example
+ fn routes : List({method: String, path: String, handler: Fn(->String)}) do
+   [
+     {method: "GET", path: "/", handler: &hello},
+     {method: "GET", path: "/foo", handler: &bar}
+   ]
+ end
+ 
+ fn hello : String do
+   "Hello world"
+ end
+ 
+ fn bar : String do
+   "Bar"
+ end
+
+githubRepo https://github.com/fika-lang/fika
+ stars 230
+ forks 13
+ subscribers 3
+ created 2020
+ description A statically typed functional programming language for the web. - fika-lang/fika
+ issues 12

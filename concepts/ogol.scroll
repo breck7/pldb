@@ -1,0 +1,41 @@
+../code/conceptPage.scroll
+
+id ogol
+name Ogol
+appeared 2020
+tags pl
+website https://github.com/fcanas/ogol
+description Variant of the Logo computer language.
+
+example
+ to list [[:elements]]
+    output[elements]
+ end
+ 
+ to List [[:elements]]
+    output[elements]
+ end
+ 
+ to add [:lhs, :rhs]
+    output[lhs + rhs]
+ end
+ 
+ to sub [:lhs, :rhs]
+    output[lhs - rhs]
+ end
+ 
+ to mul [:lhs, :rhs]
+    output[lhs * rhs]
+ end
+ 
+ to div [:lhs, :rhs]
+    output[lhs / rhs]
+ end
+
+githubRepo https://github.com/fcanas/ogol
+ stars 7
+ forks 0
+ subscribers 2
+ created 2020
+ description Contribute to fcanas/ogol development by creating an account on GitHub.
+ issues 0

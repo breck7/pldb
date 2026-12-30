@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id fixscript
+name FixScript
+appeared 2019
+tags pl
+website https://www.fixscript.org/
+description FixScript is an extensible scripting language designed for simple implementation and strong support for both backward and forward compatibility. It can be used both standalone and embedded.
+
+example
+ use "classes";
+ 
+ const @PI = 3.141592654;
+ 
+ class Base
+ {
+     var first: Integer;
+     var second: Integer;
+ 
+     constructor create(first: Integer, second: Integer)
+     {
+         this.first = first;
+         this.second = second;
+     }
+ }
+ 
+ class Subclass: Base
+ {
+     var third: Float[];
+ 
+     constructor create(first: Integer, second: Integer, third: Float[])
+     {
+         super::create(first, second);
+         this.first = 0;
+         this.third = third;
+     }
+ }

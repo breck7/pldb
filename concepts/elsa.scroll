@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id elsa
+name Elsa
+appeared 2020
+tags vm
+website https://github.com/elsaland/elsa
+description Minimal, fast and secure QuickJS wrapper written in Go: a minimal runtime for JavaScript and TypeScript.
+
+isOpenSource true
+
+example
+ const addr = Elsa.args[0] || "127.0.0.1:4501";
+ const body = "Hello World";
+ 
+ function handler() {
+   const res = {
+     body,
+     status: 200,
+   };
+   return res;
+ }
+ 
+ console.log(`http://${addr}/`);
+ 
+ Elsa.serve(addr, handler);
+
+githubRepo https://github.com/elsaland/elsa
+ stars 2831
+ forks 60
+ subscribers 30
+ created 2020
+ description ❄️ Elsa is a minimal runtime for JavaScript and TypeScript written in Go - elsaland/elsa
+ issues 17

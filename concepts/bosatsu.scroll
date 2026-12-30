@@ -1,0 +1,38 @@
+../code/conceptPage.scroll
+
+id bosatsu
+name Bosatsu
+appeared 2017
+tags pl
+website https://github.com/johnynek/bosatsu
+description Python-ish pure and total functional programming language.
+
+isOpenSource true
+
+example
+ # #limits
+ package Shop/Words
+ 
+ from Bosatsu/Num/Int64 import (
+   int_to_Int64, int_low_bits_to_Int64, int64_to_Int,
+ )
+ 
+ limit = add(9223372036854775807, 1)
+ checked = int_to_Int64(limit)
+ wrapped = int64_to_Int(int_low_bits_to_Int64(limit))
+ conversions = (checked, wrapped)
+ # #limits
+ 
+ tests = TestSuite("conversion at the signed limit", [
+   Assertion(limit matches 9223372036854775808, "exact sum"),
+   Assertion(conversions matches (None, _), "out of range"),
+   Assertion(conversions matches (_, -9223372036854775808), "low bits"),
+ ])
+
+githubRepo https://github.com/johnynek/bosatsu
+ stars 236
+ forks 12
+ subscribers 11
+ created 2017
+ description A python-ish pure and total functional programming language - johnynek/bosatsu
+ issues 127

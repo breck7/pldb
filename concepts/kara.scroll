@@ -1,0 +1,50 @@
+../code/conceptPage.scroll
+
+id kara
+name Kara
+appeared 2020
+creators Taylor Whatley
+tags pl
+website https://github.com/1whatleytay/kara
+description Statically typed, LLVM-based programming language. It's designed to be fast and easy to use.
+
+isOpenSource true
+
+example
+ import (c) 'stdio.h'
+ import (c) 'string.h'
+ 
+ type char = byte
+ type string = [char:]
+ 
+ sub(a &var char) => ((a as ulong) - +1) as &var char
+ toChar(a &string) => a[0]
+ 
+ abs(a int) => a >= 0 ? a : -a
+ 
+ print(var a int) {
+     if a == 0 { '0'.puts }
+ 
+     let neg = a < 0
+ 
+     a = a.abs
+ 
+     var buffer [char:50]
+     var pointer = &buffer[50]
+ 
+     pointer = pointer.sub
+     @pointer = 0
+ 
+     for a > 0 {
+         let num = a % 10
+ 
+         pointer = pointer.sub
+         @pointer = '0'.toChar + num
+
+githubRepo https://github.com/1whatleytay/kara
+ stars 12
+ forks 1
+ subscribers 0
+ created 2020
+ description Easy-to-use, blazing-fast programming language
+ issues 0

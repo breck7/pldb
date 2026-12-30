@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id silt
+name Silt
+appeared 2017
+creators Robert Widmann and Harlan Haskins
+tags pl
+website https://github.com/silt-lang/silt
+description An in-progress fast, dependently typed, functional programming language implemented in Swift.
+
+isOpenSource true
+
+example
+ -- RUN-XFAIL: %silt --dump irgen %s 2>&1 | %FileCheck %s
+ 
+ -- CHECK: ; ModuleID = 'list'
+ module natlist where
+ 
+ data Nat : Type where
+   zero : Nat
+   succ : Nat -> Nat
+ 
+ data List (A : Type) : Type where
+   []   : List A
+   _::_ : A -> List A -> List A
+ 
+ z : {A : Type} -> List A
+ z = []
+
+githubRepo https://github.com/silt-lang/silt
+ stars 244
+ forks 13
+ subscribers 9
+ created 2017
+ description An in-progress fast, dependently typed, functional programming language implemented in Swift. - silt-lang/silt
+ issues 19

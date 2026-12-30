@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id beluga
+name Beluga
+appeared 2015
+tags pl
+website https://www.cs.mcgill.ca/~complogic/beluga/
+description Functional programming language designed for reasoning about formal systems.
+lab McGill University
+
+isOpenSource true
+
+example
+ LF nat : type =
+ | z : nat
+ | s : nat -> nat
+ ;
+ 
+ coinductive Stream : ctype =
+ | Hd : Stream :: [ |- nat]
+ | Tl : Stream :: Stream
+ ;
+ 
+ rec plus : [ |- nat] -> [ |- nat] -> [ |- nat] =
+ fn e => fn f => case e of
+ | [ |- z] => f
+ | [ |- s N] => let [ |- M] = f in plus [ |- N] [ |- s M]
+ ;
+ 
+ rec zipwith : Stream -> Stream -> Stream =
+ fun e f .Hd => plus (e .Hd) (f .Hd)
+   | e f .Tl => zipwith (e .Tl) (f .Tl)
+ ;
+ 
+ rec fib : Stream =
+ fun .Hd => [ |- z]
+   | .Tl .Hd => [ |- s z]
+   | .Tl .Tl => zipwith fib (fib .Tl)
+ ;
+ 
+ 
+ let a = fib .Hd;
+ let b = fib .Tl;
+
+githubRepo https://github.com/Beluga-lang/Beluga
+ stars 216
+ forks 21
+ subscribers 10
+ created 2015
+ description Contextual types meet mechanized metatheory! Contribute to Beluga-lang/Beluga development by creating an account on GitHub.
+ issues 67

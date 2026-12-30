@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id tin
+name tin
+appeared 2018
+creators David Flemström
+tags pl
+website https://github.com/dflemstr/tin
+description Statically structurally typed JIT-compiled programming language, mainly for embedding in other programs.
+
+example
+ /* Defines the Int type by giving an example value */
+ Int = 0i64;
+ /* Similarly for String */
+ String = "";
+ 
+ /* A Person is anything that has both a name of type String and an age of type Int
+  * The definintion is identical to: { name: "", age: 0i64 }
+  */
+ Person = { name: String, age: Int };
+
+githubRepo https://github.com/dflemstr/tin
+ stars 63
+ forks 2
+ subscribers 3
+ created 2018
+ description A statically structurally typed JIT-compiled programming language, mainly for embedding in other programs. - dflemstr/tin
+ issues 0

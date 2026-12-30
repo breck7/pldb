@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id tau
+name Tau
+appeared 2020
+tags pl
+website https://tau.dobl.one
+description Open source interpreted programming language designed to be minimal, fast and efficient.
+
+isOpenSource true
+
+example
+ #!/usr/bin/env tau
+ 
+ fib = fn(n) {
+   if n < 2 {
+     return n
+   }
+   fib(n - 1) + fib(n - 2)
+ }
+ 
+ println(fib(40))
+
+githubRepo https://github.com/NicoNex/tau
+ stars 62
+ forks 4
+ subscribers 4
+ created 2020
+ description A functional interpreted programming language with a minimalistic design. - NicoNex/tau
+ issues 0

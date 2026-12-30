@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id lys
+name Lys
+appeared 2018
+tags pl
+website https://lys-lang.dev
+description Lys is a language that compiles to WebAssembly.
+
+isOpenSource true
+
+example
+ private fun fibo(n: i32, x1: i32, x2: i32): i32 = {
+   if (n > 0) {
+     fibo(n - 1, x2, x1 + x2)
+   } else {
+     x1
+   }
+ }
+ 
+ #[export] fun fib(n: i32): i32 = {
+   fibo(n, 0, 1)
+ }
+ 
+ #[export] fun test(): i32 = {
+   fib(46) // must be 1836311903
+ }
+
+githubRepo https://github.com/lys-lang/lys
+ stars 428
+ forks 10
+ subscribers 10
+ created 2018
+ description ⚜︎ A language that compiles to WebAssembly
+ issues 5

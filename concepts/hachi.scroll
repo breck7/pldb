@@ -1,0 +1,13 @@
+../code/conceptPage.scroll
+
+id hachi
+name Hachi
+appeared 2023
+tags pl
+website https://hdev.run
+description Hachi is a lean, compiled systems language that combines script-like simplicity with the performance and reach of native C++, with automatic memory cleanup and no garbage collector. It transpiles to straightforward C++.
+
+example
+ >@ "fmt"
+ 
+ shout: "Hello from Hachi"

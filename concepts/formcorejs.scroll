@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id formcorejs
+name FormCoreJS
+appeared 2020
+tags pl
+website https://github.com/HigherOrderCO-archive/FormCoreJS
+description A minimal pure functional language based on self dependent types.
+
+example
+ Bool : * =
+   %self(P: @(self: Bool) *)
+   @(true: (P true))
+   @(false: (P false))
+   (P self);
+ 
+ true : Bool =
+   #P #t #f t;
+ 
+ false : Bool =
+   #P #t #f f;
+ 
+ not : @(x: Bool) Bool =
+   #x (((x #self Bool) false) true);
+ 
+ Equal : @(A: *) @(a: A) @(b: A) * =
+   #A #a #b
+   %self(P: @(b: A) @(self: (((Equal A) a) b)) *)
+   @(refl: ((P a) ((refl A) a)))
+   ((P b) self);
+ 
+ refl : %(A: *) %(a: A) (((Equal A) a) a) =
+   #A #x #P #refl refl;
+ 
+ double_negation_theorem : @(b: Bool) (((Equal Bool) (not (not b))) b) =
+   #b (((b #self (((Equal Bool) (not (not self))) self))
+     ((refl Bool) true))
+     ((refl Bool) false));
+ 
+ main : Bool =
+
+githubRepo https://github.com/HigherOrderCO-archive/FormCoreJS
+ stars 75
+ forks 13
+ subscribers 8
+ created 2020
+ description A minimal pure functional language based on self dependent types. - HigherOrderCO-archive/FormCoreJS
+ issues 0

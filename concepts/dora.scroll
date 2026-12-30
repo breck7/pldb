@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id dora
+name Dora
+appeared 2015
+creators Dominik Inführ
+tags pl
+website https://github.com/dinfuehr/dora
+description JIT-compiler for the programming language Dora implemented in Rust.
+
+isOpenSource true
+
+example
+ fn main() {
+   println("Hello, world!");
+ }
+
+githubRepo https://github.com/dinfuehr/dora
+ stars 510
+ forks 33
+ subscribers 9
+ created 2015
+ description Dora VM
+ issues 1

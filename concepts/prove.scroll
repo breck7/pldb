@@ -1,0 +1,41 @@
+../code/conceptPage.scroll
+
+id prove
+name Prove
+appeared 2026
+tags pl
+website https://prove.botwork.se/
+description Prove is an intent-first programming language designed to mitigate AI slop and code scraping. Every function declares its purpose (verb), guarantees (contracts), and reasoning (explain) before the implementation begins. It compiles .prv to C and then to a native binary.
+
+example
+ module Main
+   narrative: """Demonstrates Array<T> - fixed-size unboxed arrays."""
+   System outputs console
+   Sequence
+     derives value get get_safe set slice reverse sort extend
+     creates array set_safe length index list
+     validates empty contains
+   Types derives unwrap creates string
+   Text creates join
+ 
+ main()
+ from
+     // Create a boolean array of 5 elements, all false
+     flags as Array<Boolean> = array(5, false)
+     flags2 as Array<Boolean> = set(flags, 2, true)
+     size as Integer = length(flags2)
+     val as Boolean = get(flags2, 2)
+     console(f"{size}{val}")
+     // Create an integer array
+     nums as Array<Integer> = array(3, 0)
+     nums1 as Array<Integer> = set(nums, 0, 10)
+     nums2 as Array<Integer> = set(nums1, 1, 20)
+
+githubRepo https://github.com/kennedyshead/prove
+ stars 4
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description The non AI language
+ issues 0

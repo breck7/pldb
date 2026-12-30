@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id benoit
+name Benoit
+appeared 2024
+creators Robin Fragnière
+tags pl
+website https://santiepi.github.io/benoit
+description Benoît is a programming language where functions are algebra and modules are messages between machines, built for human-AI collaboration.
+
+example
+ f n ->
+   n < 1? -> 1
+   else? -> n * f(n - 1)
+ 
+ f(0) is 1
+ f(1) is 1
+ f(2) is 2
+ f(3) is 6
+ f(4) is 24
+ f(5) is 120
+ 
+ -- Discovered by evolution. No human wrote this.
+ -- Generation: 23
+
+githubRepo https://github.com/SanTiepi/benoit
+ stars 0
+ forks 0
+ subscribers 0
+ created 2026
+ updated 2026
+ description Benoît — A programming language where functions are algebra and modules are messages between machines.. Built for human-AI collaboration.
+ issues 0

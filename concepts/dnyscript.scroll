@@ -1,0 +1,37 @@
+../code/conceptPage.scroll
+
+id dnyscript
+name dnyScript
+appeared 2017
+creators Daniel Brendel
+tags pl
+website https://github.com/danielbrendel/dnyScriptInterpreter
+description dnyScript is a configuration and scripting language used in C++ projects, with an interpreter that can be embedded in applications.
+
+example
+ #dnyScriptInterpreter demo script file
+ 
+ const C_CONSTANT_STRING string <= "Constant string";
+ 
+ global boolvar bool;
+ global intvar int;
+ global floatvar float;
+ global stringvar string;
+ global stringvar2 string;
+ global customvar MyDataType;
+ 
+ set boolvar <= true;
+ set intvar <= 100;
+ set floatvar <= 0.5;
+ set stringvar <= "Hi there";
+ set stringvar2 <= "%stringvar";
+ set customvar <= "** Custom Value**";
+
+githubRepo https://github.com/danielbrendel/dnyScriptInterpreter
+ stars 1
+ forks 0
+ subscribers 1
+ created 2019
+ updated 2025
+ description A script interpreter for dnyScript. dnyScript is useful as a configuration and scripting engine used in C++ projects
+ issues 0

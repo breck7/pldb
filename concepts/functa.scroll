@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id functa
+name Functa
+appeared 2015
+tags pl
+website https://github.com/dragostis/Functa
+description Flexible, fully functional dynamic programming language.
+
+example
+ { # asda
+   3
+   2
+   {
+     2
+   }
+   $
+ 
+   fib : (n) => if n < 1, n, fib(n - 1) + fib(n - 2)
+   a : (fib 10)
+ }
+
+githubRepo https://github.com/dragostis/Functa
+ stars 9
+ forks 2
+ subscribers 1
+ created 2015
+ description Flexible, fully functional dynamic programming language - dragostis/Functa
+ issues 3

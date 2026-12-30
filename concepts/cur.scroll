@@ -1,0 +1,31 @@
+../code/conceptPage.scroll
+
+id cur
+name Cur
+appeared 2014
+creators William J. Bowman
+tags pl
+website https://github.com/wilbowma/cur
+description Cur: powerful meta-programming for powerful types.
+
+isOpenSource true
+
+example
+ #lang cur
+ (require cur/stdlib/sugar
+          cur/stdlib/nat
+          rackunit)
+ 
+ ;; this example used to demonstrate a bug in match
+ 
+ (define/rec/match fact : Nat -> Nat
+   [z => 1]
+   [(s x) => (mult (s x) (fact x))])
+
+githubRepo https://github.com/wilbowma/cur
+ stars 233
+ forks 19
+ subscribers 17
+ created 2014
+ description A less devious proof assistant
+ issues 41

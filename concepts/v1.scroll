@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id v1
+name V1
+appeared 2021
+creators Matthias Wiede
+tags pl
+website https://github.com/mwiedeV1/v1
+description V1 is a simple functional interpreter language with syntax from C, PHP and JavaScript.
+
+example
+ <?v1 require_once ("helpers/start.v1");?>
+ <h3>Hash functions</h3>
+ <?v1
+ 
+ text = "V1 Script";
+ print ("crc32() = ".sprintf ("#%.8x", crc32 (text)));
+ 
+ print ("<br />bin2hex() ".bin2hex ("V1 Script"));
+ print ("<br />hex2bin() ".hex2bin ("563120536372697074"));
+ 
+ base64Enc = base64_encode (text);
+ print ("<br />base64_encode() = ".base64Enc);
+ print ("<br />base64_decode() = ".base64_decode(base64Enc));
+
+githubRepo https://github.com/mwiedeV1/v1
+ stars 3
+ forks 0
+ subscribers 1
+ created 2021
+ updated 2026
+ description V1 Scripting Language
+ issues 2

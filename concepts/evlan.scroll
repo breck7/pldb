@@ -1,0 +1,25 @@
+../code/conceptPage.scroll
+
+id evlan
+name Evlan
+appeared 2003
+creators Kenton Varda
+tags pl
+website https://evlan.org/
+description Evlan is a programming language and a virtual machine, similar to Java/JVM or C#/.NET, that makes a point of being very different from the C/C++ paradigm, with features such as capability-based security.
+
+example
+ quickSort = (elements, isBefore) => result where
+    result =
+       if elements.size <= 1
+          then elements
+          else sortedElements
+    sortedElements = Array.join({quickSort(parts[0], isBefore),
+                        {pivot}, quickSort(parts[1], isBefore)})
+ 
+    #Select a pivot, then call Array.group to group the other elements
+    #around it.
+    pivot = elements[0]
+    rest = Array.getInterval(elements, 1, elements.size)
+    parts = Array.group(rest, 2,
+       i => if isBefore(rest[i], pivot) then 0 else 1)

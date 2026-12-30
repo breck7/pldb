@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id discus
+name Discus
+appeared 2012
+tags pl
+website http://discus-lang.org
+description Experimental dialect of Haskell which investigates static typing and program transformation in the presence of computational effects.
+
+example
+ module Main
+ import Math.Combinations
+ import Class.Show
+ import System.IO.Console
+ import Data.Numeric.Nat
+ import Data.Function
+ where
+ 
+ 
+ main ()
+  = do   writel $ "factorial 10            = " % show (factorial 10)
+         writel $ "choose 20 3             = " % show (choose 20 3)
+ 
+         writel $ "chooseMany 10 [5, 2, 3] = "
+                % show (chooseMany 10 (Cons 5 (Cons 2 (Cons 3 Nil))))
+
+githubRepo https://github.com/discus-lang/ddc
+ stars 176
+ forks 19
+ subscribers 24
+ created 2012
+ description The Disco Discus Compiler

@@ -1,0 +1,33 @@
+../code/conceptPage.scroll
+
+id amml
+name AMML
+appeared 2026
+tags textMarkup
+website https://github.com/javascript-system/amml
+description AMML (Advanced Modular Markup Language) is an open-source markup language designed to organize large web projects through reusable components, modules, and a plugin system, compiling everything into standard HTML, XML, or JSON.
+
+example
+ <!AMML "master">
+ 
+ <window
+     title="My Website"
+     charset="utf-8"
+     lang="en-US"/>
+ 
+ <interface>
+ 
+     <!element:src("menu.amml")/>
+ 
+     <!module:src("scripts.amml")/>
+ 
+ </interface>
+
+githubRepo https://github.com/javascript-system/amml
+ stars 0
+ forks 0
+ subscribers 1
+ created 2026
+ updated 2026
+ description AMML Language Official repository
+ issues 0

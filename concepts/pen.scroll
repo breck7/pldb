@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id pen
+name Pen
+appeared 2021
+creators Yota Toyama
+tags pl
+website https://pen-lang.org
+description The parallel, concurrent, and functional programming language for scalable development.
+
+isOpenSource true
+
+example
+ import Os'Context { Context }
+ import Os'File
+ 
+ main = \(ctx context) none {
+   _ = File'Write(ctx.Os, File'StdOut(), "Hello, world!\n")
+ 
+   none
+ }
+
+githubRepo https://github.com/pen-lang/pen
+ stars 475
+ forks 8
+ subscribers 4
+ created 2021
+ description The parallel, concurrent, and functional programming language for scalable software development - pen-lang/pen
+ issues 35

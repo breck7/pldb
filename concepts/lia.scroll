@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id lia
+name Lia
+appeared 2016
+tags pl
+website https://github.com/willcrichton/lia
+description High-Level Language for Rust.
+
+example
+ // lia! declares a set of Lia functions. It is a procedural macro that compiles Lia into Rust.
+ lia! {
+     function multiply_matrices() {
+         console.log("Multiplying matrices");
+         var x = @Matrix::from_list([[4, 3], [2, 1]]); // The @ means a foreign (Rust) function
+         var y = @Matrix::from_list([[1, 2], [3, 4]]);
+         var z = @Matrix::multiply(x, y);
+         return @Matrix::get(z, 0, 0);
+     }
+ }
+ 
+ #[derive(Clone)]
+ struct Matrix {
+     data: Vec<i32>,
+     rows: i32,
+     cols: i32,
+ }
+ 
+ // Putting #[lia_impl_glue] on an impl block will automatically generate functions that
+ // do the appropriate type-casting from Lia's dynamic types into Rust's static types.
+ #[lia_impl_glue]
+ impl Matrix {
+     // some functions omitted...
+ 
+     pub fn multiply(&self, other: &Matrix) -> Matrix {
+         assert!(self.cols == other.rows);
+ 
+         let mut new_mat = Matrix::new(self.rows, other.cols);
+         for i in 0..self.rows {
+             for j in 0..other.cols {
+
+githubRepo https://github.com/willcrichton/lia
+ stars 342
+ forks 12
+ subscribers 15
+ created 2016
+ description A high-level language for Rust
+ issues 1

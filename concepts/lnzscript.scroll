@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id lnzscript
+name LnzScript
+appeared 2013
+creators Ben Fisher
+tags pl
+website https://github.com/moltenform/lnzscript
+description LnzScript lets you automate Windows with JavaScript. Write a script to automate a repeated action in any program, or write tests for the UI you are working on.
+
+example
+ //This is specific to a certain setup.
+ 
+ Window.waitUntilActive('%Microsoft Visual%')
+ // wait for a window with "microsoft visual" in the title
+ 
+ // assumes that focus is on the panel, on the first one.
+ for(var i=0; i<7; i++)
+ {
+   //open context menu
+   Keyboard.send('<Shift>{F10}'); Time.sleep(100);
+ 
+   // arrow keys to choose Properties from menu
+   Keyboard.send('{UP}{UP}{ENTER}')
+ 
+
+githubRepo https://github.com/moltenform/lnzscript
+ stars 1
+ forks 4
+ subscribers 0
+ created 2013
+ updated 2025
+ description LnzScript lets you automate Windows with JavaScript.
+ issues 0

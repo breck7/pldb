@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id morpheus
+name Morpheus
+appeared 2016
+tags pl
+website https://github.com/ballesta25/Morpheus
+description A stack-based programming language with derivational morphemes.
+
+example
+ [ 'y bind exec ] 'T bind
+ [ 'y bind 'x bind y exec ] 'F bind
+ [ 'F bind 'T bind 'C bind T F C exec ] 'if bind
+ 
+ [ 'x bind [ x ] ] 'q bind
+ 
+ [ 'z bind 'f bind z exec ] 'Z bind
+ [ 'n bind [ 'z bind 'f bind f z n exec f exec ] ] 'S bind
+ 
+ [ 'n bind [ 1 + ] [ 0 ] n exec ] 'unChurch bind
+
+githubRepo https://github.com/ballesta25/Morpheus
+ stars 11
+ forks 0
+ subscribers 1
+ created 2016
+ description A stack-based programming language with derivational morphemes - ballesta25/Morpheus
+ issues 0

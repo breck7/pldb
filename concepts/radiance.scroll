@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id radiance
+name Radiance
+appeared 2020
+creators Iain Shorter
+tags pl
+website https://github.com/shortercode/Radiance
+description Simple language that compiles to WASM.
+
+isOpenSource true
+
+example
+ enum Compass {
+   case north
+   case south
+   case east
+   case west
+ }
+
+githubRepo https://github.com/shortercode/Radiance
+ stars 21
+ forks 0
+ subscribers 1
+ created 2020
+ description A simple language that compiles to WASM
+ issues 13

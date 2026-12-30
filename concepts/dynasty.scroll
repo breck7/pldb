@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id dynasty
+name Dynasty
+appeared 2020
+tags pl
+website https://github.com/aionescu/dynasty
+description Interpreted, dynamically-typed, lazily evaluated, purely functional programming language.
+
+isOpenSource true
+
+example
+ module Fac
+ 
+ import Core.Function
+ import Core.IO
+ import Core.Math
+ 
+ -- Self-recursive binding
+ fac = \case
+   | 0 -> 1
+   | n -> n * fac (n - 1)
+ and
+ 
+ -- With fixed points
+ fac' f = \case
+   | 0 -> 1
+   | n -> n * f (n - 1)
+ and
+ 
+ facF = Core.Function.fix fac' and
+ 
+ -- Y combinator
+ y f = let l = \x -> f (x x) in l l and
+ facY = y fac' and
+ 
+ main =
+   do   print $ fac 100
+   then print $ facF 100
+   then print $ facY 100
+
+githubRepo https://github.com/aionescu/dynasty
+ stars 8
+ forks 0
+ subscribers 1
+ created 2020
+ description A lazy functional language that compiles to JavaScript - aionescu/dynasty
+ issues 0

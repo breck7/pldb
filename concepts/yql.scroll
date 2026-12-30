@@ -1,0 +1,16 @@
+../code/conceptPage.scroll
+
+id yql
+name YQL
+appeared 2008
+tags queryLanguage
+website http://developer.yahoo.com/yql/
+aka Yahoo Query Language
+aka Yahoo! Query Language
+description Yahoo! Query Language (YQL) is an SQL-like query language created by Yahoo! as part of their Developer Network. YQL is designed to retrieve and manipulate data from APIs through a single Web interface, enabling mashups. It was launched in October 2008, and the YQL API service was retired in 2019.
+lab Yahoo
+
+example
+ select title, link from rss where url = 'https://www.engadget.com/rss.xml'
+
+wikipedia https://en.wikipedia.org/wiki/Yahoo_Query_Language

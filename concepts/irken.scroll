@@ -1,0 +1,32 @@
+../code/conceptPage.scroll
+
+id irken
+name Irken
+appeared 2008
+creators Sam Rushing
+tags pl
+website http://nightmare.com/rushing/irken.html
+description Irken is a strongly typed, compiled language with a lisp-like syntax extensible with macros.
+
+isOpenSource true
+
+example
+ ;; Irken's Hello, World!
+ ;;
+ ;; To run, compile this file with irken and execute the results
+ ;;
+ ;;  $ irken demo/hello.scm
+ ;;  $ demo/hello
+ ;;  Hello, World!
+ ;;
+ 
+ (require "lib/basis.scm")
+ (printf "Hello, World!\n")
+
+githubRepo https://github.com/samrushing/irken-compiler
+ stars 212
+ forks 14
+ subscribers 9
+ created 2011
+ description Irken is a statically typed variant of Scheme. Or a lisp-like variant of ML. - samrushing/irken-compiler
+ issues 12

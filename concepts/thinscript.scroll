@@ -1,0 +1,48 @@
+../code/conceptPage.scroll
+
+id thinscript
+name ThinScript
+appeared 2016
+tags pl
+website http://evanw.github.io/thinscript/
+description Low-level programming language inspired by TypeScript.
+
+example
+ declare function print(text: string): void;
+ 
+ class Link {
+   value: int;
+   next: Link;
+ }
+ 
+ class List {
+   first: Link;
+   last: Link;
+ 
+   append(value: int): void {
+     var link = new Link();
+     link.value = value;
+ 
+     // Append the new link to the end of the chain
+     if (this.first == null) this.first = link;
+     else this.last.next = link;
+     this.last = link;
+   }
+ }
+ 
+ extern function main(): int {
+   var list = new List();
+   list.append(1);
+   list.append(2);
+   list.append(3);
+ 
+   var total = 0;
+   var link = list.first;
+
+githubRepo https://github.com/evanw/thinscript
+ stars 1362
+ forks 48
+ subscribers 45
+ created 2016
+ description A low-level programming language inspired by TypeScript - evanw/thinscript
+ issues 9

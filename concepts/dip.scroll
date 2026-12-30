@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id dip
+name Dip
+appeared 2020
+creators Raghav Nautiyal
+tags pl
+website http://dip-lang.org
+description Dynamically typed interpreted programming language written in Python, which gives emphasis to readability and ease of use, while also providing the power of all of python's libraries.
+
+isOpenSource true
+
+example
+ # A program to greet the user.
+ 
+ variable name =  input("Enter Your Name: ")
+ 
+ print("Hello, " + name + "!")
+
+githubRepo https://github.com/raghavnautiyal/Dip
+ stars 41
+ forks 0
+ subscribers 2
+ created 2020
+ description Dip
+ issues 1

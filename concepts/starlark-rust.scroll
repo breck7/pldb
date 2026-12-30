@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id starlark-rust
+name Starlark in Rust
+appeared 2020
+tags pl
+website https://github.com/meta/starlark-rust
+description A Rust implementation of the Starlark language.
+lab Facebook
+
+isOpenSource true
+implementationOf starlark
+
+example
+ # A simple Starlark file, as a Hello World
+ 
+ def main():
+     return "Hello, World!"
+ 
+ x = 1553 * 827
+ main()
+
+githubRepo https://github.com/meta/starlark-rust
+ stars 1076
+ forks 129
+ subscribers 40
+ created 2020
+ description A Rust implementation of the Starlark language
+ issues 32

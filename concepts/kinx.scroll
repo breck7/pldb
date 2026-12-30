@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id kinx
+name Kinx
+appeared 2019
+tags pl
+website https://github.com/Kray-G/kinx
+description Looks like JavaScript, feels like Ruby, and it is the script language fitting in C programmers.
+
+isOpenSource true
+
+example
+ function fib(n) {
+     if (n < 3) return n;
+     return fib(n-2) + fib(n-1);
+ }
+ 
+ System.println("fib(34) = ", fib(34));
+
+githubRepo https://github.com/Kray-G/kinx
+ stars 231
+ forks 7
+ subscribers 5
+ created 2019
+ description Looks like JavaScript, feels like Ruby, and it is a script language fitting in C programmers. - Kray-G/kinx
+ issues 9

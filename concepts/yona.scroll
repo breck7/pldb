@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id yona
+name Yona
+appeared 2018
+tags pl
+website https://yona-lang.org/
+aka Yatta
+description A compiled functional programming language targeting LLVM, featuring persistent data structures, transparent async, pattern matching, and a comprehensive standard library. Formerly named Yatta.
+
+isOpenSource true
+
+example
+ -- Pattern matching with head-tail decomposition
+ let foldl fn acc seq =
+     case seq of
+         [] -> acc
+         [h|t] -> foldl fn (fn acc h) t
+     end
+ in foldl (\a b -> a + b) 0 [1, 2, 3, 4, 5]
+ -- => 15
+
+githubRepo https://github.com/yona-lang/yona
+ stars 138
+ forks 7
+ subscribers 6
+ created 2018
+ description A compiled functional programming language targeting LLVM, featuring persistent data structures, transparent async, pattern matching, and a comprehensive standard library. - yona-lang/yona
+ issues 7

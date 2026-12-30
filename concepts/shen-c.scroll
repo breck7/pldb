@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id shen-c
+name Shen/C
+appeared 2017
+tags pl
+website https://github.com/otabat/shen-c
+description A C implementation of the Shen programming language.
+
+implementationOf shen
+
+example
+ (define bubble-sort
+   \* bubble again if you need to *\
+   X -> (bubble-again-perhaps (bubble X) X))
+ 
+ (define bubble
+   [] -> []
+   [X] -> [X]
+   [X Y | Z] -> [Y | (bubble [X | Z])]   where    (> Y X)
+   [X Y | Z] -> [X | (bubble [Y | Z])])
+ 
+ (define bubble-again-perhaps
+   \* no change as a result of bubbling - then the job is done *\
+   X X -> X
+   \* else bubble again *\
+   X _ -> (bubble-sort X))
+
+githubRepo https://github.com/otabat/shen-c
+ stars 72
+ forks 7
+ subscribers 5
+ created 2017
+ description A C implementation of the Shen programming language - otabat/shen-c
+ issues 1

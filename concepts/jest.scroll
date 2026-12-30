@@ -1,0 +1,39 @@
+../code/conceptPage.scroll
+
+id jest
+name Jest
+appeared 2012
+tags pl
+website http://jest-lang.org/
+description Jest is a simple, high-level programming language built around the concept of compile-time code generation, often called meta-programming. The project was started in August 2012.
+
+example
+ // Record for a single customer.
+ struct Customer {
+   jest::String firstName;
+   jest::String lastName;
+ };
+ 
+ // Definition of model for application.
+ struct DatabaseModel {
+   jest::Vector<Customer> customers;
+ };
+ 
+ // Implements UI for displaying the list of customers.
+ Form customerListForm(DatabaseModel databaseModel) {
+   using namespace ui;
+ 
+   form(
+     vertical(
+       label("Hello, world!"),
+       listView(databaseModel.customers, [] (Customer customer) {
+         listRow(
+           listCell(customer.firstName), listCell(customer.lastName))
+   })));
+ }
+ 
+ int main() {
+   DatabaseModel databaseModel;
+ 
+   jest::outputCpp(customerListForm(databaseModel));
+ }

@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id lips
+name LIPS
+appeared 2018
+creators Jakub T. Jankiewicz
+tags pl
+website https://lips.js.org
+description Scheme based powerful lisp language in JavaScript.
+
+example
+ (let ((fname "tmp.txt"))
+   (if (file-exists? fname)
+       (error (string-append "file " fname " exists")))
+   (call-with-output-file fname
+     (lambda (output-port)
+       (display "hello, world" output-port)
+       (newline output-port)))
+ 
+   (call-with-input-file fname
+     (lambda (input-port)
+       (let loop ((x (read-char input-port)))
+         (if (not (eof-object? x))
+             (begin
+               (display x)
+               (loop (read-char input-port)))))))
+ 
+   (delete-file fname))
+
+githubRepo https://github.com/jcubic/lips
+ stars 510
+ forks 51
+ subscribers 11
+ created 2018
+ description Scheme based powerful lisp interpreter in JavaScript - jcubic/lips
+ issues 96

@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id mercat
+name Mercat
+appeared 1998
+creators David Given
+tags pl
+website http://cowlark.com/mercat/
+aka Micron
+description Mercat, originally named Micron, is a programming system designed and implemented by David Given starting in 1997 and published in November 1998.
+
+example
+ function void MenuInitialise
+         array Menu menubar;
+ {
+     int i;
+     int j;
+     int x := 1;
+     int w;
+     string label;
+ 
+     for(i:=0; i<sizeof(menubar); i:=i+1)
+     {
+         menubar[i].x := x;
+         w := sizeof(menubar[i].label);
+         x := x + 2 + w;
+         for(j:=0; j<sizeof(menubar[i].item); j:=j+1)
+         {
+             label := menubar[i].item[j].label;
+             if (sizeof(label) > w)
+                 w := sizeof(label);
+         }
+         menubar[i].width := w;
+     }
+ }

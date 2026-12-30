@@ -1,0 +1,51 @@
+../code/conceptPage.scroll
+
+id liz
+name Liz
+appeared 2020
+creators Jakub Dundalek
+tags pl
+website https://github.com/dundalek/liz
+description Lisp-flavored general-purpose programming language (based on Zig).
+
+isOpenSource true
+
+example
+ ;; -*- clojure -*-
+ (const std (@import "std"))
+ (const expect std.testing.expect)
+ 
+ (defn ^:pub ^void quicksort [^"[] usize" a]
+   (quicksort_ a 0 (dec a.len)))
+ 
+ (defn ^void quicksort_ [^"[] usize" a ^usize lo ^usize hi]
+   (when (< lo hi)
+     (var p (partition a lo hi))
+     (quicksort_ a lo (dec p))
+     (quicksort_ a (inc p) hi)))
+ 
+ (defn ^usize partition [^"[] usize" a ^usize lo ^usize hi]
+   (var pivot (aget a hi))
+   (var i lo)
+   (var j lo)
+   (while-step (<= j hi) (inc! j)
+     (when (< (aget a j) pivot)
+       (swap a i j)
+       (inc! i)))
+   (swap a i hi)
+   (return i))
+ 
+ (defn ^void swap [^"[] usize" a ^usize i ^usize j]
+   (var t (aget a i))
+   (aset a i (aget a j))
+   (aset a j t))
+ 
+ (test "quicksort"
+
+githubRepo https://github.com/dundalek/liz
+ stars 294
+ forks 3
+ subscribers 9
+ created 2020
+ description Lisp-flavored general-purpose programming language (based on Zig) - dundalek/liz
+ issues 0

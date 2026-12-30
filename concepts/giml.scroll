@@ -1,0 +1,16 @@
+../code/conceptPage.scroll
+
+id giml
+name Giml
+appeared 2021
+tags pl
+website https://giml-lang.org
+description Giml is a strict, statically typed, purely functional language with emphasis on structural typing. The compiler currently targets JavaScript.
+
+example
+ fac n =
+ 	case int_lesser 1 n of
+ 		| True -> mul n (fac (sub n 1))
+ 		| False -> 1
+ 
+ main = ffi("console.log", fac 5)

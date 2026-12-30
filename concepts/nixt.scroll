@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id nixt
+name Nixt
+appeared 2021
+tags pl
+website https://github.com/Wafelack/nixt
+description Interpreted lisp inspired programming language written in Rust.
+
+isOpenSource true
+
+example
+ (const factorial (func (n) {
+   (let toret 1)
+   (let i 2)
+   (while (<= i n) {
+     (set toret (* toret i))
+     (set i (+ i 1))
+ 
+   })
+   (ret toret)
+ }))
+
+githubRepo https://github.com/Wafelack/nixt
+ stars 17
+ forks 1
+ subscribers 1
+ created 2021
+ description Nixt is an interpreted programming language written in Rust - Wafelack/nixt
+ issues 1

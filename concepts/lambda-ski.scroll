@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id lambda-ski
+name lambda-ski
+appeared 2021
+tags pl
+website https://github.com/thma/lambda-ski
+description Small functional language with a combinator based graph-reduction machine.
+
+isOpenSource true
+
+example
+ module Fib (main) where
+ import Data.Function (fix)
+ 
+ fib :: Int -> Int
+ fib = fix (\f n ->
+   if n <= 1
+     then 1
+     else f (n-1) + f (n - 2))
+ 
+ main = fib 37
+
+githubRepo https://github.com/thma/lambda-ski
+ stars 40
+ forks 3
+ subscribers 4
+ created 2021
+ description Implementing a small functional language with a combinator based graph-reduction machine - thma/lambda-ski
+ issues 0
