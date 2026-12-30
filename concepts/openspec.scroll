@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id openspec
+name OpenSpec
+appeared 2025
+tags framework
+website https://openspec.dev/
+lab Fission AI
+description OpenSpec is a lightweight framework from Fission AI for spec-driven development with AI coding assistants. Before any code is written, the assistant and the developer agree on a change, which is stored in its own folder containing a proposal, requirements and scenarios written as plain Markdown, a design, and a task list. Once a change is implemented, archiving it merges its requirements into the project's specifications. It works with more than 30 AI coding tools and is designed for existing codebases as well as new ones.
+writtenIn typescript
+
+isOpenSource true
+related markdown gherkin
+docs https://openspec.dev/docs
+
+example
+ ## ADDED Requirements
+ 
+ ### Requirement: Theme selection
+ The app SHALL let users switch between light and dark themes,
+ defaulting to the system preference.
+ 
+ #### Scenario: User toggles dark mode
+ - **WHEN** the user clicks the theme toggle
+ - **THEN** the app switches to dark mode and persists the choice
+
+githubRepo https://github.com/Fission-AI/OpenSpec
+ stars 78114
+ forks 5328
+ subscribers 284
+ created 2025
+ updated 2026
+ description Spec-driven development (SDD) for AI coding assistants.
+ issues 280
