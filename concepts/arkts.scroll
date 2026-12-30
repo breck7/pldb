@@ -1,0 +1,52 @@
+../code/conceptPage.scroll
+
+id arkts
+name ArkTS
+appeared 2021
+tags pl
+website https://developer.huawei.com/consumer/en/arkts
+description ArkTS (short for Ark TypeScript) is a high-level general-purpose, multi-paradigm, compiled, declarative, statically typed programming language developed by Huawei, an extension and superset of TypeScript built for HarmonyOS development.
+lab Huawei
+
+example
+ import ArkTS
+ // Index.ets
+ 
+ import router from '@ohos.router';
+ 
+ @Entry
+ @Component
+ struct Index {
+   @State message: string = 'Hello World'
+ 
+   build() {
+     Row() {
+       Column() {
+         Text(this.message)
+           .fontSize(50)
+           .fontWeight(FontWeight.Bold)
+         // Add a button to respond to user clicks.
+         Button() {
+           Text('Next')
+             .fontSize(30)
+             .fontWeight(FontWeight.Bold)
+         }
+         .type(ButtonType.Capsule)
+         .margin({
+           top: 20
+         })
+         .backgroundColor('#0D9FFB')
+         .width('40%')
+         .height('5%')
+         // Bind the onClick event to the Next button so that clicking the button redirects the user to the second page.
+         .onClick(() => {
+           router.pushUrl({ url: 'pages/Second' })
+         })
+       }
+       .width('100%')
+     }
+     .height('100%')
+   }
+ }
+
+wikipedia https://en.wikipedia.org/wiki/ArkTS

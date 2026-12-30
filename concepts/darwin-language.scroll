@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id darwin-language
+name Darwin
+appeared 1991
+creators Gaston Gonnet
+tags pl
+description Darwin is a closed-source programming language developed by Gaston Gonnet and colleagues at ETH Zurich in 1991. It is used to develop the OMA orthology inference software, which was also initially developed by Gonnet.
+lab ETH Zurich
+
+example
+ factorial := proc ( n )
+   if (n=0) then
+     return(1);
+   else
+     return(n * factorial(n-1));
+   fi;
+ end:
+
+wikipedia https://en.wikipedia.org/wiki/Darwin_(programming_language)

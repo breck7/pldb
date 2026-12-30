@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id jess
+name Jess
+appeared 1995
+creators Ernest Friedman-Hill
+tags pl
+description Jess is a rule engine for the Java platform, written in Java. It was developed by Ernest Friedman-Hill of Sandia National Laboratories and is a superset of the CLIPS language. It was first written in late 1995.
+lab Sandia National Laboratories
+
+example
+ ; is a comment
+ 
+ (bind ?x 100)
+ 
+ ; x = 100
+ 
+ (deffunction max (?a ?b)
+              (if (> ?a ?b) then ?a else ?b))
+ 
+ (deffacts myroom
+           (furniture chair)
+           (furniture table)
+           (furniture bed)
+           )
+ 
+ (deftemplate car
+              (slot color)
+              (slot mileage)
+              (slot value)
+              )
+ 
+ (assert (car (color red) (mileage 10000) (value 400)))
+
+wikipedia https://en.wikipedia.org/wiki/Jess_(programming_language)

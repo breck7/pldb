@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id sabretalk
+name SabreTalk
+appeared 1973
+tags pl
+aka PL/TPF
+description SabreTalk is a discontinued dialect of PL/I for the S/360 IBM mainframes running the TPF platform. It was developed jointly by American Airlines, Eastern Air Lines and IBM, and is known as PL/TPF (Programming Language for TPF).
+lab American Airlines && Eastern Air Lines && IBM
+
+example
+  SAMPLE: PROCEDURE;
+        DECLARE ARRAY(10) DECIMAL(5) BASED(POINTUR);
+        DECLARE COUNTER BINARY(15) ALIGNED;
+        DECLARE TOTAL BINARY(31) ALIGNED;
+        START(POINTUR=#RG1);                  /* RECEIVE POINTER TO ARRAY IN REGISTER 1 */
+        TOTAL = 0;
+  LOOP:
+        DO COUNTER = 0 TO 10 BY 2;
+          TOTAL = TOTAL + ARRAY(COUNTER);     /* TALLY EVEN NUMBERED ITEMS */
+        END LOOP;
+        IF TOTAL = 0 THEN                     /* VALUE OF TOTAL COMPUTED? */
+           ENTRC ERRO;                        /* N=CHECK VALIDITY IN PROG ERRO W/RETURN EXPECTED*/
+        BACKC(#RAC= TOTAL);                   /* BACK TO CALLING PROGRAM PASSING VALUE OF       */
+  END SAMPLE;                                 /*  TOTAL IN REGISTER RAC.                        */
+
+wikipedia https://en.wikipedia.org/wiki/SabreTalk

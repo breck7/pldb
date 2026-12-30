@@ -1,0 +1,26 @@
+../code/conceptPage.scroll
+
+id sail
+name SAIL
+appeared 1969
+creators Dan Swinehart and Bob Sproull
+tags pl
+aka Stanford Artificial Intelligence Language
+description SAIL, the Stanford Artificial Intelligence Language, was developed by Dan Swinehart and Bob Sproull of the Stanford AI Lab. It was originally a large ALGOL 60-like language for the PDP-10 and DECSYSTEM-20. The first release was in November 1969.
+lab Stanford University
+
+example
+ STRING PROCEDURE upper(STRING rawstring);
+   BEGIN "upper"
+    STRING tmp;
+    INTEGER char;
+    tmp←NULL;
+    WHILE LENGTH(rawstring) DO
+      BEGIN
+        char←LOP(rawstring); COMMENT LOP returns the first character and moves the pointer past it
+        tmp←tmp&(IF "a" LEQ char LEQ "z" THEN char-'40 ELSE char);
+      END;
+    RETURN(tmp);
+   END "upper";
+
+wikipedia https://en.wikipedia.org/wiki/SAIL_(programming_language)

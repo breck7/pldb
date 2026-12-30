@@ -1,0 +1,34 @@
+../code/conceptPage.scroll
+
+id escher
+name Escher
+appeared 1995
+creators J.W. Lloyd
+tags pl
+description Escher (named for M. C. Escher) is a declarative programming language that supports both functional programming and logic programming models, developed by J.W. Lloyd in the mid-1990s. It was designed mostly as a research and teaching vehicle.
+
+example
+ MODULE      Lambda.
+ CONSTRUCT   Person/0.
+ FUNCTION    Jane, Mary, John: One -> Person.
+ 
+ FUNCTION    Mother : Person * Person -> Boolean.
+ Mother(x,y) =>
+     x=Jane & y=Mary.
+ 
+ FUNCTION    Wife : Person * Person -> Boolean.
+ Wife(x,y) =>
+     x=John & y=Jane.
+ 
+ FUNCTION    PrimitiveRel : (Person * Person -> Boolean) -> Boolean.
+ PrimitiveRel(r) =>
+     r=Mother \/ r=Wife.
+ 
+ FUNCTION    Rel : (Person * Person -> Boolean) -> Boolean.
+ Rel(r) =>
+     PrimitiveRel(r) \/
+     (SOME [r1,r2]
+         (r = LAMBDA [u] (SOME [z] (r1(Fst(u),z) & r2(z,Snd(u)))) &
+             PrimitiveRel(r1) & PrimitiveRel(r2))).
+
+wikipedia https://en.wikipedia.org/wiki/Escher_(programming_language)

@@ -1,0 +1,15 @@
+../code/conceptPage.scroll
+
+id spl-hp
+name SPL
+appeared 1972
+tags pl
+aka Systems Programming Language
+aka SPL/3000
+description Systems Programming Language, often shortened to SPL but sometimes known as SPL/3000, was a procedurally-oriented programming language written by Hewlett-Packard for the HP 3000 minicomputer line and first introduced in 1972. SPL was used to write the HP 3000 operating system, MPE.
+lab Hewlett-Packard
+
+example
+ INTEGER PROCEDURE FACT(N); VALUE N; INTEGER N;
+
+wikipedia https://en.wikipedia.org/wiki/Systems_Programming_Language

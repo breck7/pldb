@@ -1,0 +1,13 @@
+../code/conceptPage.scroll
+
+id oriel
+name Oriel
+appeared 1991
+tags pl
+description Oriel is a scripting language released with the Power Tools series of instructional books written by the LeBlond Group. Described in its documentation as a graphics-based batch language, it was originally designed for Microsoft Windows 3.0 and released with the book Windows 3 Power Tools in 1991.
+lab The LeBlond Group
+
+example
+ MessageBox(OK, 1, INFORMATION, "Hello, world!", "Oriel Says Hello", responseValue)
+
+wikipedia https://en.wikipedia.org/wiki/Oriel_(scripting_language)

@@ -1,0 +1,27 @@
+../code/conceptPage.scroll
+
+id calcpad
+name Calcpad
+appeared 2014
+creators Nedelcho Ganchovski
+tags pl
+website https://calcpad.eu/
+description Calcpad is a free and open source mathematical software, created by Nedelcho Ganchovski in 2014. It is primarily designed to perform engineering calculations and document the results into calculation notes/reports in HTML, PDF or Microsoft Word format. Calcpad employs its own programming language with simplified syntax, suitable for engineers with minimal programming experience.
+
+example
+ "Analysis of a simply supported beam"
+ 'Length -'L = 6m
+ #if L ≤ 0m
+     '<p class="err">Invalid value:'L'</p>
+     #break
+ #end if
+ 'Load -'q = 10kN/m^2
+ '<!--'PlotHeight = 100'-->
+ 'Shear force -'V_0 = q*L/2
+ V(x) = V_0 - q*x
+ $Plot{V(x) @ x = 0m : L}
+ 'Bending -'M_max = q*L^2/8
+ M(x) = V_0*x - q*x^2/2
+ $Plot{-M(x) @ x = 0m : L}
+
+wikipedia https://en.wikipedia.org/wiki/Calcpad

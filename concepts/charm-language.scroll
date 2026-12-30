@@ -1,0 +1,19 @@
+../code/conceptPage.scroll
+
+id charm-language
+name Charm
+appeared 1996
+creators P. Nowosad
+tags pl
+website https://charm.qu-bit.co.uk
+description Charm is a computer programming language devised in the early 1990s with similarities to the RTL/2, Pascal and C languages in addition to containing some unique features of its own.
+
+example
+     ext proc write_string (ref array char);
+     module hello;
+         ent proc start ();
+             write_string ("Hello world");
+         end_proc;
+     end_module;
+
+wikipedia https://en.wikipedia.org/wiki/Charm_(programming_language)

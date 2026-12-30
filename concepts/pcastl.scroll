@@ -1,0 +1,21 @@
+../code/conceptPage.scroll
+
+id pcastl
+name PCASTL
+appeared 2008
+creators Philippe Choquette
+tags pl
+website http://www.pcosmos.ca/pcastl/
+description PCASTL (by Parent and Childset Accessible Syntax Tree Language) is an interpreted high-level programming language created in 2008 by Philippe Choquette. It is designed to ease the writing of self-modifying code, with reserved words parent and childset to access the nodes of the syntax tree of the currently written code.
+
+example
+ # function definition (comment)
+ a = function()
+ {
+    print("Hello, world!")
+ }
+ 
+ # function call
+ a()
+
+wikipedia https://en.wikipedia.org/wiki/PCASTL

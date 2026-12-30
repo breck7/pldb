@@ -1,0 +1,20 @@
+../code/conceptPage.scroll
+
+id constraint-handling-rules
+name Constraint Handling Rules
+appeared 1991
+creators Thom Frühwirth
+tags pl
+website http://dtai.cs.kuleuven.be/CHR/
+aka CHR
+description Constraint Handling Rules (CHR) is a declarative, rule-based programming language, introduced in 1991 by Thom Frühwirth at the time with European Computer-Industry Research Centre (ECRC) in Munich, Germany. Originally intended for constraint programming, CHR finds applications in grammar induction, type systems, abductive reasoning, multi-agent systems, natural language processing, compilation, scheduling, and more.
+lab European Computer-Industry Research Centre
+
+example
+  % X leq Y means variable X is less-or-equal to variable Y
+  reflexivity  @ X leq X <=> true.
+  antisymmetry @ X leq Y, Y leq X <=> X = Y.
+  transitivity @ X leq Y, Y leq Z ==> X leq Z.
+  idempotence  @ X leq Y \ X leq Y <=> true.
+
+wikipedia https://en.wikipedia.org/wiki/Constraint_Handling_Rules
