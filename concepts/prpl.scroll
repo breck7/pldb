@@ -1,0 +1,21 @@
+../code/conceptPage.scroll
+
+id prpl
+name PRPL
+appeared 2026
+creators Radoslav Sandov
+tags pl
+website https://prpl.sndv.xyz/
+webRepl https://prpl.sndv.xyz/ide/
+description PRPL is a typed systems programming language co-designed for humans and AI coding agents, featuring refinement schemas, vendored Z3 prove blocks, bounded memory, colourless M:N async, and a canonical GBNF grammar.
+fileExtensions prpl
+writtenIn rust
+compilesTo c llvm wasm
+
+example
+ fn greet(name: text): text {
+  return `Hello, {name}!`
+ }
+ print(greet(`PRPL`))
+
+githubRepo https://github.com/thecharge/prpl-lang
