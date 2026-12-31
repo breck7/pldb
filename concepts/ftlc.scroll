@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id ftlc
+name FTLC
+appeared 2026
+creators jrysana
+tags compiler
+website https://rysana.com/ftlc
+aka Faster Than Light Compiler
+lab Rysana
+description FTLC (Faster Than Light Compiler) is a fast C23 and C++23 compiler from Rysana with its own runtime and library. It has no dependencies and compiles directly to machine code in a single process, optimizing by default and using all cores. It produces static executables for Linux, macOS, Windows and WebAssembly, and supports plugins that generate C++ at compile time.
+writtenIn cpp c
+
+isOpenSource true
+inputLanguages c cpp
+related gcc clang
+docs https://github.com/rysana-os/ftlc/blob/master/docs/start-here.md
+reference https://x.com/jrysana/status/2137867714601586698
+
+example
+ $ cat hello.c
+ #include <stdio.h>
+ int main(void) { printf("hello\n"); }
+ $ ftlc hello.c
+ $ ./a.out
+ hello
+
+githubRepo https://github.com/rysana-os/ftlc
+ stars 2256
+ forks 154
+ subscribers 14
+ created 2026
+ updated 2026
+ description FTLC is a C and C++ compiler
+ issues 1501
