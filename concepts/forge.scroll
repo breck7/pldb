@@ -1,0 +1,42 @@
+../code/conceptPage.scroll
+
+id forge
+name Forge
+appeared 2019
+creators Joshua Barretto
+tags pl
+website https://github.com/zesterer/forge
+description Forge is a lightweight, dynamically-typed scripting language written in Rust, with built-in Rust-FFI for embedding it in applications. It is inspired by JavaScript, Rust and Python, as well as Rhai.
+fileExtensions fg
+writtenIn rust
+
+influencedBy javascript rust python
+related tao-lang atto leon fula degu-lang
+
+example
+ # A function to square numbers
+ var square = |x| {
+   return x * x;
+ };
+ 
+ var n = input "How many squares? ";
+ 
+ # Create a list of squares
+ var squares = [];
+ for x in 1..n + 1 {
+   squares += square(x);
+ }
+ 
+ # Iterate and print squares
+ for square in squares {
+   print square;
+ }
+
+githubRepo https://github.com/zesterer/forge
+ stars 167
+ forks 2
+ subscribers 6
+ created 2019
+ updated 2019
+ description A lightweight, elegant scripting language with built-in Rust-FFI.
+ issues 4

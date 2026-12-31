@@ -1,0 +1,28 @@
+../code/conceptPage.scroll
+
+id fula
+name Fula
+appeared 2019
+creators Joshua Barretto
+tags pl
+website https://github.com/zesterer/fula
+description Fula is a statically-typed functional programming language with Hindley-Milner type inference, written in Rust.
+fileExtensions fu
+writtenIn rust
+
+related tao-lang atto forge leon degu-lang
+
+example
+ const factorial = |x|
+   if x = 0
+   then 1
+   else x * factorial(x - 1);
+
+githubRepo https://github.com/zesterer/fula
+ stars 8
+ forks 0
+ subscribers 1
+ created 2019
+ updated 2019
+ description A functional programming language with Hindley-Milner type inference
+ issues 0

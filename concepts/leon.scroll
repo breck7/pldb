@@ -1,0 +1,35 @@
+../code/conceptPage.scroll
+
+id leon
+name Leon
+appeared 2019
+creators Joshua Barretto
+tags pl
+website https://github.com/zesterer/leon
+description Leon is a lightweight scripting language for Rust. It is a reimagining of Forge, with the same broad ambitions but a greater emphasis on optimisation and code quality.
+fileExtensions ln
+writtenIn rust
+
+influencedBy forge
+related tao-lang atto forge fula degu-lang
+
+example
+ let square = |x| x * x;
+ 
+ var squares = [];
+ for i in 1..=100 {
+     squares += square(i);
+ }
+ 
+ for square in squares {
+     println(square);
+ }
+
+githubRepo https://github.com/zesterer/leon
+ stars 20
+ forks 1
+ subscribers 1
+ created 2019
+ updated 2020
+ description A lightweight scripting language for Rust
+ issues 1

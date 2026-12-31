@@ -1,0 +1,30 @@
+../code/conceptPage.scroll
+
+id degu-lang
+name Degu
+appeared 2016
+creators Joshua Barretto
+tags pl
+website https://github.com/zesterer/degu-lang
+description Degu is an object-oriented compiled language designed for systems development. Its author describes it as the brainchild of C++ and assembly, combining a low-level structure that maps well to assembly code with an object-oriented model for abstraction.
+writtenIn cpp
+
+related tao-lang atto forge leon fula
+
+example
+ #import stdout;
+ 
+ // Functions with no input or output can be shortened from "foo(void ~ void)" to simply "foo()"
+ main()
+ {
+   stdout.print("Hello, World!\n");
+ }
+
+githubRepo https://github.com/zesterer/degu-lang
+ stars 0
+ forks 0
+ subscribers 1
+ created 2016
+ updated 2016
+ description A object-oriented compiled language designed for systems development
+ issues 0
