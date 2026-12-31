@@ -8,7 +8,10 @@ const { execFileSync } = require("child_process")
 //   GITHUB_TOP=all node cli.js crawlGitHub
 //   GITHUB_DRY_RUN=1 node cli.js crawlGitHub
 //   GITHUB_SKIP=markdown,other node cli.js crawlGitHub
-// Uses gh if authenticated, then GITHUB_TOKEN or GH_TOKEN, then the unauthenticated API.
+//   node cli.js crawlGitHubRepoCounts [id]
+// Repo counts reuse results cached for 24 hours, so an interrupted run resumes.
+// GITHUB_REFRESH=1 fetches every result again.
+// Uses GITHUB_TOKEN first, then gh if authenticated, then GH_TOKEN, then the unauthenticated API.
 // When the unauthenticated API rate limit runs out, reads the public repository pages.
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
@@ -37,6 +40,7 @@ function findBlocks(lines) {
 }
 
 function getAuth() {
+  if (process.env.GITHUB_TOKEN) return { token: process.env.GITHUB_TOKEN, source: "GITHUB_TOKEN" }
   const candidates = ["gh", "/opt/homebrew/bin/gh", "/usr/local/bin/gh", path.join(process.env.HOME || "", ".local", "bin", "gh")]
   for (const gh of candidates) {
     try {
@@ -315,7 +319,281 @@ async function crawlGitHub(options = {}) {
   return report
 }
 
-module.exports = { crawlGitHub, parseRepo, applyData, findBlocks, fromHtml }
+function findLanguageBlock(lines) {
+  const start = lines.findIndex(l => /^githubLanguage[ \t]+\S/.test(l))
+  if (start < 0) return null
+  let end = start + 1
+  for (let i = start + 1; i < lines.length; i++) {
+    if (/^[ \t]+\S/.test(lines[i])) {
+      end = i + 1
+    } else if (/^\s*$/.test(lines[i])) {
+      continue
+    } else {
+      break
+    }
+  }
+  return { start, end, language: lines[start].slice("githubLanguage".length).trim() }
+}
+
+function setRepoCount(text, count) {
+  const lines = text.split("\n")
+  const block = findLanguageBlock(lines)
+  if (!block) throw new Error("No githubLanguage field")
+  for (let i = block.start + 1; i < block.end; i++) {
+    const m = /^( {1})repos(?:[ \t]+(.*?))?(\r?)$/.exec(lines[i])
+    if (m) {
+      lines[i] = m[1] + "repos " + count + m[3]
+      return { text: lines.join("\n"), before: m[2] ?? null }
+    }
+  }
+  const cr = lines[block.start].endsWith("\r") ? "\r" : ""
+  lines.splice(block.start + 1, 0, " repos " + count + cr)
+  return { text: lines.join("\n"), before: null }
+}
+
+function writeJsonAtomic(file, value) {
+  const tmp = file + "." + process.pid + ".tmp"
+  fs.writeFileSync(tmp, JSON.stringify(value, null, 2) + "\n")
+  fs.renameSync(tmp, file)
+}
+
+async function crawlGitHubRepoCounts(options = {}) {
+  const baseFolder = options.baseFolder || path.join(__dirname, "..")
+  const conceptsFolder = options.conceptsFolder || path.join(baseFolder, "concepts")
+  const dryRun = process.env.GITHUB_DRY_RUN === "1"
+  const refresh = process.env.GITHUB_REFRESH === "1"
+  const skip = new Set((process.env.GITHUB_SKIP || "").split(",").map(s => s.trim()).filter(Boolean))
+  const outDir = path.join(baseFolder, "ignore", "github")
+  fs.mkdirSync(outDir, { recursive: true })
+  const cacheFile = path.join(outDir, "repo-counts-cache.json")
+  const lockFile = path.join(outDir, "repo-counts.lock")
+  const cacheMs = 24 * 60 * 60 * 1000
+
+  if (fs.existsSync(lockFile)) {
+    const pid = Number(fs.readFileSync(lockFile, "utf8").trim())
+    let alive = false
+    if (pid > 0) {
+      try { process.kill(pid, 0); alive = true } catch (e) { alive = e.code === "EPERM" }
+    }
+    if (alive) throw new Error("Another repo-count crawl is running (pid " + pid + ")")
+    fs.unlinkSync(lockFile)
+  }
+  fs.writeFileSync(lockFile, String(process.pid), { flag: "wx" })
+  const release = () => {
+    try {
+      if (fs.readFileSync(lockFile, "utf8").trim() === String(process.pid)) fs.unlinkSync(lockFile)
+    } catch {}
+  }
+  process.on("exit", release)
+
+  try {
+    let files
+    if (options.id) {
+      const id = String(options.id)
+      if (!/^[^/\\]+$/.test(id) || id === "." || id === "..") throw new Error("Invalid id: " + id)
+      if (!fs.existsSync(path.join(conceptsFolder, id + ".scroll"))) throw new Error("Unknown concept: " + id)
+      files = [id + ".scroll"]
+    } else {
+      files = fs.readdirSync(conceptsFolder).filter(f => f.endsWith(".scroll")).sort()
+    }
+
+    const entries = []
+    for (const f of files) {
+      const id = f.slice(0, -7)
+      if (skip.has(id)) continue
+      const file = path.join(conceptsFolder, f)
+      const block = findLanguageBlock(fs.readFileSync(file, "utf8").split("\n"))
+      if (block) entries.push({ id, file, language: block.language })
+    }
+
+    const cache = fs.existsSync(cacheFile) ? JSON.parse(fs.readFileSync(cacheFile, "utf8")) : {}
+    const languages = [...new Set(entries.map(e => e.language))]
+    const started = Date.now()
+    const fresh = language => {
+      const c = cache[language]
+      if (!c || !c.fetchedAt) return false
+      if (refresh && c.fetchedAt < started) return false
+      return Date.now() - c.fetchedAt < cacheMs
+    }
+
+    let auth = null
+    let lastRequest = 0
+    let nextAllowed = 0
+    const results = new Map()
+    let cached = 0
+    let done = 0
+
+    async function waitUntilReady() {
+      const until = Math.max(lastRequest + 2100, nextAllowed)
+      if (until > Date.now()) await sleep(until - Date.now())
+    }
+
+    async function search(language) {
+      if (!auth) {
+        auth = getAuth()
+        console.log("GitHub repo counts: using " + auth.source + " access")
+      }
+      const params = new URLSearchParams({ q: 'language:"' + language + '"', per_page: "1" })
+      const url = "https://api.github.com/search/repositories?" + params.toString()
+      let lastError
+      for (let attempt = 0; attempt < 6; attempt++) {
+        await waitUntilReady()
+        lastRequest = Date.now()
+        let res
+        try {
+          const headers = { "User-Agent": "pldb-crawler", Accept: "application/vnd.github+json" }
+          if (auth.token) headers.Authorization = "Bearer " + auth.token
+          res = await fetch(url, { headers, signal: AbortSignal.timeout(30000) })
+        } catch (e) {
+          lastError = e.message || String(e)
+          await sleep(Math.min(60000, 2000 * 2 ** attempt))
+          continue
+        }
+
+        if (res.headers.get("x-ratelimit-remaining") === "0") {
+          const reset = Number(res.headers.get("x-ratelimit-reset"))
+          if (reset) nextAllowed = Math.max(nextAllowed, reset * 1000 + 1000)
+        }
+
+        if (res.status === 401) {
+          throw new Error("GitHub authentication failed (HTTP 401)")
+        }
+        if (res.status === 422) {
+          let detail = ""
+          try {
+            const body = await res.json()
+            detail = (body.errors || []).map(e => typeof e === "string" ? e : (e.message || e.field || e.code || "")).filter(Boolean).join("; ") || body.message || ""
+          } catch {}
+          return { status: 422, error: detail, fetchedAt: Date.now() }
+        }
+        if (res.status === 403 || res.status === 429) {
+          let body = ""
+          try { body = await res.text() } catch {}
+          const retryAfter = Number(res.headers.get("retry-after"))
+          const reset = Number(res.headers.get("x-ratelimit-reset"))
+          let until
+          if (retryAfter > 0) until = Date.now() + retryAfter * 1000 + 1000
+          else if (res.headers.get("x-ratelimit-remaining") === "0" && reset) until = Math.max(Date.now(), reset * 1000) + 1000
+          else if (res.status === 429 || /rate limit|abuse|secondary/i.test(body)) until = Date.now() + 60000 * (attempt + 1)
+          else if (reset && reset * 1000 > Date.now() && attempt === 0 && res.headers.has("x-ratelimit-reset")) until = reset * 1000 + 1000
+          else throw new Error("GitHub search HTTP 403; check token permissions")
+          lastError = "GitHub search HTTP " + res.status
+          nextAllowed = Math.max(nextAllowed, until)
+          console.log("GitHub repo counts: HTTP " + res.status + ", waiting " + Math.ceil((until - Date.now()) / 1000) + "s")
+          continue
+        }
+        if (res.ok) {
+          try {
+            const body = await res.json()
+            if (!Number.isInteger(body.total_count)) throw new Error("Unexpected GitHub search response")
+            if (body.incomplete_results) throw new Error("GitHub returned incomplete search results")
+            return { status: 200, count: body.total_count, fetchedAt: Date.now() }
+          } catch (e) {
+            lastError = e.message || String(e)
+          }
+        } else if (res.status >= 500) {
+          lastError = "GitHub search HTTP " + res.status
+        } else {
+          throw new Error("GitHub search HTTP " + res.status)
+        }
+        await sleep(Math.min(60000, 2000 * 2 ** attempt))
+      }
+      throw new Error(lastError || "GitHub search failed")
+    }
+
+    console.log("GitHub repo counts: " + entries.length + " concepts, " + languages.length + " languages")
+    const report = { dryRun, selected: entries.length, cached: 0, changedFiles: [], entries: [] }
+    const progressFile = path.join(outDir, dryRun ? "repo-counts-dry-run-progress.json" : "repo-counts-progress.json")
+    const entriesByLanguage = new Map()
+    for (const entry of entries) {
+      if (!entriesByLanguage.has(entry.language)) entriesByLanguage.set(entry.language, [])
+      entriesByLanguage.get(entry.language).push(entry)
+    }
+
+    function applyEntry(entry, result) {
+      const record = { id: entry.id, file: "concepts/" + entry.id + ".scroll", language: entry.language }
+      report.entries.push(record)
+      try {
+        const original = fs.readFileSync(entry.file, "utf8")
+        const block = findLanguageBlock(original.split("\n"))
+        if (!block || block.language !== entry.language) throw new Error("githubLanguage changed during crawl; left unchanged")
+        const updated = result.status === 200 ? setRepoCount(original, result.count) : null
+        if (result.status === 422) {
+          Object.assign(record, { status: "422", error: result.error })
+        } else if (result.status !== 200) {
+          Object.assign(record, { status: "failed", error: result.error })
+        } else {
+          record.before = updated.before === null ? null : Number(updated.before)
+          record.after = result.count
+          // A zero count likely means the language name is wrong; preserve existing data.
+          if (result.count === 0) {
+            record.status = "zero"
+          } else {
+            record.status = "ok"
+            if (updated.text !== original) {
+              if (!dryRun) {
+                if (fs.readFileSync(entry.file, "utf8") !== original) throw new Error("File changed during crawl; left unchanged")
+                fs.writeFileSync(entry.file, updated.text)
+              }
+              record.changed = true
+              report.changedFiles.push(record.file)
+            }
+          }
+        }
+      } catch (e) {
+        record.status = "failed"
+        record.error = e.message || String(e)
+      }
+      if (["422", "zero", "failed"].includes(record.status)) {
+        console.log(record.status + " " + record.id + " (" + record.language + ")" + (record.error ? ": " + record.error : "") + " - left unchanged")
+      }
+    }
+
+    for (const language of languages) {
+      let result
+      if (fresh(language)) {
+        result = cache[language]
+        cached++
+        report.cached = cached
+      } else {
+        try {
+          result = await search(language)
+          cache[language] = result
+          writeJsonAtomic(cacheFile, cache)
+        } catch (e) {
+          const error = e.message || String(e)
+          result = { status: "failed", error }
+          console.error("Failed " + language + ": " + error)
+          if (/HTTP 401/.test(error)) throw e
+        }
+      }
+      for (const entry of entriesByLanguage.get(language)) applyEntry(entry, result)
+      writeJsonAtomic(progressFile, report)
+      done++
+      if (done % 25 === 0 || done === languages.length) {
+        console.log("GitHub repo counts: " + done + "/" + languages.length + " (" + cached + " cached, " + report.changedFiles.length + (dryRun ? " would change)" : " files updated)"))
+      }
+    }
+    report.entries.sort((x, y) => x.file < y.file ? -1 : x.file > y.file ? 1 : 0)
+
+    const reportFile = path.join(outDir, dryRun ? "repo-counts-dry-run.json" : "repo-counts-last-run.json")
+    writeJsonAtomic(reportFile, report)
+    const failed = report.entries.filter(e => e.status === "failed").length
+    console.log(
+      "GitHub repo counts: " + report.changedFiles.length + (dryRun ? " files would be updated, " : " files updated, ") +
+      report.entries.filter(e => e.status === "zero").length + " zero, " +
+      report.entries.filter(e => e.status === "422").length + " unprocessable, " +
+      failed + " failed. Report: " + reportFile
+    )
+    if (failed) process.exitCode = 1
+    return report
+  } finally {
+    release()
+    process.removeListener("exit", release)
+  }
+}
+
+module.exports = { crawlGitHub, crawlGitHubRepoCounts, parseRepo, applyData, findBlocks, fromHtml, setRepoCount, getAuth }
 
 if (require.main === module) {
   crawlGitHub({ id: process.argv[2] }).catch(error => {

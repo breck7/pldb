@@ -3,16 +3,27 @@
 id gherkin
 name Gherkin
 appeared 2008
+creators Aslak Hellesøy
 tags pl
-website https://docs.cucumber.io/gherkin/
+website https://cucumber.io/docs/gherkin/
+spec https://cucumber.io/docs/gherkin/reference/
 aka Cucumber
-description Executable specifications
+description Executable specifications. Gherkin is a structured, human-readable language for behavior-driven development, created by Aslak Hellesøy for Cucumber in 2008 by building on the Given-When-Then parser of RSpec. Files usually end in .feature. The keywords Feature, Rule, Scenario (or Example), Given, When, Then, And, But, Background, Scenario Outline and Examples organize features, rules, scenarios and steps, and Scenario Outline runs the same scenario for each row of an Examples table. Doc strings, delimited by lines of three double quotes ("""), pass multiline text to a step, and data tables, whose cells are separated by vertical bars (|), pass tabular data. A comment starts with # at the beginning of a line or after leading spaces; block comments are not supported. Gherkin has been translated into more than 70 spoken languages, and a # language: header on the first line selects the language.
 lab SmartBear Software
+fileExtensions feature
 
+isOpenSource true
+related robotframework
 clocExtensions feature
+docs https://cucumber.io/docs/gherkin/reference/
 fileType text
 country United States
 reference https://docs.cucumber.io/gherkin/reference/
+reference https://cucumber.io/docs/gherkin/reference/
+reference https://cucumber.io/docs/gherkin/languages/
+reference https://github.com/cucumber/gherkin/blob/main/gherkin.berp
+reference https://cucumber.io/docs/bdd/history/
+reference https://www.infoq.com/news/2018/04/cucumber-bdd-ten-years/
 
 pygmentsHighlighter Gherkin
  filename testing.py
@@ -31,6 +42,16 @@ example
     When the Breaker joins the Maker's game
     Then the Breaker must guess a word with 5 characters
 
+keywords Feature Rule Scenario Example Given When Then And But Background Outline Template Examples Scenarios
+githubRepo https://github.com/cucumber/gherkin
+ stars 435
+ forks 111
+ subscribers 88
+ created 2022
+ updated 2026
+ description A parser and compiler for the Gherkin language.
+ issues 52
+
 lineCommentToken #
 
 hasLineComments true
@@ -40,6 +61,7 @@ hasComments true
 hasSemanticIndentation false
 
 wikipedia https://en.wikipedia.org/wiki/Cucumber_(software)
+
 githubBigQuery Gherkin
  repos 4844
  users 4098

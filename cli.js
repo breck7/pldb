@@ -67,6 +67,16 @@ class PLDBCli extends ScrollSetCLI {
     }
   }
 
+  async crawlGitHubRepoCountsCommand(id) {
+    const { crawlGitHubRepoCounts } = require("./code/crawlGitHub.js")
+    try {
+      await crawlGitHubRepoCounts({ baseFolder: this.baseFolder, conceptsFolder: this.conceptsFolder, id })
+    } catch (error) {
+      console.error(error.message || error)
+      process.exitCode = 1
+    }
+  }
+
   async crawlWikipediaCommand(id) {
     const { crawlWikipedia } = require("./code/crawlWikipedia.js")
     try {
