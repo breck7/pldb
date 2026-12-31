@@ -1,0 +1,94 @@
+../code/conceptPage.scroll
+
+id koji
+name Koji
+appeared 2025
+creators Felipe Coletti
+tags pl
+website https://koji-lang.dev
+latestVersion v0.7.0
+webRepl https://koji-lang.dev/playground.html
+docs https://koji-lang.dev/docs/
+description A strongly and statically typed compiled language without null, exceptions or a garbage collector. Missing values and failures are part of the types, and the compiler, written in Koji, generates native code for Linux, macOS and Windows without LLVM.
+fileExtensions kj
+writtenIn koji
+country Brazil
+reference https://www.tabnews.com.br/felipecoletti/pitch-koji-uma-linguagem-tipada-cujo-compilador-nao-precisa-de-c-nem-de-llvm
+
+isOpenSource true
+isSelfHosted true
+
+example
+ type Shape = {
+     Circle(radius: decimal)
+     Rectangle(width: decimal, height: decimal)
+ }
+ 
+ function area(shape: Shape): decimal {
+     match (shape) {
+         Circle(radius) => 3.14 * radius * radius
+         Rectangle(width, height) => width * height
+     }
+ }
+ 
+ print(area(Rectangle(2, 3)))
+
+githubRepo https://github.com/koji-language/koji
+
+hasComments true
+ # A comment
+hasLineComments true
+ # A comment
+hasMultiLineComments false
+hasPrintDebugging true
+ print('Hello world')
+hasStrings true
+ 'Hello world'
+hasIntegers true
+ immut age: int = 30
+hasBooleans true
+ immut ready: boolean = true
+hasConstants true
+ immut name = 'Koji'
+hasTypeInference true
+ immut name = 'Koji'
+hasStaticTyping true
+ immut age: int = 30
+hasTypeAliases true
+ type Dictionary = Map[string, string]
+hasImports true
+ import json
+hasModules true
+hasFunctions true
+ function double(x: int): int {
+     return x * 2
+ }
+hasConditionals true
+ if (ready) {
+     print('ready')
+ }
+hasWhileLoops true
+ while (count < 3) {
+     count += 1
+ }
+hasGenerics true
+ function first[T](items: T[]): Option[T] {
+     if (items.length() == 0) {
+         return None
+     }
+ 
+     return Some(items[0])
+ }
+hasAlgebraicTypes true
+ type Shape = {
+     Circle(radius: decimal)
+     Rectangle(width: decimal, height: decimal)
+ }
+hasPatternMatching true
+ match (shape) {
+     Circle(radius) => 3.14 * radius * radius
+     Rectangle(width, height) => width * height
+ }
+hasNull false
+hasExceptions false
+hasGarbageCollection false
