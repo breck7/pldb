@@ -1,0 +1,36 @@
+../code/conceptPage.scroll
+
+id ail-lang
+name AIL
+aka ail-lang
+appeared 2026
+creators Parsa Shabani
+tags pl
+description An agent-first compiled programming language with compact machine-readable diagnostics, checked effect annotations, contracts, and built-in MCP and LSP servers. Compiles to ISO C11.
+latestVersion 2.0.1
+fileExtensions ail
+writtenIn rust
+compilesTo c
+isOpenSource true
+reference https://github.com/ParsaESC/ail-lang
+docs https://github.com/ParsaESC/ail-lang/blob/main/docs/SPEC_1_0.md
+example
+ fn main() -> i64 {
+  println("Hello, AIL!");
+  return 0;
+ }
+printToken println
+lineCommentToken //
+hasBooleans true
+hasIntegers true
+hasFloats true
+hasStrings true
+hasStructs true
+hasEnums true
+hasFunctions true
+hasGenerics true
+hasPatternMatching true
+hasStaticTyping true
+
+githubRepo https://github.com/ParsaESC/ail-lang
+ description AIL: an agent-first compiled language with 25-token diagnostics, 5 ms checks, checked effects, contracts, and built-in MCP + LSP servers.
