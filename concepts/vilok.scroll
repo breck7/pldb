@@ -1,0 +1,24 @@
+../code/conceptPage.scroll
+
+id vilok
+name ViLok
+appeared 2026
+tags pl
+website https://github.com/sazid63/ViLok
+description A beginner-friendly, security-first programming language with English-like syntax.
+writtenIn rust
+
+isOpenSource true
+
+example
+ show "How many items are you buying?"
+ ask for a number as items
+ set total to 0
+ repeat items times
+     show "Enter the price in whole dollars."
+     ask for a number as price
+     set total to total + price
+ end repeat
+ show "Total in dollars:" with total
+
+githubRepo https://github.com/sazid63/ViLok
