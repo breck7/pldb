@@ -1,0 +1,40 @@
+../code/conceptPage.scroll
+
+id zed-lang
+name Zed
+appeared 2026
+creators Luke Hutchison
+tags pl
+website https://zedpl.org/
+spec https://github.com/ZedPL/zedc/blob/main/design/README.md
+description Zed is a general-purpose, expression-oriented dataflow programming language for systems and numerical programming, designed for both humans and LLMs. Its values are immutable, so every program is an acyclic dependency graph, which allows automatic parallelization on multiple cores and GPUs without data races. It uses reference counting without a garbage collector and supports compile-time partial evaluation.
+fileExtensions zed
+writtenIn zed-lang
+
+isOpenSource true
+docs https://github.com/ZedPL/zedc/wiki
+fileType text
+
+example
+ // Built-in forward & reverse automatic differentiation (`grad`, `jvp`, `vjp`, `hvp`).
+ cubic(x: f64) -> f64 = x * x * x - 3.0 * x;
+ 
+ ad_totals(x: f64) -> f64 {
+     g = grad(cubic, x);
+     (_, dy_fwd) = jvp(cubic, x, 1.0);
+     (y_rev, dx_rev) = vjp(cubic, x, 1.0);
+     h = hvp(cubic, x, 1.0);
+     g + dy_fwd + y_rev + dx_rev + h
+ }
+ 
+ main() -> bool = ad_totals(2.0) == 41.0;
+twitter https://x.com/ZedLang
+
+githubRepo https://github.com/ZedPL/zedc
+ stars 372
+ forks 13
+ subscribers 9
+ created 2026
+ updated 2026
+ description A reactive dataflow programming language for the AI era, with automatic parallelization and very high standards of static verification
+ issues 2
