@@ -1,0 +1,92 @@
+../code/conceptPage.scroll
+
+id baifai
+name BAIFAI
+appeared 2026
+creators Tom Maciejewski
+tags pl
+website https://baifai.dev/
+latestVersion 2.3.0
+releaseNotes https://github.com/tommac/baifai/releases
+description A statically typed, purely functional language with tracked effects, designed for AI agents to write. Functions can carry preconditions, postconditions and termination measures, and the strict build refuses a module when it cannot prove that its functions terminate, cannot trap and keep their contracts. Modules are stored as content-addressed typed graphs. The compiler is written in BAIFAI.
+fileExtensions bfc bfp bf b
+writtenIn baifai
+
+isOpenSource true
+isSelfHosted true
+docs https://baifai.dev/docs/guide/
+reference https://certxiv.org/abs/certxiv:2612.00132v1
+
+example
+ module bounds
+ 
+ fn percent (i) -> i
+   ! (& (>= $ret 0) (<= $ret 100))
+   = (clamp $0 0 100)
+ 
+ test run eff (io.out) =
+   (emit (@percent 127))
+
+githubRepo https://github.com/tommac/baifai
+
+lineCommentToken ;
+stringToken "
+
+hasComments true
+ ; A comment
+hasLineComments true
+ ; A comment
+hasPrintDebugging true
+ (emit "Hello world")
+hasStrings true
+ "Hello world"
+hasIntegers true
+ 42
+hasHexadecimals true
+ (== 0xff 255)
+hasBinaryNumbers true
+ (== 0b1010 10)
+hasBooleans true
+hasFloats false
+hasLists true
+ (list I 1 4 9)
+hasMaps true
+hasFunctions true
+ fn square(I)->I:(smul $0 $0)
+hasGenerics true
+ fn swap[A B]((* A B))->(* B A):(tup (.1 $0) (.0 $0))
+hasStaticTyping true
+hasStructuralTyping true
+hasTypeAliases true
+ type Line = (* S I)
+hasAlgebraicTypes true
+ adt Shape = Circle(I) | Rect(I I) | Dot
+hasPatternMatching true
+ (match $0
+   ((Rect w h) (smul w h))
+   ((Circle r) (smul 3 (smul r r)))
+   (Dot 0))
+hasSwitch true
+ (case $0 (("GET" "HEAD") 1) (_ 0))
+hasConditionals true
+ (if (< $0 0) 0 $0)
+hasMapFunctions true
+ (map (range 1 3) @square)
+hasModules true
+ module bounds
+hasImports true
+ !use "other.bf" *
+hasTypedHoles true
+ (hole 0 I $0)
+hasAssertStatements true
+ (assert (== (@square 7) 49))
+hasPrefixNotation true
+ (+ 1 2)
+hasSExpressions true
+ (+ 1 2)
+hasInfixNotation false
+hasAssignment false
+hasWhileLoops false
+hasClasses false
+hasExceptions false
+hasNull false
