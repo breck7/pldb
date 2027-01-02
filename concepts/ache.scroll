@@ -1,0 +1,87 @@
+../code/conceptPage.scroll
+
+id ache
+name Ache
+appeared 2026
+tags pl
+website https://ache.boston
+webRepl https://ache.boston/playground/
+docs https://docs.ache.boston
+description A small statically typed language that compiles to C. Its compiler is self-hosting: a C seed compiler and a compiler written in Ache are kept byte-identical, and the Ache-written emitter must reach a fixed point compiling itself.
+fileExtensions ache
+writtenIn ache c
+compilesTo c
+githubRepo https://github.com/ache-lang/ache
+
+isOpenSource true
+isSelfHosted true
+
+example
+ fn fib(n: int) -> int {
+     if n < 2 {
+         return n
+     }
+     return fib(n - 1) + fib(n - 2)
+ }
+ 
+ fn main() {
+     for i in 0..10 {
+         print(fib(i))
+     }
+ }
+
+hasComments true
+ // A comment
+hasLineComments true
+ // A comment
+hasPrintDebugging true
+ print("hello, ache!")
+hasStrings true
+ "hello world"
+hasIntegers true
+ let total = 40 + 2
+hasFloats true
+ let ratio = 1.5 * 4.0
+hasBooleans true
+ let ready = total > 0 && !false
+hasTypeInference true
+ let name = "ache"
+hasStaticTyping true
+ fn greet(name: string) -> string {
+     return "hello, " + name + "!"
+ }
+hasFunctions true
+ fn double(x: int) -> int {
+     return x * 2
+ }
+hasConditionals true
+ if total == 5050 {
+     print("sum ok")
+ } else {
+     print("sum wrong")
+ }
+hasWhileLoops true
+ while i <= 100 {
+     total += i
+     i += 1
+ }
+hasStructs true
+ struct Point {
+     x: int,
+     y: int
+ }
+hasEnums true
+ enum Shape {
+     Circle(float),
+     Square(float),
+     Point
+ }
+hasPatternMatching true
+ match s {
+     Shape.Circle(r) => 3.0 * r * r,
+     Shape.Square(side) => side * side,
+     Shape.Point => 0.0
+ }
+hasImports false
+hasGenerics false
+hasGarbageCollection false
