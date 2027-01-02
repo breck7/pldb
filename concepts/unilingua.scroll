@@ -1,0 +1,29 @@
+../code/conceptPage.scroll
+
+id unilingua
+name Unilingua
+appeared 2026
+creators Jesse
+tags pl
+website https://pypi.org/project/unilingua/
+latestVersion 0.6.1
+description Unilingua is an English-like language with a Python reference interpreter and translators to Python, JavaScript, TypeScript, Java, Rust, C and C++. Every target must agree on output and on errors: a wrong program errors everywhere instead of printing a plausible wrong answer somewhere. Source-available under the SDUC license, not OSI open source.
+fileExtensions uni
+writtenIn python
+compilesTo python javascript typescript java rust c cpp
+
+isOpenSource false
+
+example
+ scores = [90, 75, 100]
+ total = 0
+ for each s in scores
+     total += s
+ print "avg=" + (total / LENGTH OF scores)
+ print true == 1
+
+githubRepo https://github.com/unaveragetech/unilingua
+ stars 0
+ forks 0
+ created 2026
+ description Write a program once, run it in seven languages, get the same answer in all of them
